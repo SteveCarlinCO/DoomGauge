@@ -677,5 +677,81 @@
         "source": "Sky"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "score": 9.8,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 12.5,
+      "Al Jazeera": 8.0,
+      "CBS": 13.3,
+      "PBS": 10.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 28.6,
+      "DW": 6.9,
+      "France24": 12.5,
+      "Guardian": 20.0,
+      "The Hill": 8.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 0.0,
+      "TOI": 8.7,
+      "ABC-AU": 12.0,
+      "Vox": 10.0,
+      "Euronews": 8.0,
+      "CNBC": 6.7,
+      "ProPublica": 10.0,
+      "Dawn": 20.7,
+      "Japan Times": 6.7,
+      "The Diplomat": 13.5,
+      "Reason": 4.2,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 11.5,
+      "FOX News": 12.0,
+      "CNN": 16.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 35.6,
+      "Disaster": 13.5,
+      "Economy": 6.7,
+      "Crime": 3.8,
+      "Politics": 3.8,
+      "Health": 2.9
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "genocide"
+    ],
+    "top": [
+      {
+        "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
+        "score": 61,
+        "source": "CNBC"
+      },
+      {
+        "title": "Years after Sandy Hook massacre, U.S. Supreme Court case targets assault weapons ban",
+        "score": 43,
+        "source": "Japan Times"
+      },
+      {
+        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+        "score": 41,
+        "source": "Guardian"
+      },
+      {
+        "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
+        "score": 39,
+        "source": "CNN"
+      }
+    ]
   }
 ]
