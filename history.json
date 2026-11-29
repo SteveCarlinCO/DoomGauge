@@ -604,47 +604,46 @@
   },
   {
     "date": "2026-11-28",
-    "score": 10.2,
+    "score": 10.4,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 13.0,
-      "Al Jazeera": 28.0,
+      "BBC": 17.6,
+      "Al Jazeera": 24.0,
       "CBS": 13.3,
       "PBS": 10.0,
       "ABC": 4.0,
-      "NBC": 12.0,
+      "NBC": 16.0,
       "Sky": 42.9,
       "DW": 6.2,
       "France24": 12.5,
-      "Guardian": 22.2,
-      "The Hill": 9.0,
-      "ZeroHedge": 20.0,
+      "Guardian": 24.4,
+      "The Hill": 8.0,
+      "ZeroHedge": 8.0,
       "ReliefWeb": 0.0,
-      "TOI": 8.7,
+      "TOI": 4.3,
       "ABC-AU": 8.0,
-      "Slate": 0.0,
       "Vox": 10.0,
-      "Euronews": 10.0,
-      "CNBC": 10.0,
+      "Euronews": 8.0,
+      "CNBC": 6.7,
       "ProPublica": 10.0,
       "Dawn": 11.5,
-      "Japan Times": 3.3,
+      "Japan Times": 6.7,
       "The Diplomat": 13.5,
       "Reason": 4.2,
-      "The Hindu": 5.0,
+      "The Hindu": 10.0,
       "Jerusalem Post": 19.2,
-      "FOX News": 4.0,
-      "CNN": 16.0,
+      "FOX News": 16.0,
+      "CNN": 13.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 37.8,
-      "Disaster": 9.9,
-      "Economy": 8.1,
-      "Politics": 2.7,
-      "Health": 2.7,
-      "Crime": 1.8
+      "War": 35.7,
+      "Disaster": 13.4,
+      "Economy": 7.1,
+      "Crime": 3.6,
+      "Politics": 3.6,
+      "Health": 2.7
     },
     "top_keywords": [
       "war",
@@ -658,16 +657,6 @@
         "source": "CNBC"
       },
       {
-        "title": "Years after deadly Sandy Hook shooting, US Supreme Court considers overturning assault weapons ban",
-        "score": 59,
-        "source": "Jerusalem Post"
-      },
-      {
-        "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-        "score": 57,
-        "source": "Al Jazeera"
-      },
-      {
         "title": "Seven terrorists killed in Bannu operation",
         "score": 53,
         "source": "Dawn"
@@ -676,6 +665,16 @@
         "title": "Watch: Zelensky Calls Putin \"A Killer\"... Wants Crimea Bridge \"Demolished Completely\" As Russia Warns Nuclear War 'Inching Closer'",
         "score": 52,
         "source": "ZeroHedge"
+      },
+      {
+        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Driver suspected of causing tanker crash in Egypt that killed 31 detained",
+        "score": 41,
+        "source": "Sky"
       }
     ]
   }
