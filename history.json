@@ -680,77 +680,77 @@
   },
   {
     "date": "2026-11-29",
-    "score": 9.8,
+    "score": 10.3,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 12.5,
-      "Al Jazeera": 8.0,
-      "CBS": 13.3,
+      "BBC": 10.0,
+      "Al Jazeera": 12.0,
+      "CBS": 0.0,
       "PBS": 10.0,
-      "ABC": 4.0,
-      "NBC": 12.0,
+      "ABC": 8.0,
+      "NBC": 8.0,
       "Sky": 28.6,
       "DW": 6.9,
-      "France24": 12.5,
-      "Guardian": 20.0,
-      "The Hill": 8.0,
-      "ZeroHedge": 4.0,
+      "France24": 25.0,
+      "Guardian": 17.8,
+      "The Hill": 10.0,
+      "ZeroHedge": 12.0,
       "ReliefWeb": 0.0,
-      "TOI": 8.7,
-      "ABC-AU": 12.0,
+      "TOI": 6.8,
+      "ABC-AU": 16.0,
       "Vox": 10.0,
-      "Euronews": 8.0,
-      "CNBC": 6.7,
+      "Euronews": 6.0,
+      "CNBC": 3.3,
       "ProPublica": 10.0,
       "Dawn": 20.7,
       "Japan Times": 6.7,
       "The Diplomat": 13.5,
       "Reason": 4.2,
       "The Hindu": 8.3,
-      "Jerusalem Post": 11.5,
+      "Jerusalem Post": 23.1,
       "FOX News": 12.0,
-      "CNN": 16.0,
+      "CNN": 13.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 35.6,
-      "Disaster": 13.5,
-      "Economy": 6.7,
-      "Crime": 3.8,
-      "Politics": 3.8,
-      "Health": 2.9
+      "War": 32.1,
+      "Disaster": 11.9,
+      "Economy": 7.3,
+      "Crime": 6.4,
+      "Politics": 4.6,
+      "Health": 3.7
     },
     "top_keywords": [
       "war",
       "killed",
-      "genocide"
+      "death"
     ],
     "top": [
+      {
+        "title": "IDF Military Prosecution seeks death penalty for terrorist accused of deadly Yom Kippur eve attack",
+        "score": 84,
+        "source": "Jerusalem Post"
+      },
       {
         "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
         "score": 61,
         "source": "CNBC"
       },
       {
-        "title": "Years after Sandy Hook massacre, U.S. Supreme Court case targets assault weapons ban",
-        "score": 43,
-        "source": "Japan Times"
+        "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
+        "score": 49,
+        "source": "The Hindu"
       },
       {
-        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
-        "score": 42,
-        "source": "The Diplomat"
-      },
-      {
-        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
-        "score": 41,
-        "source": "Guardian"
-      },
-      {
-        "title": "Two Italians killed in alleged Iranian drone attack on Kuwait; Tehran denies involvement",
-        "score": 39,
+        "title": "720,000 Russian soldiers killed since start of Ukraine war, new data suggests",
+        "score": 47,
         "source": "CNN"
+      },
+      {
+        "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+        "score": 46,
+        "source": "France24"
       }
     ]
   }
