@@ -752,5 +752,81 @@
         "source": "Japan Times"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "score": 9.5,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 20.0,
+      "BBC": 6.2,
+      "Al Jazeera": 8.0,
+      "CBS": 6.7,
+      "PBS": 5.0,
+      "ABC": 12.0,
+      "NBC": 4.0,
+      "Sky": 40.0,
+      "DW": 6.3,
+      "France24": 12.5,
+      "Guardian": 13.3,
+      "The Hill": 7.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 15.0,
+      "TOI": 4.4,
+      "ABC-AU": 8.0,
+      "Vox": 10.0,
+      "Euronews": 10.0,
+      "CNBC": 0.0,
+      "ProPublica": 10.0,
+      "Dawn": 7.1,
+      "Japan Times": 3.3,
+      "The Diplomat": 13.5,
+      "Reason": 4.2,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 15.4,
+      "FOX News": 28.0,
+      "CNN": 16.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 35.0,
+      "Disaster": 15.0,
+      "Economy": 5.0,
+      "Politics": 5.0,
+      "Health": 4.0,
+      "Crime": 3.0
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "genocide"
+    ],
+    "top": [
+      {
+        "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
+        "score": 59,
+        "source": "FOX News"
+      },
+      {
+        "title": "One every four minutes: 720,000 Russian soldiers killed since start of Ukraine war, new data suggests",
+        "score": 47,
+        "source": "CNN"
+      },
+      {
+        "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
+        "score": 44,
+        "source": "FOX News"
+      },
+      {
+        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+        "score": 41,
+        "source": "Guardian"
+      }
+    ]
   }
 ]
