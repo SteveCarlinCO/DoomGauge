@@ -680,51 +680,50 @@
   },
   {
     "date": "2026-11-29",
-    "score": 10.3,
+    "score": 9.0,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 10.0,
+      "BBC": 6.9,
       "Al Jazeera": 12.0,
-      "CBS": 0.0,
-      "PBS": 10.0,
+      "CBS": 3.3,
+      "PBS": 5.0,
       "ABC": 8.0,
-      "NBC": 8.0,
-      "Sky": 28.6,
-      "DW": 6.9,
-      "France24": 25.0,
-      "Guardian": 17.8,
-      "The Hill": 10.0,
-      "ZeroHedge": 12.0,
+      "NBC": 4.0,
+      "Sky": 33.3,
+      "DW": 7.0,
+      "France24": 12.5,
+      "Guardian": 13.3,
+      "The Hill": 7.0,
+      "ZeroHedge": 8.0,
       "ReliefWeb": 0.0,
-      "TOI": 6.8,
-      "ABC-AU": 16.0,
+      "TOI": 4.3,
+      "ABC-AU": 4.0,
       "Vox": 10.0,
-      "Euronews": 6.0,
-      "CNBC": 3.3,
+      "Euronews": 10.0,
+      "CNBC": 0.0,
       "ProPublica": 10.0,
       "Dawn": 20.7,
       "Japan Times": 6.7,
       "The Diplomat": 13.5,
       "Reason": 4.2,
-      "The Hindu": 8.3,
+      "The Hindu": 3.3,
       "Jerusalem Post": 23.1,
-      "FOX News": 12.0,
       "CNN": 13.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 32.1,
-      "Disaster": 11.9,
-      "Economy": 7.3,
-      "Crime": 6.4,
-      "Politics": 4.6,
-      "Health": 3.7
+      "War": 37.6,
+      "Disaster": 15.1,
+      "Economy": 4.3,
+      "Crime": 4.3,
+      "Politics": 4.3,
+      "Health": 2.2
     },
     "top_keywords": [
       "war",
       "killed",
-      "death"
+      "genocide"
     ],
     "top": [
       {
@@ -733,14 +732,9 @@
         "source": "Jerusalem Post"
       },
       {
-        "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-        "score": 61,
-        "source": "CNBC"
-      },
-      {
-        "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-        "score": 49,
-        "source": "The Hindu"
+        "title": "IDF, Shin Bet kill three Hamas terrorists involved in advancing terror plots in Gaza",
+        "score": 48,
+        "source": "Jerusalem Post"
       },
       {
         "title": "720,000 Russian soldiers killed since start of Ukraine war, new data suggests",
@@ -751,6 +745,11 @@
         "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
         "score": 46,
         "source": "France24"
+      },
+      {
+        "title": "Years after Sandy Hook massacre, U.S. Supreme Court case targets assault weapons ban",
+        "score": 43,
+        "source": "Japan Times"
       }
     ]
   }
