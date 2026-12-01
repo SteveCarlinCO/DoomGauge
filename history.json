@@ -828,5 +828,80 @@
         "source": "Al Jazeera"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "score": 10.0,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "BBC": 6.5,
+      "Al Jazeera": 8.0,
+      "CBS": 10.0,
+      "PBS": 15.0,
+      "ABC": 4.0,
+      "NBC": 8.0,
+      "DW": 6.2,
+      "France24": 16.7,
+      "Guardian": 22.2,
+      "The Hill": 7.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 10.0,
+      "TOI": 10.6,
+      "ABC-AU": 16.0,
+      "Slate": 0.0,
+      "Vox": 10.0,
+      "Euronews": 12.0,
+      "CNBC": 6.7,
+      "ProPublica": 15.0,
+      "Dawn": 16.0,
+      "Japan Times": 0.0,
+      "The Diplomat": 10.4,
+      "Reason": 2.1,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 12.0,
+      "CNN": 17.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 34.0,
+      "Disaster": 11.3,
+      "Economy": 7.5,
+      "Crime": 4.7,
+      "Health": 3.8,
+      "Politics": 2.8
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Huckabee demands Israel prosecute 'terrorists' behind attacks on Christian sites in West Bank",
+        "score": 42,
+        "source": "Jerusalem Post"
+      },
+      {
+        "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
+        "score": 41,
+        "source": "Guardian"
+      },
+      {
+        "title": "Wars, climate crisis, energy insecurity fuel support for disruptive politics",
+        "score": 38,
+        "source": "DW"
+      },
+      {
+        "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
+        "score": 36,
+        "source": "Euronews"
+      }
+    ]
   }
 ]
