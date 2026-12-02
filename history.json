@@ -903,5 +903,79 @@
         "source": "Euronews"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "score": 9.1,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 8.6,
+      "Al Jazeera": 24.0,
+      "CBS": 10.0,
+      "PBS": 5.0,
+      "ABC": 8.0,
+      "NBC": 4.0,
+      "Sky": 16.7,
+      "DW": 4.8,
+      "France24": 12.5,
+      "Guardian": 20.0,
+      "The Hill": 4.0,
+      "ZeroHedge": 8.0,
+      "TOI": 8.5,
+      "ABC-AU": 12.0,
+      "Slate": 0.0,
+      "Euronews": 12.0,
+      "CNBC": 10.0,
+      "ProPublica": 15.0,
+      "Dawn": 8.7,
+      "Japan Times": 13.3,
+      "The Diplomat": 7.3,
+      "Reason": 4.2,
+      "The Hindu": 6.7,
+      "Jerusalem Post": 26.9,
+      "FOX News": 12.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 36.7,
+      "Economy": 8.9,
+      "Disaster": 7.8,
+      "Crime": 6.7,
+      "Health": 4.4,
+      "Politics": 2.2
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "Families of kids killed in massacres implore Supreme Court to uphold gun bans",
+        "score": 55,
+        "source": "ABC"
+      },
+      {
+        "title": "16 terrorists killed in multiple Balochistan IBOs over past 3 days: ISPR",
+        "score": 53,
+        "source": "Dawn"
+      },
+      {
+        "title": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
+        "score": 46,
+        "source": "France24"
+      },
+      {
+        "title": "Rubio warns of growing threat of Ukraine war spilling over",
+        "score": 44,
+        "source": "The Hindu"
+      },
+      {
+        "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+        "score": 42,
+        "source": "Al Jazeera"
+      }
+    ]
   }
 ]
