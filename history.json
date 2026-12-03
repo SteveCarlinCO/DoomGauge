@@ -977,5 +977,82 @@
         "source": "Al Jazeera"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "score": 7.2,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 6.5,
+      "Al Jazeera": 8.0,
+      "CBS": 10.0,
+      "PBS": 5.0,
+      "ABC": 4.0,
+      "NBC": 16.0,
+      "Sky": 14.3,
+      "DW": 6.0,
+      "France24": 8.3,
+      "Guardian": 17.8,
+      "The Hill": 4.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 20.0,
+      "TOI": 6.5,
+      "ABC-AU": 16.0,
+      "Slate": 0.0,
+      "Vox": 0.0,
+      "Euronews": 12.0,
+      "CNBC": 3.3,
+      "ProPublica": 10.0,
+      "Dawn": 7.7,
+      "Japan Times": 3.3,
+      "The Diplomat": 7.3,
+      "Reason": 2.1,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 7.7,
+      "FOX News": 8.0,
+      "CNN": 7.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 31.2,
+      "Disaster": 7.5,
+      "Economy": 7.5,
+      "Crime": 3.8,
+      "Politics": 2.5,
+      "Health": 1.2
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "crisis"
+    ],
+    "top": [
+      {
+        "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+        "score": 52,
+        "source": "PBS"
+      },
+      {
+        "title": "ASIO warns of risk of Bondi terror copycat attack",
+        "score": 49,
+        "source": "ABC-AU"
+      },
+      {
+        "title": "Mexico: Deadly floods hit Baja California, forcing hundreds to evacuate",
+        "score": 48,
+        "source": "Euronews"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "score": 46,
+        "source": "BBC"
+      },
+      {
+        "title": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
+        "score": 44,
+        "source": "Sky"
+      }
+    ]
   }
 ]
