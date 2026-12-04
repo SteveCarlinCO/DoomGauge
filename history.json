@@ -1054,5 +1054,80 @@
         "source": "Sky"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "score": 8.5,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "BBC": 2.9,
+      "Al Jazeera": 8.0,
+      "CBS": 6.7,
+      "PBS": 10.0,
+      "ABC": 8.0,
+      "NBC": 4.0,
+      "Sky": 20.0,
+      "DW": 8.2,
+      "France24": 25.0,
+      "Guardian": 15.6,
+      "The Hill": 5.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 20.0,
+      "TOI": 7.0,
+      "ABC-AU": 20.0,
+      "Slate": 0.0,
+      "Vox": 0.0,
+      "Euronews": 12.0,
+      "CNBC": 10.0,
+      "ProPublica": 10.0,
+      "Dawn": 7.4,
+      "Japan Times": 10.0,
+      "The Diplomat": 7.3,
+      "Reason": 2.1,
+      "The Hindu": 3.3,
+      "Jerusalem Post": 11.5,
+      "FOX News": 16.0,
+      "CNN": 7.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 34.0,
+      "Disaster": 10.6,
+      "Economy": 6.4,
+      "Politics": 3.2,
+      "Health": 1.1
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "Death penalty sought over deadly arson attack in Kitakyushu",
+        "score": 56,
+        "source": "Japan Times"
+      },
+      {
+        "title": "Inside the Iranian school turned into a memorial after deadly missile strike",
+        "score": 52,
+        "source": "CNN"
+      },
+      {
+        "title": "Mexico: Deadly floods hit Baja California, forcing hundreds to evacuate",
+        "score": 48,
+        "source": "Euronews"
+      },
+      {
+        "title": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
+        "score": 47,
+        "source": "FOX News"
+      },
+      {
+        "title": "Fort Hood mass killer to be executed on Saturday by method not used since Second World War",
+        "score": 44,
+        "source": "Sky"
+      }
+    ]
   }
 ]
