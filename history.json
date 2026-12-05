@@ -1132,45 +1132,46 @@
   },
   {
     "date": "2026-12-05",
-    "score": 8.5,
+    "score": 10.7,
     "verdict": "Mostly survivable.",
     "sources": {
-      "NPR": 0.0,
-      "BBC": 15.6,
-      "Al Jazeera": 24.0,
-      "CBS": 6.7,
-      "PBS": 0.0,
-      "ABC": 4.0,
-      "NBC": 0.0,
-      "Sky": 10.0,
-      "DW": 8.7,
-      "France24": 12.5,
-      "Guardian": 13.3,
-      "The Hill": 3.0,
-      "ZeroHedge": 16.0,
+      "NPR": 20.0,
+      "BBC": 20.0,
+      "Al Jazeera": 12.0,
+      "CBS": 26.7,
+      "PBS": 10.0,
+      "ABC": 8.0,
+      "NBC": 12.0,
+      "Sky": 30.0,
+      "DW": 10.0,
+      "France24": 25.0,
+      "Guardian": 17.8,
+      "The Hill": 2.0,
+      "ZeroHedge": 28.0,
       "ReliefWeb": 5.0,
-      "TOI": 12.8,
+      "TOI": 10.6,
       "ABC-AU": 12.0,
       "Slate": 8.0,
-      "Euronews": 12.0,
+      "Euronews": 10.0,
       "CNBC": 0.0,
       "ProPublica": 10.0,
-      "Dawn": 7.4,
+      "Dawn": 17.9,
       "Japan Times": 6.7,
       "The Diplomat": 6.2,
       "Reason": 6.2,
       "The Hindu": 6.7,
-      "Jerusalem Post": 11.5,
-      "FOX News": 8.0,
+      "Jerusalem Post": 12.0,
+      "FOX News": 16.0,
       "CNN": 11.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 31.5,
-      "Crime": 12.0,
-      "Disaster": 9.8,
-      "Economy": 7.6,
-      "Politics": 5.4
+      "War": 28.4,
+      "Crime": 10.3,
+      "Disaster": 8.6,
+      "Economy": 4.3,
+      "Politics": 3.4,
+      "Health": 0.9
     },
     "top_keywords": [
       "war",
@@ -1179,24 +1180,24 @@
     ],
     "top": [
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "score": 59,
-        "source": "BBC"
+        "title": "Pakistan says 8 killed in attack on Reko Diq mine, claims all terrorists eliminated",
+        "score": 67,
+        "source": "TOI"
       },
       {
-        "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
         "score": 59,
-        "source": "Al Jazeera"
+        "source": "NPR"
       },
       {
-        "title": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+        "title": "Five killed and foreign nationals held hostage in Pakistan mine attack",
         "score": 59,
-        "source": "The Hindu"
+        "source": "Sky"
       },
       {
-        "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
+        "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
         "score": 56,
-        "source": "France24"
+        "source": "FOX News"
       },
       {
         "title": "Off-duty Minnesota police chief killed in community still reeling from last year’s school shooting",
