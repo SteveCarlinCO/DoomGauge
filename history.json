@@ -1280,5 +1280,81 @@
         "source": "CNBC"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "score": 9.6,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 0.0,
+      "Al Jazeera": 16.0,
+      "CBS": 6.7,
+      "PBS": 20.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 30.0,
+      "DW": 6.7,
+      "France24": 12.5,
+      "Guardian": 15.6,
+      "The Hill": 9.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 10.0,
+      "TOI": 11.1,
+      "ABC-AU": 16.0,
+      "Slate": 4.0,
+      "Euronews": 12.0,
+      "CNBC": 3.3,
+      "ProPublica": 10.0,
+      "Dawn": 12.0,
+      "Japan Times": 6.7,
+      "The Diplomat": 6.2,
+      "Reason": 6.2,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 24.0,
+      "CNN": 16.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 31.4,
+      "Health": 5.9,
+      "Disaster": 4.9,
+      "Crime": 3.9,
+      "Politics": 3.9,
+      "Economy": 2.9
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "Eight hostages among 16 killed after gold mine attack",
+        "score": 59,
+        "source": "Sky"
+      },
+      {
+        "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack",
+        "score": 59,
+        "source": "CNN"
+      },
+      {
+        "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+        "score": 47,
+        "source": "CNBC"
+      },
+      {
+        "title": "More than 600,000 Russian troops killed in Ukraine war, Mi6 chief says in rare speech",
+        "score": 47,
+        "source": "CNN"
+      },
+      {
+        "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+        "score": 45,
+        "source": "Guardian"
+      }
+    ]
   }
 ]
