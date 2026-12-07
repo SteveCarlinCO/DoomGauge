@@ -1283,46 +1283,45 @@
   },
   {
     "date": "2026-12-07",
-    "score": 9.6,
+    "score": 9.1,
     "verdict": "Mostly survivable.",
     "sources": {
-      "NPR": 0.0,
-      "BBC": 0.0,
-      "Al Jazeera": 16.0,
+      "NPR": 10.0,
+      "BBC": 8.6,
+      "Al Jazeera": 8.0,
       "CBS": 6.7,
       "PBS": 20.0,
-      "ABC": 4.0,
-      "NBC": 12.0,
-      "Sky": 30.0,
-      "DW": 6.7,
-      "France24": 12.5,
-      "Guardian": 15.6,
-      "The Hill": 9.0,
-      "ZeroHedge": 4.0,
-      "ReliefWeb": 10.0,
-      "TOI": 11.1,
+      "ABC": 8.0,
+      "NBC": 0.0,
+      "Sky": 20.0,
+      "DW": 5.3,
+      "France24": 8.3,
+      "Guardian": 22.2,
+      "The Hill": 8.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 5.0,
+      "TOI": 4.2,
       "ABC-AU": 16.0,
-      "Slate": 4.0,
-      "Euronews": 12.0,
-      "CNBC": 3.3,
+      "Euronews": 16.0,
+      "CNBC": 10.0,
       "ProPublica": 10.0,
-      "Dawn": 12.0,
-      "Japan Times": 6.7,
-      "The Diplomat": 6.2,
-      "Reason": 6.2,
-      "The Hindu": 5.0,
+      "Dawn": 6.9,
+      "Japan Times": 10.0,
+      "The Diplomat": 5.2,
+      "Reason": 4.2,
+      "The Hindu": 1.7,
       "Jerusalem Post": 15.4,
-      "FOX News": 24.0,
-      "CNN": 16.0,
+      "FOX News": 12.0,
+      "CNN": 15.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 31.4,
-      "Health": 5.9,
-      "Disaster": 4.9,
-      "Crime": 3.9,
-      "Politics": 3.9,
-      "Economy": 2.9
+      "War": 31.6,
+      "Crime": 7.1,
+      "Disaster": 6.1,
+      "Economy": 6.1,
+      "Health": 4.1,
+      "Politics": 2.0
     },
     "top_keywords": [
       "war",
@@ -1341,11 +1340,6 @@
         "source": "CNN"
       },
       {
-        "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-        "score": 47,
-        "source": "CNBC"
-      },
-      {
         "title": "More than 600,000 Russian troops killed in Ukraine war, Mi6 chief says in rare speech",
         "score": 47,
         "source": "CNN"
@@ -1354,6 +1348,11 @@
         "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
         "score": 45,
         "source": "Guardian"
+      },
+      {
+        "title": "Sarov: five killed in incident at Russian nuclear research facility, authorities say",
+        "score": 45,
+        "source": "CNN"
       }
     ]
   }
