@@ -1355,5 +1355,80 @@
         "source": "CNN"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "score": 10.1,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 8.6,
+      "Al Jazeera": 28.0,
+      "CBS": 10.0,
+      "PBS": 15.0,
+      "ABC": 4.0,
+      "NBC": 4.0,
+      "Sky": 10.0,
+      "DW": 5.4,
+      "France24": 12.5,
+      "Guardian": 17.8,
+      "The Hill": 7.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 50.0,
+      "TOI": 6.7,
+      "ABC-AU": 12.0,
+      "Euronews": 16.0,
+      "CNBC": 10.0,
+      "ProPublica": 10.0,
+      "Dawn": 11.1,
+      "Japan Times": 16.7,
+      "The Diplomat": 5.2,
+      "Reason": 4.2,
+      "The Hindu": 3.3,
+      "Jerusalem Post": 11.5,
+      "FOX News": 16.0,
+      "CNN": 12.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 33.0,
+      "Disaster": 10.1,
+      "Crime": 5.5,
+      "Economy": 4.6,
+      "Health": 2.8,
+      "Politics": 1.8
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "Eight hostages among 16 killed after gold mine attack",
+        "score": 59,
+        "source": "Sky"
+      },
+      {
+        "title": "Canadian firm halts Pakistani mine project after foreign hostages killed in militant attack",
+        "score": 59,
+        "source": "CNN"
+      },
+      {
+        "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+        "score": 45,
+        "source": "Guardian"
+      },
+      {
+        "title": "Carlson speaks with Iran’s Araghchi about war, nuclear program",
+        "score": 42,
+        "source": "The Hill"
+      },
+      {
+        "title": "18 Years After 26/11, Is India Finally Winning the War Against Terror?",
+        "score": 42,
+        "source": "The Diplomat"
+      }
+    ]
   }
 ]
