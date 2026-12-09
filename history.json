@@ -1431,5 +1431,80 @@
         "source": "Guardian"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "score": 8.7,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "BBC": 6.2,
+      "Al Jazeera": 16.0,
+      "CBS": 0.0,
+      "PBS": 10.0,
+      "ABC": 8.0,
+      "NBC": 16.0,
+      "Sky": 22.2,
+      "DW": 7.3,
+      "France24": 20.8,
+      "Guardian": 20.0,
+      "The Hill": 6.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 5.0,
+      "TOI": 12.5,
+      "ABC-AU": 8.0,
+      "Slate": 4.0,
+      "Euronews": 12.0,
+      "CNBC": 0.0,
+      "ProPublica": 5.0,
+      "Dawn": 10.7,
+      "Japan Times": 13.3,
+      "The Diplomat": 4.2,
+      "Reason": 2.1,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 8.0,
+      "CNN": 13.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 29.5,
+      "Crime": 13.7,
+      "Disaster": 7.4,
+      "Health": 5.3,
+      "Economy": 4.2,
+      "Politics": 1.1
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "deadly"
+    ],
+    "top": [
+      {
+        "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
+        "score": 80,
+        "source": "FOX News"
+      },
+      {
+        "title": "Deadly Drinks: Who Killed Greta & Arno?",
+        "score": 47,
+        "source": "BBC"
+      },
+      {
+        "title": "Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project",
+        "score": 46,
+        "source": "Euronews"
+      },
+      {
+        "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+        "score": 45,
+        "source": "Guardian"
+      },
+      {
+        "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+        "score": 41,
+        "source": "Guardian"
+      }
+    ]
   }
 ]
