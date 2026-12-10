@@ -1506,5 +1506,79 @@
         "source": "Guardian"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "score": 8.3,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "BBC": 11.4,
+      "Al Jazeera": 16.0,
+      "CBS": 6.7,
+      "PBS": 10.0,
+      "ABC": 4.0,
+      "NBC": 20.0,
+      "Sky": 22.2,
+      "DW": 6.8,
+      "France24": 8.3,
+      "Guardian": 15.6,
+      "The Hill": 3.0,
+      "ZeroHedge": 12.0,
+      "TOI": 9.5,
+      "ABC-AU": 8.0,
+      "Slate": 12.0,
+      "Euronews": 10.0,
+      "CNBC": 13.3,
+      "ProPublica": 5.0,
+      "Dawn": 12.0,
+      "Japan Times": 13.3,
+      "The Diplomat": 4.2,
+      "Reason": 2.1,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 3.8,
+      "FOX News": 12.0,
+      "CNN": 11.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 31.8,
+      "Crime": 11.4,
+      "Health": 5.7,
+      "Disaster": 4.5,
+      "Economy": 3.4,
+      "Politics": 2.3
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "deadly"
+    ],
+    "top": [
+      {
+        "title": "Deadly Drinks: Who Killed Greta & Arno?",
+        "score": 47,
+        "source": "BBC"
+      },
+      {
+        "title": "Mother charged in deadly shooting of two girls",
+        "score": 46,
+        "source": "NBC"
+      },
+      {
+        "title": "Taliban-run Afghanistan claims strikes on Pakistan after deadly attack on mining project",
+        "score": 46,
+        "source": "Euronews"
+      },
+      {
+        "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+        "score": 45,
+        "source": "Guardian"
+      },
+      {
+        "title": "8 Killed, Nearly 80 Wounded After Ukrainian Missiles Slam Into Southern Russian City",
+        "score": 45,
+        "source": "ZeroHedge"
+      }
+    ]
   }
 ]
