@@ -1583,5 +1583,81 @@
         "source": "Dawn"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "score": 8.4,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 6.7,
+      "Al Jazeera": 16.0,
+      "CBS": 16.7,
+      "PBS": 0.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 30.0,
+      "DW": 7.5,
+      "France24": 12.5,
+      "Guardian": 15.6,
+      "The Hill": 4.0,
+      "ZeroHedge": 24.0,
+      "TOI": 4.3,
+      "ABC-AU": 8.0,
+      "Slate": 4.0,
+      "Vox": 10.0,
+      "Euronews": 14.0,
+      "CNBC": 6.7,
+      "ProPublica": 0.0,
+      "Dawn": 10.3,
+      "Japan Times": 6.7,
+      "The Diplomat": 7.3,
+      "Reason": 8.3,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 3.8,
+      "FOX News": 8.0,
+      "CNN": 9.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 46.2,
+      "Crime": 6.6,
+      "Health": 4.4,
+      "Disaster": 3.3,
+      "Economy": 3.3,
+      "Politics": 1.1
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "Multiple Senior Ukrainian Officers Killed In Car Bombing In Central Kyiv",
+        "score": 50,
+        "source": "ZeroHedge"
+      },
+      {
+        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+        "score": 49,
+        "source": "Guardian"
+      },
+      {
+        "title": "Obituaries Reveal What Russia Wouldn't: Nuclear Lab Blast Killed Top Scientists On Secret Military Project",
+        "score": 45,
+        "source": "ZeroHedge"
+      },
+      {
+        "title": "Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+        "score": 45,
+        "source": "CNN"
+      },
+      {
+        "title": "Road crashes killed 1.85 lakh in 2025, up 4.3% in a year",
+        "score": 41,
+        "source": "TOI"
+      }
+    ]
   }
 ]
