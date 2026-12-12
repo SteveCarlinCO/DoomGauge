@@ -1659,5 +1659,82 @@
         "source": "TOI"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "score": 9.8,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 20.0,
+      "BBC": 6.5,
+      "Al Jazeera": 20.0,
+      "CBS": 30.0,
+      "PBS": 10.0,
+      "ABC": 4.0,
+      "NBC": 24.0,
+      "Sky": 20.0,
+      "DW": 6.2,
+      "France24": 16.7,
+      "Guardian": 6.7,
+      "The Hill": 9.0,
+      "ZeroHedge": 24.0,
+      "TOI": 8.7,
+      "ABC-AU": 12.0,
+      "Slate": 8.0,
+      "Vox": 10.0,
+      "Euronews": 14.0,
+      "CNBC": 10.0,
+      "ProPublica": 0.0,
+      "Dawn": 0.0,
+      "Japan Times": 3.3,
+      "The Diplomat": 7.3,
+      "Reason": 8.3,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 12.0,
+      "FOX News": 16.0,
+      "CNN": 14.0,
+      "MSNBC": 14.3,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 41.9,
+      "Crime": 16.2,
+      "Disaster": 3.8,
+      "Economy": 1.9,
+      "Politics": 1.9,
+      "Health": 1.9
+    },
+    "top_keywords": [
+      "war",
+      "shooting",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+        "score": 60,
+        "source": "CBS"
+      },
+      {
+        "title": "Ukrainian general among 4 killed in Kyiv car bombing",
+        "score": 50,
+        "source": "CBS"
+      },
+      {
+        "title": "At least 1 killed in shooting at Islamic center in Milwaukee, police say; suspect dead",
+        "score": 49,
+        "source": "CBS"
+      },
+      {
+        "title": "Man killed in Islamic center shooting was a volunteer at the mosque",
+        "score": 49,
+        "source": "NBC"
+      },
+      {
+        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+        "score": 49,
+        "source": "Guardian"
+      }
+    ]
   }
 ]
