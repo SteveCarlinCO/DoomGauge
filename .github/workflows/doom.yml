@@ -2,7 +2,7 @@ name: Doom Gauge fetch
 
 on:
   schedule:
-    - cron: "17 * * * *"  # hourly, a few minutes past the hour
+    - cron: "17 */2 * * *"  # every 2 hours, a few minutes past the hour
   workflow_dispatch:       # manual "Run workflow" button
 
 jobs:
