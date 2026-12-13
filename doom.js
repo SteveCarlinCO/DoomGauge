@@ -194,6 +194,97 @@
   var lastVix = [];
   var vixOn = true;
 
+  // Generic chart overlays for the other doom indicators. Each is
+  // opt-in via its toggle button and draws either bars scaled to its
+  // own window peak (or fixedMax) or a line on the 0-100 axis (value
+  // times scale). fmt() feeds the hover readout, note() the stats line.
+  function fmtInt(n) {
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  var OVERLAYS = [
+    { key: "gdelt_history", btn: "gdeltToggle", label: "GDELT",
+      color: "#4dd0e1", type: "line", field: "value", scale: 20,
+      fmt: function (r) { return "GDELT " + r.value.toFixed(1) + "% of news"; },
+      note: function (rows) {
+        var peak = rows.reduce(function (a, b) { return b.value > a.value ? b : a; });
+        return '<div class="note">Cyan line: GDELT conflict coverage, share of worldwide news matching war/conflict keywords (plotted x20), peak ' +
+          peak.value.toFixed(1) + "% on " + peak.date + ".</div>";
+      } },
+    { key: "quake_history", btn: "quakeToggle", label: "QUAKE",
+      color: "#ff9f43", type: "bars", field: "count",
+      fmt: function (r) {
+        return "QUAKE " + r.count + " x M6+ (max M" + r.max_mag.toFixed(1) +
+          (r.place ? ", " + r.place : "") + ")";
+      },
+      note: function (rows) {
+        var total = rows.reduce(function (a, r) { return a + r.count; }, 0);
+        var big = rows.reduce(function (a, b) { return b.max_mag > a.max_mag ? b : a; });
+        return '<div class="note">Orange bars: USGS magnitude 6+ earthquakes, ' + total +
+          " in this window, biggest M" + big.max_mag.toFixed(1) + " (" +
+          esc(big.place) + ") on " + big.date + ".</div>";
+      } },
+    { key: "gdacs_history", btn: "gdacsToggle", label: "GDACS",
+      color: "#ff4757", type: "bars", field: "count",
+      fmt: function (r) {
+        return "GDACS " + r.count + " orange/red alert" + (r.count === 1 ? "" : "s");
+      },
+      note: function (rows) {
+        var total = rows.reduce(function (a, r) { return a + r.count; }, 0);
+        return '<div class="note">Red bars: GDACS orange and red disaster alerts, ' + total +
+          " in this window. The feed only carries recent events, so this series accumulates from Dec 2026.</div>";
+      } },
+    { key: "acled_history", btn: "acledToggle", label: "ACLED",
+      color: "#a4b0be", type: "bars", field: "fatalities",
+      fmt: function (r) { return "ACLED " + fmtInt(r.fatalities) + " reported deaths"; },
+      note: function (rows) {
+        var total = rows.reduce(function (a, r) { return a + r.fatalities; }, 0);
+        return '<div class="note">Grey bars: ACLED reported conflict fatalities, ' +
+          fmtInt(total) + " in this window.</div>";
+      } },
+    { key: "odds_history", btn: "oddsToggle", label: "ODDS",
+      color: "#1dd1a1", type: "line", field: "value", scale: 1,
+      fmt: function (r) { return "ODDS " + r.value.toFixed(1) + "%"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Teal line: Polymarket catastrophe basket, average Yes odds across ' +
+          last.markets + " active doom markets, latest " + last.value.toFixed(1) +
+          "% on " + last.date + ". Accumulates daily, no backfill.</div>";
+      } },
+    { key: "kp_history", btn: "solarToggle", label: "SOLAR",
+      color: "#a29bfe", type: "bars", field: "kp", fixedMax: 9,
+      fmt: function (r) { return "SOLAR Kp " + r.kp.toFixed(1); },
+      note: function (rows) {
+        var peak = rows.reduce(function (a, b) { return b.kp > a.kp ? b : a; });
+        return '<div class="note">Lavender bars: NOAA Kp geomagnetic index, daily max on the true 0-9 scale, peak Kp ' +
+          peak.kp.toFixed(1) + " on " + peak.date + ".</div>";
+      } },
+    { key: "neo_history", btn: "neoToggle", label: "ASTRO",
+      color: "#fd79a8", type: "bars", field: "count",
+      fmt: function (r) {
+        return "ASTRO " + r.count + " within 10 LD" +
+          (r.closest_ld != null ? " (closest " + r.closest_ld.toFixed(1) +
+            " LD: " + r.closest_name + ")" : "");
+      },
+      note: function (rows) {
+        var total = rows.reduce(function (a, r) { return a + r.count; }, 0);
+        return '<div class="note">Pink bars: NASA asteroids passing within 10 lunar distances, ' +
+          total + " in this window. Accumulates from Dec 2026.</div>";
+      } },
+    { key: "fire_history", btn: "fireToggle", label: "FIRE",
+      color: "#e17055", type: "bars", field: "fires",
+      fmt: function (r) {
+        return "FIRE " + fmtInt(r.fires) + " active, " + fmtInt(r.acres) + " acres";
+      },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Burnt orange bars: US wildfires (WFIGS), latest ' +
+          fmtInt(last.fires) + " active incidents and " + fmtInt(last.acres) +
+          " acres on " + last.date + ". Daily snapshots, accumulates.</div>";
+      } }
+  ];
+  var overlayData = {};
+  var overlayOn = {};
+
   function isoOf(d) {
     function p(n) { return (n < 10 ? "0" : "") + n; }
     return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
@@ -313,6 +404,49 @@
         'fill="#ffd166">VIX ' + lastV.close.toFixed(1) + "</text>");
     }
 
+    // Generic overlays (GDELT, quakes, GDACS, ACLED, odds, Kp,
+    // asteroids, wildfires) for whichever toggles are on.
+    var ovMaps = {};
+    var ovNotes = "";
+    OVERLAYS.forEach(function (cfg) {
+      if (!overlayOn[cfg.key]) return;
+      var rows = (overlayData[cfg.key] || []).filter(function (r) {
+        return r.date >= startIso && r.date <= lastDay.date;
+      });
+      if (!rows.length) return;
+      var map = {};
+      rows.forEach(function (r) { map[r.date] = r; });
+      ovMaps[cfg.key] = map;
+      if (cfg.type === "bars") {
+        var peak = cfg.fixedMax || rows.reduce(function (a, r) {
+          return Math.max(a, +r[cfg.field] || 0);
+        }, 0);
+        if (peak > 0) {
+          var obw = Math.max(2, Math.min(12, (iw / span) * 0.7));
+          rows.forEach(function (r) {
+            var v = +r[cfg.field] || 0;
+            if (!v) return;
+            var bh = (v / peak) * ih;
+            parts.push('<rect x="' + (X(r.date) - obw / 2).toFixed(1) +
+              '" y="' + (T + ih - bh).toFixed(1) + '" width="' + obw.toFixed(1) +
+              '" height="' + bh.toFixed(1) + '" fill="' + cfg.color +
+              '" fill-opacity="0.38" rx="1"><title>' + cfg.label + " " +
+              r.date + "</title></rect>");
+          });
+        }
+      } else if (rows.length > 1) {
+        var lp = rows.map(function (r, i) {
+          var v = Math.min(100, (+r[cfg.field] || 0) * (cfg.scale || 1));
+          return (i ? "L" : "M") + X(r.date).toFixed(1) + " " +
+            Y(v).toFixed(1);
+        }).join(" ");
+        parts.push('<path d="' + lp + '" fill="none" stroke="' + cfg.color +
+          '" stroke-width="1.6" stroke-opacity="0.9" stroke-linejoin="round" ' +
+          'stroke-linecap="round"><title>' + cfg.label + "</title></path>");
+      }
+      ovNotes += cfg.note(rows);
+    });
+
     // Line segments break across missing days so gaps stay honest.
     var segments = [], cur = [];
     days.forEach(function (h) {
@@ -356,6 +490,34 @@
       });
       hoverPts.sort(function (a, b) { return a.x - b.x; });
     }
+    // Overlay values join the hover readout; dates that only have
+    // overlay data get their own hover points.
+    hoverPts.forEach(function (p) {
+      p.ov = [];
+      OVERLAYS.forEach(function (cfg) {
+        var m = ovMaps[cfg.key];
+        if (m && m[p.date]) p.ov.push(cfg.fmt(m[p.date]));
+      });
+    });
+    var seenDates = {};
+    hoverPts.forEach(function (p) { seenDates[p.date] = 1; });
+    OVERLAYS.forEach(function (cfg) {
+      var m = ovMaps[cfg.key];
+      if (!m) return;
+      Object.keys(m).forEach(function (d) {
+        if (seenDates[d]) return;
+        seenDates[d] = 1;
+        var np = { x: X(d), y: Y(0), date: d, score: null, verdict: "",
+                   kevCount: 0, kevItems: [], vix: null, ov: [] };
+        OVERLAYS.forEach(function (c2) {
+          var m2 = ovMaps[c2.key];
+          if (m2 && m2[d]) np.ov.push(c2.fmt(m2[d]));
+        });
+        hoverPts.push(np);
+      });
+    });
+    hoverPts.sort(function (a, b) { return a.x - b.x; });
+
     segments.forEach(function (seg) {
       if (seg.length < 2) return;
       var line = seg.map(function (h, i) {
@@ -425,6 +587,9 @@
       if (vixOn && p.vix != null) {
         html += " · <b>VIX " + p.vix.toFixed(1) + "</b>";
       }
+      if (p.ov && p.ov.length) {
+        html += "<br>" + p.ov.map(function (s) { return esc(s); }).join(" · ");
+      }
       tip.innerHTML = html;
     }
     function nearest(clientX) {
@@ -484,7 +649,7 @@
           " days recorded in this window so far. History started " +
           sorted[0].date + " and the fetcher now keeps 365 days, so the " +
           "longer ranges fill in day by day.</div>"
-        : "") + kevNote + vixNote;
+        : "") + kevNote + vixNote + ovNotes;
   }
 
   function initKevToggle() {
@@ -508,6 +673,19 @@
     });
   }
   initVixToggle();
+
+  function initOverlayToggles() {
+    OVERLAYS.forEach(function (cfg) {
+      var btn = document.getElementById(cfg.btn);
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        overlayOn[cfg.key] = !overlayOn[cfg.key];
+        btn.classList.toggle("on", !!overlayOn[cfg.key]);
+        renderChart(lastHistory);
+      });
+    });
+  }
+  initOverlayToggles();
 
   function initRangeToggle() {
     var btns = document.querySelectorAll(".range-btn[data-range]");
@@ -1055,6 +1233,15 @@
       var d = res[0], history = res[1];
       lastKev = d.kev_history || [];
       lastVix = d.vix_history || [];
+      OVERLAYS.forEach(function (cfg) {
+        overlayData[cfg.key] = d[cfg.key] || [];
+      });
+      var clockEl = document.getElementById("clockBadge");
+      if (clockEl && d.doomsday_clock) {
+        clockEl.textContent = "DOOMSDAY CLOCK: " +
+          d.doomsday_clock.seconds + " SECONDS TO MIDNIGHT";
+        clockEl.hidden = false;
+      }
       document.getElementById("date").textContent = fmtDate(d.date);
       var color = renderGauge(d.score);
       var v = document.getElementById("verdict");

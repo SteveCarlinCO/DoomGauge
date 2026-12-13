@@ -15,6 +15,7 @@ body {
 }
 .brand { font-size: 13px; letter-spacing: 3px; color: #8b93a7; }
 .date { font-size: 11px; color: #8b93a7; }
+.clock { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: #ff5d5d; margin-left: 10px; }
 .hero { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin: 10px 0 6px; }
 .stale-badge {
   margin: 10px 0 0; padding: 9px 12px; text-align: center;

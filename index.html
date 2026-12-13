@@ -28,6 +28,7 @@
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4L2 8l4 4M10 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <span class="date" id="date">—</span>
+      <span class="clock" id="clockBadge" hidden title="Bulletin of the Atomic Scientists Doomsday Clock, 2026 setting"></span>
     </span>
   </header>
 
@@ -96,7 +97,7 @@
   </section>
 
   <section>
-    <h2><span id="historyTitle">LAST 30 DAYS</span><span class="range-toggle"><button id="kevToggle" class="range-btn on" title="Toggle CISA KEV hack bars">KEV</button><button id="vixToggle" class="range-btn on" title="Toggle VIX fear index line">VIX</button><button class="range-btn" data-range="7" title="Last 7 days">7D</button><button class="range-btn on" data-range="30" title="Last 30 days">30D</button><button class="range-btn" data-range="60" title="Last 60 days">60D</button><button class="range-btn" data-range="90" title="Last 90 days">90D</button><button class="range-btn" data-range="180" title="Last 180 days">180D</button><button class="range-btn" data-range="365" title="Last 365 days">365D</button></span></h2>
+    <h2><span id="historyTitle">LAST 30 DAYS</span><span class="range-toggle"><button id="kevToggle" class="range-btn on" title="Toggle CISA KEV hack bars">KEV</button><button id="vixToggle" class="range-btn on" title="Toggle VIX fear index line">VIX</button><button id="gdeltToggle" class="range-btn" title="Toggle GDELT conflict coverage line">GDELT</button><button id="quakeToggle" class="range-btn" title="Toggle USGS magnitude 6+ earthquake bars">QUAKE</button><button id="gdacsToggle" class="range-btn" title="Toggle GDACS orange/red disaster alert bars">GDACS</button><button id="acledToggle" class="range-btn" title="Toggle ACLED conflict fatality bars">ACLED</button><button id="oddsToggle" class="range-btn" title="Toggle Polymarket catastrophe odds line">ODDS</button><button id="solarToggle" class="range-btn" title="Toggle NOAA Kp geomagnetic bars">SOLAR</button><button id="neoToggle" class="range-btn" title="Toggle NASA close asteroid bars">ASTRO</button><button id="fireToggle" class="range-btn" title="Toggle US wildfire bars">FIRE</button><button class="range-btn" data-range="7" title="Last 7 days">7D</button><button class="range-btn on" data-range="30" title="Last 30 days">30D</button><button class="range-btn" data-range="60" title="Last 60 days">60D</button><button class="range-btn" data-range="90" title="Last 90 days">90D</button><button class="range-btn" data-range="180" title="Last 180 days">180D</button><button class="range-btn" data-range="365" title="Last 365 days">365D</button></span></h2>
     <div id="chart" class="chart"></div>
     <div id="chartTip" class="chart-tip"></div>
     <div id="chartStats" class="chart-stats"></div>

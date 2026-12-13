@@ -21,6 +21,20 @@ A daily index of how bleak the news is. Toy metric, straight face.
    with the KEV button. The gold line is the VIX daily close
    (`vix_history` inside `doom.json`, Stooq with a Yahoo fallback,
    trading days only), toggled with the VIX button.
+5. Eight more indicator overlays, each opt-in with its own toggle:
+   GDELT conflict coverage (line, plotted x20), USGS M6+ earthquakes,
+   GDACS orange/red alerts, ACLED conflict fatalities, Polymarket
+   catastrophe odds (line), NOAA Kp geomagnetic index (true 0-9 scale),
+   NASA asteroids within 10 lunar distances, and US wildfires (WFIGS).
+   GDELT, USGS and ACLED re-pull a full 365 days each run; Kp, NeoWs,
+   WFIGS and Polymarket publish only recent windows or snapshots, so
+   the fetcher merges them into the stored series and their history
+   accumulates. GDACS accumulates an event list (`gdacs_events`) for
+   the same reason. ACLED needs ACLED_API_KEY and ACLED_EMAIL from the
+   environment (repo secrets); without them it silently keeps the
+   previous series. The header badge is the Doomsday Clock setting
+   (85 seconds, 2026), a constant in the fetcher updated by hand each
+   January.
 
 ## Deploy
 

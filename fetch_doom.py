@@ -9,8 +9,10 @@ Designed to run hourly from GitHub Actions; also runs locally:
     python3 fetch_doom.py
 """
 import json
+import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -400,6 +402,24 @@ VIX_URLS = [
     ("https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX"
      "?range=1y&interval=1d"),
 ]
+GDELT_URL = ("https://api.gdeltproject.org/api/v2/doc/doc"
+             "?query=%28war%20OR%20conflict%20OR%20airstrike%20OR%20missile%29"
+             "&mode=timelinevol&format=json")
+USGS_URL = ("https://earthquake.usgs.gov/fdsnws/event/1/query"
+            "?format=geojson&minmagnitude=6&starttime={}&endtime={}")
+GDACS_URL = "https://www.gdacs.org/xml/rss.xml"
+KP_URL = "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json"
+NEO_URL = ("https://api.nasa.gov/neo/rest/v1/feed"
+           "?start_date={}&end_date={}&api_key={}")
+NEO_MAX_LUNAR = 10.0
+WFIGS_URL = ("https://services3.arcgis.com/T4QMspbfLg3qTGWY/arcgis/rest/"
+             "services/WFIGS_Incident_Locations_Current/FeatureServer/0/query")
+POLY_URL = "https://gamma-api.polymarket.com/public-search?q={}&limit_per_type=10"
+POLY_QUERIES = ["nuclear war", "us recession", "pandemic", "world war"]
+ACLED_AGG_URL = "https://api.acleddata.com/agg/agg"
+# Bulletin of the Atomic Scientists, set 2026-01-27. Update by hand each
+# January; there is no machine feed for it.
+DOOMSDAY_CLOCK = {"seconds": 85, "year": 2026}
 KEV_DAYS = 365
 KEV_ITEMS_PER_DAY = 3
 
@@ -487,6 +507,273 @@ def vix_series():
     for r in rows:
         deduped[r["date"]] = r
     return [deduped[d] for d in sorted(deduped)]
+
+
+def _json_fetch(url):
+    return json.loads(fetch(url))
+
+
+def merge_series(prev, fresh, days=365):
+    """Merge fresh rows into the previous series by date (fresh wins),
+    pruned to the trailing `days` window. Rows are dicts with a date.
+    Used by sources that only publish a recent window (Kp, NeoWs) or a
+    daily snapshot (Polymarket, WFIGS), so their history accumulates."""
+    by = {}
+    for row in (prev or []):
+        if isinstance(row, dict) and row.get("date"):
+            by[row["date"]] = row
+    for row in (fresh or []):
+        if isinstance(row, dict) and row.get("date"):
+            by[row["date"]] = row
+    cutoff = (datetime.now(DENVER).date()
+              - timedelta(days=days - 1)).isoformat()
+    return [by[d] for d in sorted(by) if d >= cutoff]
+
+
+def gdelt_series():
+    """GDELT conflict coverage: percent of worldwide news matching
+    war/conflict keywords, daily for 365 days, re-pulled in full each
+    run. Returns [{date, value}] or None on failure."""
+    now = datetime.now(timezone.utc)
+    start = now - timedelta(days=365)
+    url = (GDELT_URL + "&startdatetime=" + start.strftime("%Y%m%d%H%M%S")
+           + "&enddatetime=" + now.strftime("%Y%m%d%H%M%S"))
+    try:
+        points = _json_fetch(url)["timeline"][0]["data"]
+    except Exception as e:
+        print(f"GDELT fetch failed: {e}")
+        return None
+    rows = []
+    for p in points:
+        raw = str(p.get("date", ""))
+        if len(raw) < 8:
+            continue
+        try:
+            rows.append({"date": f"{raw[0:4]}-{raw[4:6]}-{raw[6:8]}",
+                         "value": round(float(p["value"]), 3)})
+        except (KeyError, TypeError, ValueError):
+            continue
+    return rows or None
+
+
+def quake_series():
+    """USGS magnitude 6+ earthquakes per day, trailing 365 days, rebuilt
+    from the event API each run. [{date, count, max_mag, place}] or None."""
+    end = datetime.now(timezone.utc).date()
+    start = end - timedelta(days=365)
+    try:
+        feats = _json_fetch(USGS_URL.format(start.isoformat(),
+                                            end.isoformat()))["features"]
+    except Exception as e:
+        print(f"USGS fetch failed: {e}")
+        return None
+    by = {}
+    for f in feats:
+        props = f.get("properties") or {}
+        ts, mag = props.get("time"), props.get("mag")
+        if ts is None or mag is None:
+            continue
+        day = datetime.fromtimestamp(ts / 1000, timezone.utc) \
+            .date().isoformat()
+        e = by.setdefault(day, {"date": day, "count": 0, "max_mag": 0,
+                                "place": ""})
+        e["count"] += 1
+        if mag > e["max_mag"]:
+            e["max_mag"] = mag
+            e["place"] = props.get("place") or ""
+    return [by[d] for d in sorted(by)]
+
+
+def gdacs_fresh_events():
+    """Orange and Red GDACS alerts in the current RSS feed as
+    [{id, date, type, level, name}]. The feed only holds recent events,
+    so the caller accumulates these into a stored event list."""
+    try:
+        root = ET.fromstring(fetch(GDACS_URL))
+    except Exception as e:
+        print(f"GDACS fetch failed: {e}")
+        return None
+    out = []
+    for item in root.iter("item"):
+        fields = {}
+        for child in item:
+            fields[child.tag.split("}")[-1]] = (child.text or "").strip()
+        level = fields.get("alertlevel", "")
+        if level not in ("Orange", "Red"):
+            continue
+        day = ""
+        for key in ("fromdate", "pubDate"):
+            raw = fields.get(key, "")
+            for fmt in ("%a, %d %b %Y %H:%M:%S %Z", "%d/%m/%Y %H:%M:%S"):
+                try:
+                    day = datetime.strptime(raw, fmt).date().isoformat()
+                    break
+                except ValueError:
+                    continue
+            if day:
+                break
+        if not day:
+            continue
+        out.append({"id": fields.get("eventid", ""), "date": day,
+                    "type": fields.get("eventtype", ""), "level": level,
+                    "name": fields.get("title", "")[:80]})
+    return out
+
+
+def gdacs_build(events):
+    """Group accumulated GDACS events into the per-day chart series."""
+    by = {}
+    for ev in events or []:
+        e = by.setdefault(ev["date"], {"date": ev["date"], "count": 0,
+                                       "items": []})
+        e["count"] += 1
+        if len(e["items"]) < 3:
+            e["items"].append({"type": ev.get("type", ""),
+                               "level": ev.get("level", ""),
+                               "name": ev.get("name", "")})
+    return [by[d] for d in sorted(by)]
+
+
+def kp_fresh():
+    """Daily max Kp from NOAA SWPC (rolling recent window of 3-hourly
+    values). Caller merges into the stored series. [{date, kp}] or None."""
+    try:
+        data = _json_fetch(KP_URL)
+    except Exception as e:
+        print(f"KP fetch failed: {e}")
+        return None
+    by = {}
+    for row in data:
+        try:
+            if isinstance(row, dict):
+                day, kp = str(row["time_tag"])[:10], float(row["Kp"])
+            else:  # older array-of-arrays shape
+                day, kp = str(row[0])[:10], float(row[1])
+        except (KeyError, TypeError, ValueError, IndexError):
+            continue
+        if day not in by or kp > by[day]["kp"]:
+            by[day] = {"date": day, "kp": kp}
+    return [by[d] for d in sorted(by)] or None
+
+
+def neo_fresh():
+    """NASA NeoWs feed for the last 8 days: asteroids passing within
+    NEO_MAX_LUNAR lunar distances per day, plus the day's closest
+    approach. [{date, count, closest_ld, closest_name}] or None."""
+    key = os.environ.get("NASA_API_KEY") or "DEMO_KEY"
+    end = datetime.now(timezone.utc).date()
+    start = end - timedelta(days=7)
+    try:
+        by_day = _json_fetch(NEO_URL.format(start.isoformat(),
+                                            end.isoformat(),
+                                            key))["near_earth_objects"]
+    except Exception as e:
+        print(f"NEO fetch failed: {e}")
+        return None
+    rows = []
+    for day in sorted(by_day):
+        count = 0
+        closest_ld, closest_name = None, ""
+        for obj in by_day[day]:
+            for approach in obj.get("close_approach_data") or []:
+                try:
+                    ld = float(approach["miss_distance"]["lunar"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if closest_ld is None or ld < closest_ld:
+                    closest_ld, closest_name = ld, obj.get("name", "")
+                if ld < NEO_MAX_LUNAR:
+                    count += 1
+        rows.append({"date": day, "count": count,
+                     "closest_ld": (round(closest_ld, 1)
+                                    if closest_ld is not None else None),
+                     "closest_name": closest_name})
+    return rows or None
+
+
+def fire_fresh(today):
+    """Current US wildfire snapshot from WFIGS: active incident count and
+    total acres, stored against today. [{date, fires, acres}] or None."""
+    base = WFIGS_URL + "?"
+    try:
+        counted = _json_fetch(base + urllib.parse.urlencode(
+            {"where": "1=1", "returnCountOnly": "true", "f": "json"}))
+        stats = _json_fetch(base + urllib.parse.urlencode({
+            "where": "1=1",
+            "outStatistics": json.dumps([{
+                "statisticType": "sum", "onStatisticField": "IncidentSize",
+                "outStatisticFieldName": "acres"}]),
+            "f": "json"}))
+        fires = int(counted["count"])
+        acres = stats["features"][0]["attributes"]["acres"] or 0
+    except Exception as e:
+        print(f"WFIGS fetch failed: {e}")
+        return None
+    return [{"date": today, "fires": fires, "acres": round(float(acres))}]
+
+
+def odds_fresh(today):
+    """Polymarket catastrophe basket: average Yes price (percent) across
+    active, liquid markets matching doom queries. One point per day,
+    accumulated by the caller. [{date, value, markets}] or None."""
+    prices = []
+    for q in POLY_QUERIES:
+        try:
+            data = _json_fetch(POLY_URL.format(urllib.parse.quote(q)))
+        except Exception as e:
+            print(f"Polymarket search failed ({q}): {e}")
+            continue
+        for event in data.get("events") or []:
+            for m in event.get("markets") or []:
+                if m.get("closed") or not m.get("active"):
+                    continue
+                try:
+                    outcomes = json.loads(m.get("outcomes") or "[]")
+                    raw_prices = json.loads(m.get("outcomePrices") or "[]")
+                    volume = float(m.get("volume") or 0)
+                except (TypeError, ValueError):
+                    continue
+                if outcomes[:1] != ["Yes"] or not raw_prices \
+                        or volume < 10000:
+                    continue
+                try:
+                    prices.append(float(raw_prices[0]) * 100)
+                except (TypeError, ValueError):
+                    continue
+    if not prices:
+        return None
+    return [{"date": today, "value": round(sum(prices) / len(prices), 1),
+             "markets": len(prices)}]
+
+
+def acled_series():
+    """ACLED reported conflict fatalities per day, trailing 365 days.
+    Needs ACLED_API_KEY and ACLED_EMAIL in the environment (repo
+    secrets passed by the workflow); returns None when unconfigured or
+    on failure, and the caller keeps the previous series."""
+    key = os.environ.get("ACLED_API_KEY")
+    email = os.environ.get("ACLED_EMAIL")
+    if not key or not email:
+        return None
+    end = datetime.now(timezone.utc).date()
+    start = end - timedelta(days=365)
+    params = {"key": key, "email": email, "group_by": "event_date",
+              "event_date": f"{start.isoformat()}|{end.isoformat()}",
+              "event_date_where": "BETWEEN", "limit": 400}
+    try:
+        rows_in = _json_fetch(ACLED_AGG_URL + "?"
+                              + urllib.parse.urlencode(params))["data"]
+    except Exception as e:
+        print(f"ACLED fetch failed: {e}")
+        return None
+    rows = []
+    for r in rows_in:
+        try:
+            rows.append({"date": r["event_date"],
+                         "fatalities": int(r["fatalities"])})
+        except (KeyError, TypeError, ValueError):
+            continue
+    return rows or None
 
 
 def mark_stale(feeds_ok, total_heads, n_feeds):
@@ -656,6 +943,58 @@ def main():
     else:
         print(f"VIX {len(vix)} trading days, latest close {vix[-1]['close']}")
 
+    # The other doom indicators. Full re-pull series (GDELT, USGS, ACLED)
+    # fall back to the previous doom.json on failure; windowed or
+    # snapshot sources (Kp, NeoWs, WFIGS, Polymarket) merge into the
+    # stored series so their history accumulates run over run. GDACS
+    # accumulates an event list and derives its series from it. None of
+    # them may fail the run.
+    prev = load("doom.json", {})
+    if not isinstance(prev, dict):
+        prev = {}
+
+    gdelt = gdelt_series()
+    if gdelt is None:
+        gdelt = prev.get("gdelt_history")
+    quake = quake_series()
+    if quake is None:
+        quake = prev.get("quake_history")
+    acled = acled_series()
+    if acled is None:
+        acled = prev.get("acled_history")
+
+    fresh = kp_fresh()
+    kp = merge_series(prev.get("kp_history"), fresh) \
+        if fresh else prev.get("kp_history")
+    fresh = neo_fresh()
+    neo = merge_series(prev.get("neo_history"), fresh) \
+        if fresh else prev.get("neo_history")
+    fresh = fire_fresh(today)
+    fire = merge_series(prev.get("fire_history"), fresh) \
+        if fresh else prev.get("fire_history")
+    fresh = odds_fresh(today)
+    odds = merge_series(prev.get("odds_history"), fresh) \
+        if fresh else prev.get("odds_history")
+
+    gdacs_events = prev.get("gdacs_events") or []
+    fresh_events = gdacs_fresh_events()
+    if fresh_events is not None:
+        by_id = {e.get("id"): e for e in gdacs_events if e.get("id")}
+        for e in fresh_events:
+            if e.get("id"):
+                by_id[e["id"]] = e
+        gdacs_cutoff = (now_denver.date()
+                        - timedelta(days=365)).isoformat()
+        gdacs_events = [e for e in by_id.values()
+                        if e.get("date", "") >= gdacs_cutoff]
+        gdacs_events.sort(key=lambda e: e["date"])
+    gdacs = gdacs_build(gdacs_events)
+
+    print(f"Indicators: gdelt={len(gdelt or [])} quake={len(quake or [])} "
+          f"gdacs={len(gdacs)} acled={len(acled or [])} "
+          f"odds={len(odds or [])} kp={len(kp or [])} "
+          f"neo={len(neo or [])} fire={len(fire or [])}")
+
     doom = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "fetched_at": now_denver.strftime("%Y-%m-%d %H:%M %Z"),
@@ -683,6 +1022,16 @@ def main():
         "all_headlines": all_headlines,
         "kev_history": kev,
         "vix_history": vix,
+        "gdelt_history": gdelt,
+        "quake_history": quake,
+        "gdacs_history": gdacs,
+        "gdacs_events": gdacs_events,
+        "acled_history": acled,
+        "odds_history": odds,
+        "kp_history": kp,
+        "neo_history": neo,
+        "fire_history": fire,
+        "doomsday_clock": DOOMSDAY_CLOCK,
     }
     save("doom.json", doom)
     save("history.json", history)
