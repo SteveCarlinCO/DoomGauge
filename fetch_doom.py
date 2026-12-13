@@ -403,7 +403,7 @@ def kev_series():
     """Daily CISA KEV additions for the last KEV_DAYS days, rebuilt from the
     full catalog each run (so the chart backfills instantly). Returns
     [{date, count, items: [{cve, product}]}] or None on any failure; the
-    caller keeps the previous kev_history.json when this returns None."""
+    caller keeps the previous series when this returns None."""
     try:
         cat = json.loads(fetch(KEV_URL))
         vulns = cat["vulnerabilities"]
@@ -616,6 +616,7 @@ def main():
         "unique_stories": len(unique),
         "keyword_tally": keyword_tally,
         "all_headlines": all_headlines,
+        "kev_history": kev,
     }
     save("doom.json", doom)
     save("history.json", history)
