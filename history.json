@@ -1739,5 +1739,85 @@
     ],
     "headline_score": 10.1,
     "world_score": 13.0
+  },
+  {
+    "date": "2026-12-13",
+    "score": 12.3,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 10.7,
+      "Al Jazeera": 16.0,
+      "CBS": 10.0,
+      "PBS": 15.0,
+      "ABC": 8.0,
+      "NBC": 4.0,
+      "Sky": 40.0,
+      "DW": 7.0,
+      "France24": 16.7,
+      "Guardian": 17.8,
+      "The Hill": 12.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 5.0,
+      "TOI": 2.2,
+      "ABC-AU": 12.0,
+      "Slate": 4.0,
+      "Vox": 10.0,
+      "Euronews": 14.0,
+      "CNBC": 13.3,
+      "ProPublica": 0.0,
+      "Dawn": 10.3,
+      "Japan Times": 3.3,
+      "The Diplomat": 7.3,
+      "Reason": 8.3,
+      "The Hindu": 6.7,
+      "Jerusalem Post": 23.1,
+      "FOX News": 4.0,
+      "CNN": 15.0,
+      "MSNBC": 14.3,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 28.3,
+      "Crime": 15.1,
+      "Economy": 3.8,
+      "Disaster": 2.8,
+      "Politics": 1.9,
+      "Health": 0.9
+    },
+    "top_keywords": [
+      "war",
+      "deadly",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "19 year-old’s deadly shooting at Milwaukee mosque was ‘targeted attack,’ police say",
+        "score": 60,
+        "source": "The Hill"
+      },
+      {
+        "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+        "score": 49,
+        "source": "Sky"
+      },
+      {
+        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+        "score": 49,
+        "source": "Guardian"
+      },
+      {
+        "title": "Mom of U.S. soldier killed in Iran war: \"I just want them to be honest with me about what happened\"",
+        "score": 47,
+        "source": "CBS"
+      },
+      {
+        "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+        "score": 46,
+        "source": "France24"
+      }
+    ],
+    "headline_score": 9.7,
+    "world_score": 18.5
   }
 ]
