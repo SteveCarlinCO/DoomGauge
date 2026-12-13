@@ -191,6 +191,8 @@
   var chartPts = [];
   var lastKev = [];
   var kevOn = true;
+  var lastVix = [];
+  var vixOn = true;
 
   function isoOf(d) {
     function p(n) { return (n < 10 ? "0" : "") + n; }
@@ -284,6 +286,33 @@
         maxKev + "/day</text>");
     }
 
+    // VIX daily closes: gold line on the same 0-100 axis (VIX points
+    // roughly equal percent). Trading days only, so consecutive closes
+    // connect straight across weekends instead of breaking.
+    var vixByDate = {};
+    var vixDays = [];
+    if (vixOn) {
+      lastVix.forEach(function (v) {
+        if (v.date >= startIso && v.date <= lastDay.date) {
+          vixByDate[v.date] = v;
+          vixDays.push(v);
+        }
+      });
+    }
+    if (vixDays.length > 1) {
+      var vpath = vixDays.map(function (v, i) {
+        return (i ? "L" : "M") + X(v.date).toFixed(1) + " " +
+          Y(v.close).toFixed(1);
+      }).join(" ");
+      parts.push('<path d="' + vpath + '" fill="none" stroke="#ffd166" ' +
+        'stroke-width="1.6" stroke-opacity="0.9" stroke-linejoin="round" ' +
+        'stroke-linecap="round"><title>VIX close</title></path>');
+      var lastV = vixDays[vixDays.length - 1];
+      parts.push('<text x="' + X(lastV.date) + '" y="' +
+        (Y(lastV.close) - 5) + '" text-anchor="end" font-size="9" ' +
+        'fill="#ffd166">VIX ' + lastV.close.toFixed(1) + "</text>");
+    }
+
     // Line segments break across missing days so gaps stay honest.
     var segments = [], cur = [];
     days.forEach(function (h) {
@@ -296,9 +325,11 @@
 
     chartPts = days.map(function (h) {
       var k = kevByDate[h.date];
+      var v = vixByDate[h.date];
       return { x: X(h.date), y: Y(h.score), date: h.date,
                score: h.score, verdict: h.verdict || "",
-               kevCount: k ? k.count : 0, kevItems: k ? k.items : [] };
+               kevCount: k ? k.count : 0, kevItems: k ? k.items : [],
+               vix: v ? v.close : null };
     });
     var hoverPts = chartPts.slice();
     if (kevOn) {
@@ -307,7 +338,20 @@
           hoverPts.push({ x: X(k.date),
             y: T + ih - (k.count / Math.max(1, maxKev)) * ih,
             date: k.date, score: null, verdict: "",
-            kevCount: k.count, kevItems: k.items });
+            kevCount: k.count, kevItems: k.items, vix: null });
+        }
+      });
+      hoverPts.sort(function (a, b) { return a.x - b.x; });
+    }
+    if (vixOn) {
+      hoverPts.forEach(function (p) {
+        if (p.vix == null && vixByDate[p.date]) p.vix = vixByDate[p.date].close;
+      });
+      vixDays.forEach(function (v) {
+        if (!hoverPts.some(function (p) { return p.date === v.date; })) {
+          hoverPts.push({ x: X(v.date), y: Y(v.close), date: v.date,
+            score: null, verdict: "", kevCount: 0, kevItems: [],
+            vix: v.close });
         }
       });
       hoverPts.sort(function (a, b) { return a.x - b.x; });
@@ -378,6 +422,9 @@
           }).join(", ") + (p.kevCount > p.kevItems.length ? ", …" : "");
         }
       }
+      if (vixOn && p.vix != null) {
+        html += " · <b>VIX " + p.vix.toFixed(1) + "</b>";
+      }
       tip.innerHTML = html;
     }
     function nearest(clientX) {
@@ -418,6 +465,17 @@
         kevPeak.date + ". KEV lists vulnerabilities with confirmed " +
         "active exploitation.</div>";
     }
+    var vixNote = "";
+    if (vixOn && vixDays.length) {
+      var vixPeak = vixDays.reduce(function (a, b) {
+        return b.close > a.close ? b : a;
+      });
+      var vixLast = vixDays[vixDays.length - 1];
+      vixNote = '<div class="note">Gold line: VIX close (the market ' +
+        "fear index), latest " + vixLast.close.toFixed(1) + " on " +
+        vixLast.date + ", peak " + vixPeak.close.toFixed(1) + " on " +
+        vixPeak.date + " in this window.</div>";
+    }
     statsEl.innerHTML = "Average <b>" + avgAll.toFixed(1) + "%</b> · High <b>" +
       hi.score.toFixed(1) + "%</b> (" + hi.date + ") · Low <b>" +
       lo.score.toFixed(1) + "%</b> (" + lo.date + ")" + changeTxt +
@@ -426,7 +484,7 @@
           " days recorded in this window so far. History started " +
           sorted[0].date + " and the fetcher now keeps 365 days, so the " +
           "longer ranges fill in day by day.</div>"
-        : "") + kevNote;
+        : "") + kevNote + vixNote;
   }
 
   function initKevToggle() {
@@ -439,6 +497,17 @@
     });
   }
   initKevToggle();
+
+  function initVixToggle() {
+    var btn = document.getElementById("vixToggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      vixOn = !vixOn;
+      btn.classList.toggle("on", vixOn);
+      renderChart(lastHistory);
+    });
+  }
+  initVixToggle();
 
   function initRangeToggle() {
     var btns = document.querySelectorAll(".range-btn[data-range]");
@@ -963,7 +1032,9 @@
     function shut() { modal.hidden = true; }
     btn.addEventListener("click", function () {
       code.value = '<iframe src="https://stevecarlinco.github.io/DoomGauge/?embed=1" ' +
-        'style="width:100%;max-width:600px;height:400px;border:0" title="Doom Gauge"></iframe>';
+        'style="width:100%;max-width:600px;height:400px;border:0" title="Doom Gauge"></iframe>' +
+        '\n<div><a href="https://stevecarlinco.github.io/DoomGauge/" ' +
+        'target="_blank" rel="noopener">Doom Gauge</a></div>';
       modal.hidden = false;
     });
     close.addEventListener("click", shut);
@@ -983,6 +1054,7 @@
     .then(function (res) {
       var d = res[0], history = res[1];
       lastKev = d.kev_history || [];
+      lastVix = d.vix_history || [];
       document.getElementById("date").textContent = fmtDate(d.date);
       var color = renderGauge(d.score);
       var v = document.getElementById("verdict");

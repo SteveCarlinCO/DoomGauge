@@ -395,6 +395,11 @@ def make_og_image(score, verdict_text, date_str, n_sources, path):
 
 KEV_URL = ("https://www.cisa.gov/sites/default/files/feeds/"
            "known_exploited_vulnerabilities.json")
+VIX_URLS = [
+    "https://stooq.com/q/d/l/?s=%5Evix&i=d",
+    ("https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX"
+     "?range=1y&interval=1d"),
+]
 KEV_DAYS = 365
 KEV_ITEMS_PER_DAY = 3
 
@@ -431,6 +436,57 @@ def headline_topics(title, topic_pats):
     """Names of every topic bucket with at least one keyword hit in title."""
     return [t for t, pats in topic_pats.items()
             if any(p.search(title) for p in pats)]
+
+
+def vix_series():
+    """Daily VIX closes for the trailing 365 days as
+    [{"date": "YYYY-MM-DD", "close": float}], oldest first, or None on
+    failure. Stooq's free daily CSV first, Yahoo's chart API as fallback.
+    The bot re-pulls the full window each run, so the series self-heals
+    and backfills instantly. VIX trades weekdays only, so gaps are
+    normal and the chart connects consecutive closes."""
+    cutoff = (datetime.now(timezone.utc).date()
+              - timedelta(days=365)).isoformat()
+    rows = []
+    try:
+        text = fetch(VIX_URLS[0])
+        if isinstance(text, bytes):
+            text = text.decode("utf-8", "replace")
+        for line in text.splitlines()[1:]:
+            parts = [p.strip() for p in line.split(",")]
+            if len(parts) < 5 or not parts[0][:4].isdigit():
+                continue
+            try:
+                close = float(parts[4])
+            except ValueError:
+                continue
+            if parts[0] >= cutoff:
+                rows.append({"date": parts[0], "close": round(close, 2)})
+    except Exception as e:
+        print(f"VIX stooq fetch failed: {e}")
+    if not rows:
+        try:
+            raw = fetch(VIX_URLS[1])
+            result = json.loads(raw)["chart"]["result"][0]
+            stamps = result.get("timestamp") or []
+            closes = (result.get("indicators", {}).get("quote", [{}])[0]
+                      .get("close") or [])
+            for ts, close in zip(stamps, closes):
+                if close is None:
+                    continue
+                day = datetime.fromtimestamp(ts, timezone.utc) \
+                    .date().isoformat()
+                if day >= cutoff:
+                    rows.append({"date": day, "close": round(close, 2)})
+        except Exception as e:
+            print(f"VIX yahoo fetch failed: {e}")
+    if not rows:
+        return None
+    rows.sort(key=lambda r: r["date"])
+    deduped = {}
+    for r in rows:
+        deduped[r["date"]] = r
+    return [deduped[d] for d in sorted(deduped)]
 
 
 def mark_stale(feeds_ok, total_heads, n_feeds):
@@ -591,6 +647,15 @@ def main():
         print(f"KEV {len(kev)} days with additions, "
               f"{sum(k['count'] for k in kev)} additions in {KEV_DAYS} days")
 
+    # Same deal for the VIX line: on failure keep the previous series.
+    vix = vix_series()
+    if vix is None:
+        prev_doom = load("doom.json", {})
+        vix = prev_doom.get("vix_history") if isinstance(prev_doom, dict) else None
+        print("VIX kept previous series from doom.json")
+    else:
+        print(f"VIX {len(vix)} trading days, latest close {vix[-1]['close']}")
+
     doom = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "fetched_at": now_denver.strftime("%Y-%m-%d %H:%M %Z"),
@@ -617,6 +682,7 @@ def main():
         "keyword_tally": keyword_tally,
         "all_headlines": all_headlines,
         "kev_history": kev,
+        "vix_history": vix,
     }
     save("doom.json", doom)
     save("history.json", history)

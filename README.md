@@ -18,7 +18,9 @@ A daily index of how bleak the news is. Toy metric, straight face.
 4. The history chart's blue bars are CISA KEV additions per day
    (`kev_history` inside `doom.json`, rebuilt from the full KEV catalog
    each run, last 365 days, so it backfills immediately). Toggle them
-   with the KEV button.
+   with the KEV button. The gold line is the VIX daily close
+   (`vix_history` inside `doom.json`, Stooq with a Yahoo fallback,
+   trading days only), toggled with the VIX button.
 
 ## Deploy
 
