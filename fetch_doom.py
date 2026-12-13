@@ -615,27 +615,48 @@ def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
 def gdelt_series():
     """GDELT conflict coverage: percent of worldwide news matching
     war/conflict keywords, daily for 365 days, re-pulled in full each
-    run. Returns [{date, value}] or None on failure."""
+    run. Returns [{date, value}] or None on failure. Tries the
+    start/end-datetime form first, then timespan forms: the DOC API is
+    picky and answers some parameter shapes with plain-text errors, so
+    each attempt logs what came back."""
     now = datetime.now(timezone.utc)
     start = now - timedelta(days=365)
-    url = (GDELT_URL + "&startdatetime=" + start.strftime("%Y%m%d%H%M%S")
-           + "&enddatetime=" + now.strftime("%Y%m%d%H%M%S"))
-    try:
-        points = _json_fetch(url)["timeline"][0]["data"]
-    except Exception as e:
-        print(f"GDELT fetch failed: {e}")
-        return None
-    rows = []
-    for p in points:
-        raw = str(p.get("date", ""))
-        if len(raw) < 8:
-            continue
+    urls = [
+        GDELT_URL + "&startdatetime=" + start.strftime("%Y%m%d%H%M%S")
+        + "&enddatetime=" + now.strftime("%Y%m%d%H%M%S"),
+        GDELT_URL + "&timespan=365d",
+        GDELT_URL + "&timespan=12m",
+    ]
+    for url in urls:
         try:
-            rows.append({"date": f"{raw[0:4]}-{raw[4:6]}-{raw[6:8]}",
-                         "value": round(float(p["value"]), 3)})
-        except (KeyError, TypeError, ValueError):
+            raw = fetch(url)
+            if isinstance(raw, bytes):
+                raw = raw.decode("utf-8", "replace")
+            data = json.loads(raw)
+            series = data["timeline"]
+            points = max((s.get("data") or [] for s in series), key=len)
+        except Exception as e:
+            snippet = ""
+            try:
+                snippet = str(raw)[:120].replace("\n", " ")
+            except Exception:
+                pass
+            print(f"GDELT attempt failed ({e}); response starts: {snippet}")
             continue
-    return rows or None
+        rows = []
+        for p in points:
+            raw_date = str(p.get("date", ""))
+            if len(raw_date) < 8:
+                continue
+            try:
+                rows.append({"date": f"{raw_date[0:4]}-{raw_date[4:6]}-"
+                             f"{raw_date[6:8]}",
+                             "value": round(float(p["value"]), 3)})
+            except (KeyError, TypeError, ValueError):
+                continue
+        if rows:
+            return rows
+    return None
 
 
 def quake_series():
