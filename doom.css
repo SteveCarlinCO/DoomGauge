@@ -59,7 +59,12 @@ h2 { font-size: 11px; letter-spacing: 2px; color: #8b93a7; font-weight: 600; mar
 .day .lbl { font-size: 10px; color: #8b93a7; margin-top: 5px; }
 .day.today .bar { box-shadow: 0 0 0 2px rgba(255,255,255,0.25); }
 .day.today .lbl { color: #e8eaf0; font-weight: 700; }
-.range-toggle { float: right; display: inline-flex; gap: 4px; }
+.range-toggle { float: right; display: inline-flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.chart svg { width: 100%; height: auto; display: block; }
+.chart-tip { min-height: 20px; font-size: 12.5px; color: #aab0c2; margin-top: 6px; }
+.chart-tip b { color: #e8eaf0; }
+.chart-stats { font-size: 12.5px; color: #aab0c2; margin-top: 2px; }
+.chart-stats b { color: #e8eaf0; }
 .range-btn {
   background: none; border: 1px solid rgba(255,255,255,0.15); border-radius: 6px;
   color: #8b93a7; font-size: 10px; letter-spacing: 1px; padding: 3px 8px; cursor: pointer;

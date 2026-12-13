@@ -186,47 +186,199 @@
     });
   }
 
-  var historyRange = 7;
+  var historyRange = 30;
   var lastHistory = [];
+  var chartPts = [];
 
-  function renderWeek(history) {
+  function isoOf(d) {
+    function p(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  }
+
+  function dayDiff(aIso, bIso) {
+    // whole days from aIso to bIso, both "YYYY-MM-DD"
+    return Math.round((new Date(bIso + "T12:00:00") -
+      new Date(aIso + "T12:00:00")) / 86400000);
+  }
+
+  function fmtShort(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  }
+
+  function renderChart(history) {
     lastHistory = history;
-    var el = document.getElementById("week");
-    var days = history.slice(-historyRange);
-    if (!days.length) {
+    var el = document.getElementById("chart");
+    var tip = document.getElementById("chartTip");
+    var statsEl = document.getElementById("chartStats");
+    document.getElementById("historyTitle").textContent =
+      historyRange === 7 ? "THE WEEK" : "LAST " + historyRange + " DAYS";
+    if (!history.length) {
       el.innerHTML = '<div class="empty">History builds up day by day.</div>';
+      tip.textContent = "";
+      statsEl.innerHTML = "";
+      chartPts = [];
       return;
     }
-    var today = days[days.length - 1].date;
-    var showLabels = historyRange <= 7;
-    el.innerHTML = days.map(function (h) {
-      var c = bandColor(h.score);
-      var d = new Date(h.date + "T12:00:00");
-      var lbl = showLabels
-        ? '<div class="lbl">' + "SMTWTFS"[d.getDay()] + "</div>"
-        : "";
-      var cls = h.date === today ? "day today" : "day";
-      return '<div class="' + cls + '" title="' + h.date + ": " + h.score + '%">' +
-        '<div class="bar" style="height:' +
-        Math.max(4, h.score) + "px;background:" + c + ';"></div>' + lbl + "</div>";
-    }).join("");
-    document.getElementById("historyTitle").textContent =
-      historyRange <= 7 ? "THE WEEK" : "THE MONTH";
+    var sorted = history.slice().sort(function (a, b) {
+      return a.date < b.date ? -1 : a.date > b.date ? 1 : 0;
+    });
+    var lastDay = sorted[sorted.length - 1];
+    var end = new Date(lastDay.date + "T12:00:00");
+    var start = new Date(end);
+    start.setDate(start.getDate() - (historyRange - 1));
+    var startIso = isoOf(start);
+    var days = sorted.filter(function (h) {
+      return h.date >= startIso && h.date <= lastDay.date;
+    });
+    if (!days.length) days = [lastDay];
+
+    var W = 640, H = 232, L = 36, R = 12, T = 12, B = 26;
+    var iw = W - L - R, ih = H - T - B;
+    var span = Math.max(1, historyRange - 1);
+    function X(iso) { return L + (dayDiff(startIso, iso) / span) * iw; }
+    function Y(s) { return T + ih - (Math.min(100, Math.max(0, s)) / 100) * ih; }
+
+    var color = bandColor(lastDay.score);
+    var parts = [];
+    [0, 25, 50, 75, 100].forEach(function (g) {
+      parts.push('<line x1="' + L + '" y1="' + Y(g) + '" x2="' + (W - R) +
+        '" y2="' + Y(g) + '" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>' +
+        '<text x="' + (L - 6) + '" y="' + (Y(g) + 3) +
+        '" text-anchor="end" font-size="9" fill="#8b93a7">' + g + "</text>");
+    });
+    [15, 30, 50].forEach(function (g) {
+      parts.push('<line x1="' + L + '" y1="' + Y(g) + '" x2="' + (W - R) +
+        '" y2="' + Y(g) + '" stroke="' + bandColor(g + 1) +
+        '" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4"/>');
+    });
+
+    // Line segments break across missing days so gaps stay honest.
+    var segments = [], cur = [];
+    days.forEach(function (h) {
+      if (cur.length && dayDiff(cur[cur.length - 1].date, h.date) > 1) {
+        segments.push(cur); cur = [];
+      }
+      cur.push(h);
+    });
+    if (cur.length) segments.push(cur);
+
+    chartPts = days.map(function (h) {
+      return { x: X(h.date), y: Y(h.score), date: h.date,
+               score: h.score, verdict: h.verdict || "" };
+    });
+    segments.forEach(function (seg) {
+      if (seg.length < 2) return;
+      var line = seg.map(function (h, i) {
+        return (i ? "L" : "M") + X(h.date).toFixed(1) + " " + Y(h.score).toFixed(1);
+      }).join(" ");
+      parts.push('<path d="' + line + " L" + X(seg[seg.length - 1].date).toFixed(1) +
+        " " + Y(0) + " L" + X(seg[0].date).toFixed(1) + " " + Y(0) +
+        ' Z" fill="' + color + '" fill-opacity="0.10" stroke="none"/>');
+      parts.push('<path d="' + line + '" fill="none" stroke="' + color +
+        '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>');
+    });
+    if (days.length > 1) {
+      var avg = days.reduce(function (a, h) { return a + h.score; }, 0) / days.length;
+      parts.push('<line x1="' + L + '" y1="' + Y(avg) + '" x2="' + (W - R) +
+        '" y2="' + Y(avg) + '" stroke="#e8eaf0" stroke-opacity="0.45" ' +
+        'stroke-width="1" stroke-dasharray="5 4"/>' +
+        '<text x="' + (W - R) + '" y="' + (Y(avg) - 4) +
+        '" text-anchor="end" font-size="9" fill="#aab0c2">avg ' +
+        avg.toFixed(1) + "</text>");
+    }
+    if (chartPts.length <= 92) {
+      chartPts.forEach(function (p) {
+        parts.push('<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) +
+          '" r="2.2" fill="' + bandColor(p.score) + '"/>');
+      });
+    }
+    var midIso = isoOf(new Date(start.getTime() +
+      Math.floor(span / 2) * 86400000));
+    [[startIso, L, "start"], [midIso, L + iw / 2, "middle"],
+     [lastDay.date, W - R, "end"]].forEach(function (lab) {
+      parts.push('<text x="' + lab[1] + '" y="' + (H - 8) +
+        '" text-anchor="' + lab[2] + '" font-size="9" fill="#8b93a7">' +
+        fmtShort(lab[0]) + "</text>");
+    });
+    parts.push('<line id="chartGuide" x1="0" y1="' + T + '" x2="0" y2="' +
+      (T + ih) + '" stroke="rgba(255,255,255,0.35)" stroke-width="1" ' +
+      'visibility="hidden"/>' +
+      '<circle id="chartDot" r="4" fill="#e8eaf0" stroke="#0e1424" ' +
+      'stroke-width="1.5" visibility="hidden"/>' +
+      '<rect id="chartHit" x="' + L + '" y="' + T + '" width="' + iw +
+      '" height="' + ih + '" fill="transparent"/>');
+
+    el.innerHTML = '<svg id="chartSvg" viewBox="0 0 ' + W + " " + H +
+      '" role="img" aria-label="Doom score over the last ' + historyRange +
+      ' days">' + parts.join("") + "</svg>";
+
+    var svg = document.getElementById("chartSvg");
+    var guide = document.getElementById("chartGuide");
+    var dot = document.getElementById("chartDot");
+    function showPoint(p) {
+      guide.setAttribute("x1", p.x); guide.setAttribute("x2", p.x);
+      guide.setAttribute("visibility", "visible");
+      dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y);
+      dot.setAttribute("visibility", "visible");
+      tip.innerHTML = "<b>" + esc(p.date) + "</b> - " +
+        p.score.toFixed(1) + "%" +
+        (p.verdict ? " - " + esc(p.verdict) : "");
+    }
+    function nearest(clientX) {
+      var rect = svg.getBoundingClientRect();
+      var x = (clientX - rect.left) * (W / rect.width);
+      var best = null, bd = 1e9;
+      chartPts.forEach(function (p) {
+        var d = Math.abs(p.x - x);
+        if (d < bd) { bd = d; best = p; }
+      });
+      if (best) showPoint(best);
+    }
+    var hit = document.getElementById("chartHit");
+    hit.addEventListener("mousemove", function (e) { nearest(e.clientX); });
+    hit.addEventListener("touchstart", function (e) {
+      if (e.touches.length) nearest(e.touches[0].clientX);
+    }, { passive: true });
+    hit.addEventListener("touchmove", function (e) {
+      if (e.touches.length) nearest(e.touches[0].clientX);
+    }, { passive: true });
+    showPoint(chartPts[chartPts.length - 1]);
+
+    var hi = days.reduce(function (a, b) { return b.score > a.score ? b : a; });
+    var lo = days.reduce(function (a, b) { return b.score < a.score ? b : a; });
+    var avgAll = days.reduce(function (a, h) { return a + h.score; }, 0) / days.length;
+    var change = days.length > 1 ? days[days.length - 1].score - days[0].score : 0;
+    var changeTxt = days.length > 1
+      ? " · Change " + (change > 0 ? "+" : "") + change.toFixed(1) + " pts"
+      : "";
+    statsEl.innerHTML = "Average <b>" + avgAll.toFixed(1) + "%</b> · High <b>" +
+      hi.score.toFixed(1) + "%</b> (" + hi.date + ") · Low <b>" +
+      lo.score.toFixed(1) + "%</b> (" + lo.date + ")" + changeTxt +
+      (days.length < historyRange
+        ? '<div class="note">Only ' + days.length + " of " + historyRange +
+          " days recorded in this window so far. History started " +
+          sorted[0].date + " and the fetcher now keeps 365 days, so the " +
+          "longer ranges fill in day by day.</div>"
+        : "");
   }
 
   function initRangeToggle() {
-    var w = document.getElementById("rangeWeek");
-    var m = document.getElementById("rangeMonth");
+    var btns = document.querySelectorAll(".range-btn[data-range]");
     function set(n) {
       historyRange = n;
-      w.classList.toggle("on", n === 7);
-      m.classList.toggle("on", n === 30);
-      renderWeek(lastHistory);
+      Array.prototype.forEach.call(btns, function (b) {
+        b.classList.toggle("on", +b.getAttribute("data-range") === n);
+      });
+      renderChart(lastHistory);
       renderBleakWeek(lastHistory);
       renderTopicTrends(lastHistory);
     }
-    w.addEventListener("click", function () { set(7); });
-    m.addEventListener("click", function () { set(30); });
+    Array.prototype.forEach.call(btns, function (b) {
+      b.addEventListener("click", function () {
+        set(+b.getAttribute("data-range"));
+      });
+    });
   }
   initRangeToggle();
 
@@ -792,7 +944,7 @@
       renderSources(d.sources, history);
       renderTopics(d.topics || []);
       renderHeadlines(d.headlines);
-      renderWeek(history);
+      renderChart(history);
       renderBleakWeek(history);
       renderTopicTrends(history);
       renderForecast(history);

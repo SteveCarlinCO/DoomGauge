@@ -9,7 +9,7 @@ A daily index of how bleak the news is. Toy metric, straight face.
    (word-boundary keyword weights, clamped 0–100), merges near-duplicate
    stories across sources (Jaccard ≥ 0.45 or 70% word-subset overlap), and
    writes `doom.json` (current snapshot) plus `history.json` (daily rollup,
-   90 days).
+   365 days).
 2. The score is **doom prevalence**: the share of today's unique stories
    scoring ≥ 20. Verdicts: <15 "Mostly survivable.", <30 "Getting spicy.",
    <50 "Rough out there.", ≥50 "Everything is terrible."

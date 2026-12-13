@@ -3,7 +3,7 @@
 
 Fetches RSS/Atom feeds, scores headlines against doom_lexicon.json,
 dedupes cross-source stories, and writes doom.json (current snapshot)
-plus history.json (daily rollup, 90 days).
+plus history.json (daily rollup, 365 days).
 
 Designed to run hourly from GitHub Actions; also runs locally:
     python3 fetch_doom.py
@@ -24,7 +24,7 @@ UA = {"User-Agent": "DoomGauge/1.0 (+https://github.com/stevecarlinco/DoomGauge)
 DEDUP_JACCARD = 0.45
 DEDUP_SUBSET = 0.7
 DOOM_CUTOFF = 15  # a headline scoring >= this counts as doom
-HISTORY_DAYS = 90
+HISTORY_DAYS = 365
 STREAK_THRESHOLD = 35  # a day this doom or worse extends the streak
 MIN_FEEDS_OK = 5    # abort the run if fewer feeds than this succeed
 MIN_HEADLINES = 40  # abort the run if fewer headlines than this were fetched
