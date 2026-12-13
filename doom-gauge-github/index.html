@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doom Gauge</title>
+<meta name="description" content="A daily index of how bleak the news is. Toy metric, straight face.">
+<meta property="og:title" content="Doom Gauge">
+<meta property="og:type" content="website">
+<meta property="og:description" content="A daily index of how bleak the news is. Scored hourly from 20 news feeds.">
+<meta property="og:image" content="https://stevecarlinco.github.io/DoomGauge/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="doom.css">
+</head>
+<body>
+<main class="page">
+  <header class="topbar">
+    <span class="brand">DOOM GAUGE</span>
+    <span class="topright">
+      <button id="feedsBtn" class="icon-btn" aria-label="Show feed sources" title="Feed sources">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="4" cy="12" r="2.2" fill="currentColor" stroke="none"/><path d="M2 8 A6 6 0 0 1 8 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M2 3 A11 11 0 0 1 13 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button id="shareBtn" class="icon-btn" aria-label="Download share card" title="Share card (PNG)">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M5 7l3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 11v3h10v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button id="embedBtn" class="icon-btn" aria-label="Embed this gauge" title="Embed">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4L2 8l4 4M10 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="date" id="date">—</span>
+    </span>
+  </header>
+
+  <section class="hero">
+    <svg viewBox="0 0 200 112" class="gauge" role="img" aria-label="Doom gauge">
+      <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none"
+            stroke="rgba(255,255,255,0.12)" stroke-width="12" stroke-linecap="round"/>
+      <path id="gaugeFill" d="M 20 100 A 80 80 0 0 1 180 100" fill="none"
+            stroke="#34d17b" stroke-width="12" stroke-linecap="round"
+            stroke-dasharray="0 251.33"/>
+      <text id="gaugeNum" x="100" y="88" text-anchor="middle" font-size="36"
+            font-weight="700" fill="#e8eaf0">—</text>
+    </svg>
+    <div class="hero-text">
+      <div class="mood" id="mood" aria-hidden="true"></div>
+      <div class="verdict" id="verdict">Loading…</div>
+      <div class="delta" id="delta" hidden></div>
+      <div class="pct" id="pct" hidden></div>
+      <div class="why" id="why" hidden></div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>DOOM BY SOURCE</h2>
+    <div id="sources" class="sources"></div>
+  </section>
+
+  <section>
+    <h2>WHAT KIND OF DOOM</h2>
+    <div id="topics" class="sources"></div>
+    <div class="note">Share of today's doom headlines touching each topic. One headline can count twice.</div>
+  </section>
+
+  <section>
+    <h2>TOPIC TRENDS</h2>
+    <div id="topicTrends" class="sources"></div>
+  </section>
+
+  <section>
+    <h2>DOOM WORDS</h2>
+    <div id="wordCloud" class="cloud"></div>
+    <div class="note">Keywords driving today's score, sized by total doom weight.</div>
+  </section>
+
+  <section>
+    <h2>TODAY BY HOUR</h2>
+    <div id="intraday" class="intraday"></div>
+  </section>
+
+  <section>
+    <h2>SOURCE BIAS</h2>
+    <div id="bias" class="sources"></div>
+    <div class="note">Each outlet's average doom share vs. the overall average, last 7 days. Right is hotter.</div>
+  </section>
+
+  <section>
+    <h2>WEEK IN DOOM</h2>
+    <div id="digest" class="digest"></div>
+  </section>
+
+  <section>
+    <h2>DOOMIEST HEADLINES</h2>
+    <input id="search" class="search" type="search" placeholder="Search today's headlines…" autocomplete="off">
+    <div id="headlines" class="headlines"></div>
+  </section>
+
+  <section>
+    <h2><span id="historyTitle">LAST 30 DAYS</span><span class="range-toggle"><button id="kevToggle" class="range-btn on" title="Toggle CISA KEV hack bars">KEV</button><button id="vixToggle" class="range-btn on" title="Toggle VIX fear index line">VIX</button><button class="range-btn" data-range="7" title="Last 7 days">7D</button><button class="range-btn on" data-range="30" title="Last 30 days">30D</button><button class="range-btn" data-range="60" title="Last 60 days">60D</button><button class="range-btn" data-range="90" title="Last 90 days">90D</button><button class="range-btn" data-range="180" title="Last 180 days">180D</button><button class="range-btn" data-range="365" title="Last 365 days">365D</button></span></h2>
+    <div id="chart" class="chart"></div>
+    <div id="chartTip" class="chart-tip"></div>
+    <div id="chartStats" class="chart-stats"></div>
+  </section>
+
+  <section>
+    <h2>TOMORROW'S DOOM</h2>
+    <div id="forecast" class="forecast"></div>
+  </section>
+
+  <section>
+    <h2>BLEAKEST THIS WEEK</h2>
+    <div id="bleakWeek" class="sources"></div>
+  </section>
+
+  <section>
+    <h2>FEED HEALTH</h2>
+    <div id="health" class="health"></div>
+    <div class="note" id="healthNote"></div>
+  </section>
+
+  <footer>
+    <p>A toy metric with a straight face. Each headline is scored against a
+    keyword lexicon, cross-source duplicates are merged, and the number is the
+    share of today's unique stories scoring as doom. Deliberately crude —
+    sarcasm and sports metaphors will fool it.</p>
+    <p id="updated">Updated —</p>
+  </footer>
+  <div id="feedsModal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Feed sources">
+      <div class="modal-head">
+        <span>SOURCES (<span id="feedCount">—</span>)</span>
+        <button id="feedsClose" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="feedsList" class="feeds-list"></div>
+    </div>
+  </div>
+  <div id="lexModal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Doom lexicon">
+      <div class="modal-head">
+        <span>DOOM LEXICON (<span id="lexCount">—</span>)</span>
+        <button id="lexClose" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="lexList" class="lex-list"></div>
+    </div>
+  </div>
+  <div id="feedModal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Feed detail">
+      <div class="modal-head">
+        <span id="feedTitle">FEED</span>
+        <button id="feedClose" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div id="feedBody" class="feeds-list"></div>
+    </div>
+  </div>
+  <div id="embedModal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Embed this gauge">
+      <div class="modal-head">
+        <span>EMBED</span>
+        <button id="embedClose" class="icon-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="feeds-list">
+        <p class="note">Paste this where you want the gauge:</p>
+        <textarea id="embedCode" class="embed-code" rows="4" readonly></textarea>
+        <button id="embedCopy" class="range-btn">Copy</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="doom.js"></script>
+</body>
+</html>
