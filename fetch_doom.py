@@ -530,6 +530,88 @@ def merge_series(prev, fresh, days=365):
     return [by[d] for d in sorted(by) if d >= cutoff]
 
 
+BLEND_WORLD_WEIGHT = 0.30
+
+
+def _latest(rows, max_age_days=2):
+    """Newest row in a series, or None if missing or older than
+    max_age_days (Denver today). Used for series that publish a value
+    for every period (VIX, GDELT, odds, Kp, asteroids, wildfires)."""
+    if not rows:
+        return None
+    row = max(rows, key=lambda r: r.get("date", ""))
+    try:
+        age = (datetime.now(DENVER).date()
+               - datetime.strptime(row["date"], "%Y-%m-%d").date()).days
+    except (KeyError, ValueError):
+        return None
+    return row if -1 <= age <= max_age_days else None
+
+
+def _today_count(rows, today_str):
+    """Count for today from a complete count series (KEV, USGS, GDACS):
+    a missing date in a complete series means zero events, not missing
+    data. None only when the series itself is absent."""
+    if not rows:
+        return None
+    for r in rows:
+        if r.get("date") == today_str:
+            return r.get("count", 0)
+    return 0
+
+
+def _norm(value, lo, hi):
+    """Linear 0-100 normalization: lo maps to 0, hi maps to 100,
+    clamped. None in, None out."""
+    if value is None:
+        return None
+    return max(0.0, min(100.0, 100.0 * (value - lo) / (hi - lo)))
+
+
+def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
+                    fire, today_str):
+    """Real-world doom component, 0-100: equal-weight average of every
+    available indicator's current value, each normalized against a
+    fixed reference scale (README has the table). Indicators with no
+    fresh value are excluded and the rest re-weight. Returns
+    (score, parts); score is None when nothing is available."""
+    parts = {}
+    row = _latest(vix)
+    if row:
+        parts["VIX"] = _norm(row.get("close"), 12, 40)
+    count = _today_count(kev, today_str)
+    if count is not None:
+        parts["KEV"] = _norm(count, 0, 10)
+    row = _latest(gdelt)
+    if row:
+        parts["GDELT"] = _norm(row.get("value"), 1.5, 4.5)
+    count = _today_count(quake, today_str)
+    if count is not None:
+        parts["quakes"] = _norm(count, 0, 5)
+    count = _today_count(gdacs, today_str)
+    if count is not None:
+        parts["GDACS"] = _norm(count, 0, 3)
+    row = _latest(acled)
+    if row:
+        parts["ACLED"] = _norm(row.get("fatalities"), 100, 800)
+    row = _latest(odds)
+    if row:
+        parts["odds"] = _norm(row.get("value"), 0, 100)
+    row = _latest(kp)
+    if row:
+        parts["Kp"] = _norm(row.get("kp"), 0, 9)
+    row = _latest(neo)
+    if row:
+        parts["asteroids"] = _norm(row.get("count", 0), 0, 2)
+    row = _latest(fire)
+    if row:
+        parts["wildfires"] = _norm(row.get("fires"), 100, 2500)
+    parts = {k: round(v, 1) for k, v in parts.items() if v is not None}
+    if not parts:
+        return None, {}
+    return round(sum(parts.values()) / len(parts), 1), parts
+
+
 def gdelt_series():
     """GDELT conflict coverage: percent of worldwide news matching
     war/conflict keywords, daily for 365 days, re-pulled in full each
@@ -995,6 +1077,35 @@ def main():
           f"odds={len(odds or [])} kp={len(kp or [])} "
           f"neo={len(neo or [])} fire={len(fire or [])}")
 
+    # Blend the real-world component into the Doom Level: 70% headline
+    # score, 30% world component. The history entry, verdict, delta and
+    # streak all follow the blended score; the raw headline score is
+    # kept alongside for honesty. With no fresh indicator values the
+    # score stays headline-only and blend stays None.
+    headline_score = overall
+    world, world_parts = world_component(kev, vix, gdelt, quake, gdacs,
+                                         acled, odds, kp, neo, fire, today)
+    blend_info = None
+    if world is not None:
+        overall = round((1 - BLEND_WORLD_WEIGHT) * headline_score
+                        + BLEND_WORLD_WEIGHT * world, 1)
+        entry["score"] = overall
+        entry["verdict"] = verdict(overall)
+        entry["headline_score"] = headline_score
+        entry["world_score"] = world
+        delta = round(overall - prev_day["score"], 1) if prev_day else None
+        streak = 0
+        for h in reversed(history):
+            if h["score"] >= STREAK_THRESHOLD:
+                streak += 1
+            else:
+                break
+        blend_info = {"headline": headline_score, "world": world,
+                      "world_weight": BLEND_WORLD_WEIGHT,
+                      "indicators": len(world_parts), "parts": world_parts}
+        print(f"BLEND headline={headline_score} world={world} "
+              f"({len(world_parts)} indicators) -> score={overall}")
+
     doom = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "fetched_at": now_denver.strftime("%Y-%m-%d %H:%M %Z"),
@@ -1032,6 +1143,9 @@ def main():
         "neo_history": neo,
         "fire_history": fire,
         "doomsday_clock": DOOMSDAY_CLOCK,
+        "headline_score": headline_score,
+        "world_score": world,
+        "blend": blend_info,
     }
     save("doom.json", doom)
     save("history.json", history)

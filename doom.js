@@ -1276,7 +1276,12 @@
         ? "Streak: " + d.streak_days + " day" + (d.streak_days === 1 ? "" : "s") +
           " at 35%+ doom<br/>"
         : "Streak: reset. Enjoy it.<br/>";
-      document.getElementById("stats").innerHTML = contrib + streak +
+      var blendTxt = d.blend
+        ? "Blend: headlines " + d.blend.headline.toFixed(1) + "% at 70% + real world " +
+          d.blend.world.toFixed(1) + "% at 30% (" + d.blend.indicators +
+          " indicators)<br/>"
+        : "";
+      document.getElementById("stats").innerHTML = contrib + streak + blendTxt +
         "Headlines scored: " + d.headline_count + " across " + d.feed_count + " feeds";
       renderSources(d.sources, history);
       renderTopics(d.topics || []);

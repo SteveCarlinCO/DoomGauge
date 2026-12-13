@@ -35,6 +35,19 @@ A daily index of how bleak the news is. Toy metric, straight face.
    previous series. The header badge is the Doomsday Clock setting
    (85 seconds, 2026), a constant in the fetcher updated by hand each
    January.
+6. The Doom Level itself is a blend: 70% headline score plus 30%
+   real-world component. The component is the equal-weight average of
+   each indicator's current value normalized to 0-100 against a fixed
+   scale: VIX close 12 to 40; KEV additions today 0 to 10; GDELT
+   conflict coverage 1.5% to 4.5%; M6+ quakes today 0 to 5; GDACS
+   orange/red alerts today 0 to 3; ACLED fatalities 100 to 800;
+   Polymarket basket odds as-is; Kp 0 to 9; asteroids within 10 lunar
+   distances today 0 to 2; US wildfires 100 to 2,500 active. Indicators
+   with no fresh value drop out and the rest re-weight. `doom.json`
+   carries `headline_score`, `world_score` and a `blend` breakdown the
+   page displays; history entries record the blended score plus both
+   components. Before v1.27.0 the score was headlines only, and days
+   recorded earlier keep their headline-only scores.
 
 ## Deploy
 
