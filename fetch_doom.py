@@ -393,6 +393,40 @@ def make_og_image(score, verdict_text, date_str, n_sources, path):
     _write_png(path, W, H, px)
 
 
+KEV_URL = ("https://www.cisa.gov/sites/default/files/feeds/"
+           "known_exploited_vulnerabilities.json")
+KEV_DAYS = 365
+KEV_ITEMS_PER_DAY = 3
+
+
+def kev_series():
+    """Daily CISA KEV additions for the last KEV_DAYS days, rebuilt from the
+    full catalog each run (so the chart backfills instantly). Returns
+    [{date, count, items: [{cve, product}]}] or None on any failure; the
+    caller keeps the previous kev_history.json when this returns None."""
+    try:
+        cat = json.loads(fetch(KEV_URL))
+        vulns = cat["vulnerabilities"]
+    except Exception as ex:  # noqa: BLE001 - KEV must never kill the run
+        print(f"KEV FAIL: {type(ex).__name__}: {ex}", file=sys.stderr)
+        return None
+    by_date = {}
+    for v in vulns:
+        d = (v.get("dateAdded") or "").strip()
+        if not d:
+            continue
+        e = by_date.setdefault(d, {"date": d, "count": 0, "items": []})
+        e["count"] += 1
+        if len(e["items"]) < KEV_ITEMS_PER_DAY:
+            e["items"].append({
+                "cve": v.get("cveID", ""),
+                "product": ((v.get("vendorProject", "") + " " +
+                             v.get("product", "")).strip())})
+    cutoff = (datetime.now(DENVER).date() -
+              timedelta(days=KEV_DAYS - 1)).isoformat()
+    return [by_date[d] for d in sorted(by_date) if d >= cutoff]
+
+
 def headline_topics(title, topic_pats):
     """Names of every topic bucket with at least one keyword hit in title."""
     return [t for t, pats in topic_pats.items()
@@ -543,6 +577,19 @@ def main():
             streak += 1
         else:
             break
+
+    # KEV rides inside doom.json (already committed by the workflow) rather
+    # than its own file: the GitHub App cannot push workflow-file changes,
+    # so a new committed filename is not an option. On KEV fetch failure,
+    # keep the previous run's series.
+    kev = kev_series()
+    if kev is None:
+        prev_doom = load("doom.json", {})
+        kev = prev_doom.get("kev_history") if isinstance(prev_doom, dict) else None
+        print("KEV kept previous series from doom.json")
+    else:
+        print(f"KEV {len(kev)} days with additions, "
+              f"{sum(k['count'] for k in kev)} additions in {KEV_DAYS} days")
 
     doom = {
         "generated_at": datetime.now(timezone.utc).isoformat(),

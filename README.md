@@ -15,6 +15,10 @@ A daily index of how bleak the news is. Toy metric, straight face.
    <50 "Rough out there.", ≥50 "Everything is terrible."
 3. `.github/workflows/doom.yml` runs the fetcher hourly and commits the
    JSON back. `index.html` + `doom.css` + `doom.js` render it — no build step.
+4. The history chart's blue bars are CISA KEV additions per day
+   (`kev_history` inside `doom.json`, rebuilt from the full KEV catalog
+   each run, last 365 days, so it backfills immediately). Toggle them
+   with the KEV button.
 
 ## Deploy
 

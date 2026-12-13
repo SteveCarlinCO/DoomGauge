@@ -189,6 +189,8 @@
   var historyRange = 30;
   var lastHistory = [];
   var chartPts = [];
+  var lastKev = [];
+  var kevOn = true;
 
   function isoOf(d) {
     function p(n) { return (n < 10 ? "0" : "") + n; }
@@ -253,6 +255,35 @@
         '" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4"/>');
     });
 
+    // CISA KEV additions per day: blue bars behind the doom line, scaled
+    // to the busiest KEV day in the window (counts, not percent).
+    var kevByDate = {};
+    var kevDays = [];
+    var maxKev = 0;
+    if (kevOn) {
+      lastKev.forEach(function (k) {
+        if (k.date >= startIso && k.date <= lastDay.date) {
+          kevByDate[k.date] = k;
+          kevDays.push(k);
+          if (k.count > maxKev) maxKev = k.count;
+        }
+      });
+    }
+    if (kevDays.length && maxKev > 0) {
+      var bw = Math.max(2, Math.min(12, (iw / span) * 0.7));
+      kevDays.forEach(function (k) {
+        var bh = (k.count / maxKev) * ih;
+        parts.push('<rect x="' + (X(k.date) - bw / 2).toFixed(1) +
+          '" y="' + (T + ih - bh).toFixed(1) + '" width="' + bw.toFixed(1) +
+          '" height="' + bh.toFixed(1) + '" fill="#5eb1ff" ' +
+          'fill-opacity="0.38" rx="1"><title>KEV +' + k.count + " on " +
+          k.date + "</title></rect>");
+      });
+      parts.push('<text x="' + (W - R) + '" y="' + (T + 9) +
+        '" text-anchor="end" font-size="9" fill="#5eb1ff">KEV peak ' +
+        maxKev + "/day</text>");
+    }
+
     // Line segments break across missing days so gaps stay honest.
     var segments = [], cur = [];
     days.forEach(function (h) {
@@ -264,9 +295,23 @@
     if (cur.length) segments.push(cur);
 
     chartPts = days.map(function (h) {
+      var k = kevByDate[h.date];
       return { x: X(h.date), y: Y(h.score), date: h.date,
-               score: h.score, verdict: h.verdict || "" };
+               score: h.score, verdict: h.verdict || "",
+               kevCount: k ? k.count : 0, kevItems: k ? k.items : [] };
     });
+    var hoverPts = chartPts.slice();
+    if (kevOn) {
+      kevDays.forEach(function (k) {
+        if (!days.some(function (h) { return h.date === k.date; })) {
+          hoverPts.push({ x: X(k.date),
+            y: T + ih - (k.count / Math.max(1, maxKev)) * ih,
+            date: k.date, score: null, verdict: "",
+            kevCount: k.count, kevItems: k.items });
+        }
+      });
+      hoverPts.sort(function (a, b) { return a.x - b.x; });
+    }
     segments.forEach(function (seg) {
       if (seg.length < 2) return;
       var line = seg.map(function (h, i) {
@@ -321,15 +366,25 @@
       guide.setAttribute("visibility", "visible");
       dot.setAttribute("cx", p.x); dot.setAttribute("cy", p.y);
       dot.setAttribute("visibility", "visible");
-      tip.innerHTML = "<b>" + esc(p.date) + "</b> - " +
-        p.score.toFixed(1) + "%" +
-        (p.verdict ? " - " + esc(p.verdict) : "");
+      var html = "<b>" + esc(p.date) + "</b> - " +
+        (p.score === null ? "no doom score recorded"
+          : p.score.toFixed(1) + "%" +
+            (p.verdict ? " - " + esc(p.verdict) : ""));
+      if (kevOn && p.kevCount) {
+        html += " · <b>KEV +" + p.kevCount + "</b>";
+        if (p.kevItems && p.kevItems.length) {
+          html += "<br>" + p.kevItems.map(function (it) {
+            return esc(it.cve) + (it.product ? " (" + esc(it.product) + ")" : "");
+          }).join(", ") + (p.kevCount > p.kevItems.length ? ", …" : "");
+        }
+      }
+      tip.innerHTML = html;
     }
     function nearest(clientX) {
       var rect = svg.getBoundingClientRect();
       var x = (clientX - rect.left) * (W / rect.width);
       var best = null, bd = 1e9;
-      chartPts.forEach(function (p) {
+      hoverPts.forEach(function (p) {
         var d = Math.abs(p.x - x);
         if (d < bd) { bd = d; best = p; }
       });
@@ -352,6 +407,17 @@
     var changeTxt = days.length > 1
       ? " · Change " + (change > 0 ? "+" : "") + change.toFixed(1) + " pts"
       : "";
+    var kevNote = "";
+    if (kevOn && kevDays.length) {
+      var kevTotal = kevDays.reduce(function (a, k) { return a + k.count; }, 0);
+      var kevPeak = kevDays.reduce(function (a, b) {
+        return b.count > a.count ? b : a;
+      });
+      kevNote = '<div class="note">Blue bars: CISA KEV additions, ' +
+        kevTotal + " in this window, peak " + kevPeak.count + " on " +
+        kevPeak.date + ". KEV lists vulnerabilities with confirmed " +
+        "active exploitation.</div>";
+    }
     statsEl.innerHTML = "Average <b>" + avgAll.toFixed(1) + "%</b> · High <b>" +
       hi.score.toFixed(1) + "%</b> (" + hi.date + ") · Low <b>" +
       lo.score.toFixed(1) + "%</b> (" + lo.date + ")" + changeTxt +
@@ -360,8 +426,19 @@
           " days recorded in this window so far. History started " +
           sorted[0].date + " and the fetcher now keeps 365 days, so the " +
           "longer ranges fill in day by day.</div>"
-        : "");
+        : "") + kevNote;
   }
+
+  function initKevToggle() {
+    var btn = document.getElementById("kevToggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      kevOn = !kevOn;
+      btn.classList.toggle("on", kevOn);
+      renderChart(lastHistory);
+    });
+  }
+  initKevToggle();
 
   function initRangeToggle() {
     var btns = document.querySelectorAll(".range-btn[data-range]");
@@ -905,6 +982,7 @@
   Promise.all([getJSON("doom.json"), getJSON("history.json").catch(function () { return []; })])
     .then(function (res) {
       var d = res[0], history = res[1];
+      lastKev = d.kev_history || [];
       document.getElementById("date").textContent = fmtDate(d.date);
       var color = renderGauge(d.score);
       var v = document.getElementById("verdict");
