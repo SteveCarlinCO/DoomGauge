@@ -1819,5 +1819,83 @@
     ],
     "headline_score": 9.7,
     "world_score": 18.5
+  },
+  {
+    "date": "2026-12-14",
+    "score": 13.6,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 9.1,
+      "Al Jazeera": 24.0,
+      "CBS": 20.0,
+      "PBS": 5.0,
+      "ABC": 8.0,
+      "NBC": 4.0,
+      "Sky": 40.0,
+      "DW": 7.8,
+      "France24": 20.8,
+      "Guardian": 22.2,
+      "The Hill": 13.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 10.0,
+      "TOI": 2.4,
+      "ABC-AU": 8.0,
+      "Slate": 4.0,
+      "Vox": 10.0,
+      "Euronews": 18.0,
+      "CNBC": 10.0,
+      "ProPublica": 0.0,
+      "Dawn": 11.1,
+      "Japan Times": 16.7,
+      "The Diplomat": 7.3,
+      "Reason": 8.3,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 7.7,
+      "FOX News": 4.0,
+      "CNN": 13.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 28.6,
+      "Disaster": 16.1,
+      "Crime": 11.6,
+      "Economy": 4.5,
+      "Politics": 1.8
+    },
+    "top_keywords": [
+      "killed",
+      "war",
+      "deadly"
+    ],
+    "top": [
+      {
+        "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
+        "score": 63,
+        "source": "FOX News"
+      },
+      {
+        "title": "19 year-old’s deadly shooting at Milwaukee mosque was ‘targeted attack,’ police say",
+        "score": 60,
+        "source": "The Hill"
+      },
+      {
+        "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+        "score": 49,
+        "source": "Sky"
+      },
+      {
+        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+        "score": 49,
+        "source": "Guardian"
+      },
+      {
+        "title": "One person killed in shooting at Indiana mall, with suspect still at large",
+        "score": 49,
+        "source": "Guardian"
+      }
+    ],
+    "headline_score": 10.5,
+    "world_score": 20.7
   }
 ]
