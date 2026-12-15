@@ -1897,5 +1897,83 @@
     ],
     "headline_score": 10.5,
     "world_score": 20.7
+  },
+  {
+    "date": "2026-12-15",
+    "score": 15.0,
+    "verdict": "Getting spicy.",
+    "sources": {
+      "NPR": 20.0,
+      "BBC": 11.1,
+      "Al Jazeera": 28.0,
+      "CBS": 23.3,
+      "PBS": 20.0,
+      "ABC": 4.0,
+      "NBC": 16.0,
+      "Sky": 40.0,
+      "DW": 9.2,
+      "France24": 20.8,
+      "Guardian": 20.0,
+      "The Hill": 7.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 30.0,
+      "TOI": 2.2,
+      "ABC-AU": 8.0,
+      "Vox": 10.0,
+      "Euronews": 22.0,
+      "CNBC": 3.3,
+      "ProPublica": 0.0,
+      "Dawn": 10.7,
+      "Japan Times": 23.3,
+      "The Diplomat": 6.2,
+      "Reason": 8.3,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 19.2,
+      "FOX News": 16.0,
+      "CNN": 17.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 30.4,
+      "Disaster": 11.2,
+      "Crime": 9.6,
+      "Economy": 4.0,
+      "Politics": 1.6,
+      "Health": 1.6
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "deadly"
+    ],
+    "top": [
+      {
+        "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+        "score": 53,
+        "source": "FOX News"
+      },
+      {
+        "title": "Father remembers son killed in Milwaukee mosque shooting",
+        "score": 49,
+        "source": "NPR"
+      },
+      {
+        "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+        "score": 49,
+        "source": "Sky"
+      },
+      {
+        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+        "score": 49,
+        "source": "Guardian"
+      },
+      {
+        "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
+        "score": 48,
+        "source": "Euronews"
+      }
+    ],
+    "headline_score": 11.8,
+    "world_score": 22.6
   }
 ]
