@@ -1900,62 +1900,66 @@
   },
   {
     "date": "2026-12-15",
-    "score": 15.0,
-    "verdict": "Getting spicy.",
+    "score": 14.1,
+    "verdict": "Mostly survivable.",
     "sources": {
-      "NPR": 20.0,
-      "BBC": 11.1,
-      "Al Jazeera": 28.0,
-      "CBS": 23.3,
-      "PBS": 20.0,
-      "ABC": 4.0,
+      "BBC": 6.1,
+      "Al Jazeera": 24.0,
+      "CBS": 10.0,
+      "PBS": 30.0,
+      "ABC": 12.0,
       "NBC": 16.0,
-      "Sky": 40.0,
-      "DW": 9.2,
+      "Sky": 30.0,
+      "DW": 7.3,
       "France24": 20.8,
-      "Guardian": 20.0,
+      "Guardian": 15.6,
       "The Hill": 7.0,
-      "ZeroHedge": 4.0,
-      "ReliefWeb": 30.0,
-      "TOI": 2.2,
-      "ABC-AU": 8.0,
-      "Vox": 10.0,
+      "ZeroHedge": 12.0,
+      "ReliefWeb": 15.0,
+      "TOI": 10.9,
+      "ABC-AU": 12.0,
+      "Slate": 0.0,
       "Euronews": 22.0,
-      "CNBC": 3.3,
+      "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 10.7,
+      "Dawn": 6.9,
       "Japan Times": 23.3,
-      "The Diplomat": 6.2,
-      "Reason": 8.3,
-      "The Hindu": 1.7,
+      "The Diplomat": 8.3,
+      "Reason": 4.2,
+      "The Hindu": 3.3,
       "Jerusalem Post": 19.2,
-      "FOX News": 16.0,
-      "CNN": 17.0,
+      "FOX News": 4.0,
+      "CNN": 19.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 30.4,
+      "War": 37.1,
+      "Crime": 12.9,
       "Disaster": 11.2,
-      "Crime": 9.6,
-      "Economy": 4.0,
-      "Politics": 1.6,
-      "Health": 1.6
+      "Economy": 5.2,
+      "Politics": 1.7,
+      "Health": 0.9
     },
     "top_keywords": [
       "war",
-      "killed",
-      "deadly"
+      "death",
+      "killed"
     ],
     "top": [
       {
-        "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
-        "score": 53,
-        "source": "FOX News"
+        "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’",
+        "score": 54,
+        "source": "CNN"
       },
       {
-        "title": "Father remembers son killed in Milwaukee mosque shooting",
-        "score": 49,
-        "source": "NPR"
+        "title": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan's Pasni: ISPR",
+        "score": 53,
+        "source": "Dawn"
+      },
+      {
+        "title": "Nationwide arrest warrant issued for federal agent charged in the fatal shooting of Minnesota protester Alex Pretti",
+        "score": 50,
+        "source": "CNN"
       },
       {
         "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
@@ -1963,17 +1967,12 @@
         "source": "Sky"
       },
       {
-        "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-        "score": 49,
-        "source": "Guardian"
-      },
-      {
-        "title": "China: Buildings shake violently as deadly earthquake strikes Gansu Province",
-        "score": 48,
-        "source": "Euronews"
+        "title": "Witkoff, Kushner refuse to call Russia's war in Ukraine an invasion following Putin's G20 remarks",
+        "score": 47,
+        "source": "Jerusalem Post"
       }
     ],
-    "headline_score": 11.8,
-    "world_score": 22.6
+    "headline_score": 10.7,
+    "world_score": 22.0
   }
 ]
