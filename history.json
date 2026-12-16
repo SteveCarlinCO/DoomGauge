@@ -1974,5 +1974,82 @@
     ],
     "headline_score": 10.7,
     "world_score": 22.0
+  },
+  {
+    "date": "2026-12-16",
+    "score": 14.8,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 10.5,
+      "Al Jazeera": 8.0,
+      "CBS": 10.0,
+      "PBS": 20.0,
+      "ABC": 4.0,
+      "NBC": 16.0,
+      "Sky": 30.0,
+      "DW": 8.6,
+      "France24": 16.7,
+      "Guardian": 17.8,
+      "The Hill": 8.0,
+      "ZeroHedge": 4.0,
+      "TOI": 4.4,
+      "ABC-AU": 4.0,
+      "Vox": 10.0,
+      "Euronews": 22.0,
+      "CNBC": 3.3,
+      "ProPublica": 0.0,
+      "Dawn": 7.1,
+      "Japan Times": 13.3,
+      "The Diplomat": 8.3,
+      "Reason": 6.2,
+      "The Hindu": 0.0,
+      "Jerusalem Post": 7.7,
+      "FOX News": 8.0,
+      "CNN": 15.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 33.0,
+      "Crime": 18.0,
+      "Disaster": 6.0,
+      "Economy": 3.0,
+      "Health": 2.0,
+      "Politics": 1.0
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "shooting"
+    ],
+    "top": [
+      {
+        "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’",
+        "score": 54,
+        "source": "CNN"
+      },
+      {
+        "title": "Jesus Ochoa: nationwide arrest warrant issued for federal agent charged in the fatal shooting of Alex Pretti",
+        "score": 50,
+        "source": "CNN"
+      },
+      {
+        "title": "No charges filed in shooting of teen killed while camping",
+        "score": 49,
+        "source": "CBS"
+      },
+      {
+        "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+        "score": 49,
+        "source": "Sky"
+      },
+      {
+        "title": "No charges filed in fatal Florida campsite shooting of 19-year-old",
+        "score": 42,
+        "source": "CBS"
+      }
+    ],
+    "headline_score": 9.5,
+    "world_score": 27.3
   }
 ]
