@@ -1977,56 +1977,58 @@
   },
   {
     "date": "2026-12-16",
-    "score": 14.8,
-    "verdict": "Mostly survivable.",
+    "score": 16.6,
+    "verdict": "Getting spicy.",
     "sources": {
-      "NPR": 10.0,
-      "BBC": 10.5,
-      "Al Jazeera": 8.0,
-      "CBS": 10.0,
-      "PBS": 20.0,
-      "ABC": 4.0,
-      "NBC": 16.0,
+      "NPR": 0.0,
+      "BBC": 12.5,
+      "Al Jazeera": 12.0,
+      "CBS": 3.3,
+      "PBS": 15.0,
+      "ABC": 12.0,
+      "NBC": 12.0,
       "Sky": 30.0,
-      "DW": 8.6,
-      "France24": 16.7,
-      "Guardian": 17.8,
-      "The Hill": 8.0,
-      "ZeroHedge": 4.0,
-      "TOI": 4.4,
-      "ABC-AU": 4.0,
+      "DW": 9.4,
+      "France24": 12.5,
+      "Guardian": 15.6,
+      "The Hill": 11.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 0.0,
+      "TOI": 6.7,
+      "ABC-AU": 12.0,
+      "Slate": 0.0,
       "Vox": 10.0,
-      "Euronews": 22.0,
-      "CNBC": 3.3,
+      "Euronews": 20.0,
+      "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 7.1,
+      "Dawn": 10.3,
       "Japan Times": 13.3,
       "The Diplomat": 8.3,
-      "Reason": 6.2,
-      "The Hindu": 0.0,
-      "Jerusalem Post": 7.7,
-      "FOX News": 8.0,
-      "CNN": 15.0,
+      "Reason": 10.4,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 15.4,
+      "FOX News": 4.0,
+      "CNN": 14.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 33.0,
-      "Crime": 18.0,
-      "Disaster": 6.0,
-      "Economy": 3.0,
-      "Health": 2.0,
-      "Politics": 1.0
+      "War": 33.6,
+      "Crime": 10.3,
+      "Disaster": 7.5,
+      "Economy": 3.7,
+      "Health": 3.7,
+      "Politics": 0.9
     },
     "top_keywords": [
       "war",
       "death",
-      "shooting"
+      "killed"
     ],
     "top": [
       {
-        "title": "DOJ argues Trump’s arch necessary to defend DC from terror attacks, prevent ‘harm and death’",
+        "title": "Fifty years ago | Nuclear “overkill” capacity increases and threat of war too",
         "score": 54,
-        "source": "CNN"
+        "source": "The Hindu"
       },
       {
         "title": "Jesus Ochoa: nationwide arrest warrant issued for federal agent charged in the fatal shooting of Alex Pretti",
@@ -2034,22 +2036,22 @@
         "source": "CNN"
       },
       {
-        "title": "No charges filed in shooting of teen killed while camping",
+        "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
         "score": 49,
-        "source": "CBS"
+        "source": "Reason"
       },
       {
-        "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
-        "score": 49,
-        "source": "Sky"
-      },
-      {
-        "title": "No charges filed in fatal Florida campsite shooting of 19-year-old",
+        "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
         "score": 42,
-        "source": "CBS"
+        "source": "Euronews"
+      },
+      {
+        "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
+        "score": 40,
+        "source": "Dawn"
       }
     ],
-    "headline_score": 9.5,
-    "world_score": 27.3
+    "headline_score": 9.8,
+    "world_score": 32.6
   }
 ]
