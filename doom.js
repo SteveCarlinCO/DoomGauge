@@ -280,6 +280,91 @@
         return '<div class="note">Burnt orange bars: US wildfires (WFIGS), latest ' +
           fmtInt(last.fires) + " active incidents and " + fmtInt(last.acres) +
           " acres on " + last.date + ". Daily snapshots, accumulates.</div>";
+      } },
+    { key: "oil_history", btn: "oilToggle", label: "OIL",
+      color: "#e1b12c", type: "line", field: "close", scale: 1,
+      fmt: function (r) { return "OIL $" + r.close.toFixed(2); },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        var peak = rows.reduce(function (a, b) { return b.close > a.close ? b : a; });
+        return '<div class="note">Dark gold line: Brent crude oil close, latest $' +
+          last.close.toFixed(2) + " on " + last.date + ", peak $" +
+          peak.close.toFixed(2) + " on " + peak.date + " in this window.</div>";
+      } },
+    { key: "outage_history", btn: "outageToggle", label: "OUTAGE",
+      color: "#74b9ff", type: "bars", field: "count",
+      fmt: function (r) { return "OUTAGE " + r.count + " significant"; },
+      note: function (rows) {
+        var total = rows.reduce(function (a, r) { return a + r.count; }, 0);
+        return '<div class="note">Sky bars: significant country-level internet outages (IODA, score 10000+), ' +
+          total + " outage-days in this window.</div>";
+      } },
+    { key: "flu_history", btn: "fluToggle", label: "FLU",
+      color: "#55efc4", type: "line", field: "value", scale: 10,
+      fmt: function (r) { return "FLU ILI " + r.value.toFixed(1) + "%"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Mint line: CDC influenza-like illness, weighted ILI percent by week (plotted x10), latest ' +
+          last.value.toFixed(1) + "% for the week of " + last.date + ".</div>";
+      } },
+    { key: "drought_history", btn: "droughtToggle", label: "DROUGHT",
+      color: "#fdcb6e", type: "bars", field: "value", fixedMax: 30,
+      fmt: function (r) { return "DROUGHT " + r.value.toFixed(1) + "% severe+"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Pale gold bars: share of the continental US in severe drought or worse (D3+D4, US Drought Monitor), latest ' +
+          last.value.toFixed(1) + "% on " + last.date + ".</div>";
+      } },
+    { key: "food_history", btn: "foodToggle", label: "FOOD",
+      color: "#81ecec", type: "line", field: "value", scale: 0.5,
+      fmt: function (r) { return "FOOD index " + r.value.toFixed(0); },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Pale cyan line: global food price index (monthly, plotted x0.5), latest ' +
+          last.value.toFixed(1) + " for " + last.date.slice(0, 7) + ".</div>";
+      } },
+    { key: "claims_history", btn: "claimsToggle", label: "CLAIMS",
+      color: "#fab1a0", type: "bars", field: "value",
+      fmt: function (r) { return "CLAIMS " + Math.round(r.value / 1000) + "k"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Peach bars: weekly initial US jobless claims, latest ' +
+          fmtInt(last.value) + " for the week ending " + last.date + ".</div>";
+      } },
+    { key: "curve_history", btn: "curveToggle", label: "CURVE",
+      color: "#ff7675", type: "line", field: "inv", scale: 20,
+      fmt: function (r) { return "CURVE " + (r.value >= 0 ? "+" : "") + r.value.toFixed(2) + " (10Y-2Y)"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Soft red line: yield curve inversion, plotted as minus the 10Y-2Y Treasury spread (x20), so the line rises as the curve inverts. Latest spread ' +
+          (last.value >= 0 ? "+" : "") + last.value.toFixed(2) + " on " + last.date + ".</div>";
+      } },
+    { key: "flood_history", btn: "floodToggle", label: "FLOOD",
+      color: "#6c5ce7", type: "bars", field: "count",
+      fmt: function (r) { return "FLOOD " + r.count + " active alerts"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Purple bars: active US flood alerts (NWS warnings and watches), latest ' +
+          last.count + " on " + last.date + ". Daily snapshots, accumulates.</div>";
+      } },
+    { key: "volcano_history", btn: "volcanoToggle", label: "VOLCANO",
+      color: "#e77f67", type: "bars", field: "count",
+      fmt: function (r) {
+        return "VOLCANO " + r.count + " in weekly report" +
+          (r.names && r.names.length ? ": " + r.names.join("; ") : "");
+      },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Coral bars: volcanoes in the Smithsonian GVP weekly activity report, latest ' +
+          last.count + " on " + last.date + ". Weekly snapshots, accumulates.</div>";
+      } },
+    { key: "temp_history", btn: "tempToggle", label: "TEMP",
+      color: "#48dbfb", type: "line", field: "value", scale: 40,
+      fmt: function (r) { return "TEMP +" + r.value.toFixed(2) + " C"; },
+      note: function (rows) {
+        var last = rows[rows.length - 1];
+        return '<div class="note">Bright blue line: NASA GISS global temperature anomaly vs the 1951-1980 baseline (monthly, plotted x40), latest +' +
+          last.value.toFixed(2) + " C for " + last.date.slice(0, 7) + ".</div>";
       } }
   ];
   var overlayData = {};

@@ -8,6 +8,7 @@ plus history.json (daily rollup, 365 days).
 Designed to run hourly from GitHub Actions; also runs locally:
     python3 fetch_doom.py
 """
+import csv
 import json
 import os
 import re
@@ -16,6 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -569,7 +571,9 @@ def _norm(value, lo, hi):
 
 
 def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
-                    fire, today_str):
+                    fire, today_str, oil=None, outage=None, flu=None,
+                    drought=None, food=None, claims=None, curve=None,
+                    flood=None, volcano=None, temp=None):
     """Real-world doom component, 0-100: equal-weight average of every
     available indicator's current value, each normalized against a
     fixed reference scale (README has the table). Indicators with no
@@ -606,6 +610,39 @@ def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
     row = _latest(fire)
     if row:
         parts["wildfires"] = _norm(row.get("fires"), 100, 2500)
+    # Batch 2 (v1.29.0): scales set from observed data ranges where
+    # the source could be sampled; OUTAGE, FLOOD and VOLCANO scales
+    # are provisional until a few bot runs of real data land.
+    row = _latest(oil, 4)
+    if row:
+        parts["oil"] = _norm(row.get("close"), 50, 120)
+    row = _latest(outage, 3)
+    if row:
+        parts["outages"] = _norm(row.get("count"), 0, 15)
+    row = _latest(flu, 14)
+    if row:
+        parts["flu"] = _norm(row.get("value"), 1, 8)
+    row = _latest(drought, 10)
+    if row:
+        parts["drought"] = _norm(row.get("value"), 0, 25)
+    row = _latest(food, 40)
+    if row:
+        parts["food"] = _norm(row.get("value"), 90, 170)
+    row = _latest(claims, 10)
+    if row:
+        parts["claims"] = _norm(row.get("value"), 180000, 500000)
+    row = _latest(curve, 4)
+    if row:
+        parts["yield_curve"] = _norm(row.get("inv"), -0.5, 1.0)
+    row = _latest(flood, 1)
+    if row:
+        parts["floods"] = _norm(row.get("count"), 0, 200)
+    row = _latest(volcano, 9)
+    if row:
+        parts["volcanoes"] = _norm(row.get("count"), 10, 35)
+    row = _latest(temp, 40)
+    if row:
+        parts["temperature"] = _norm(row.get("value"), 0.9, 1.9)
     parts = {k: round(v, 1) for k, v in parts.items() if v is not None}
     if not parts:
         return None, {}
@@ -879,6 +916,391 @@ def acled_series():
     return rows or None
 
 
+OIL_URLS = ["https://stooq.com/q/d/l/?s=cbf.f&i=d",
+            "https://stooq.com/q/d/l/?s=cl.f&i=d"]
+
+
+def _stooq_rows(text, cutoff):
+    rows = []
+    if isinstance(text, bytes):
+        text = text.decode("utf-8", "replace")
+    for line in text.splitlines()[1:]:
+        parts = [p.strip() for p in line.split(",")]
+        if len(parts) < 5 or not parts[0][:4].isdigit():
+            continue
+        try:
+            close = float(parts[4])
+        except ValueError:
+            continue
+        if parts[0] >= cutoff:
+            rows.append({"date": parts[0], "close": round(close, 2)})
+    rows.sort(key=lambda r: r["date"])
+    deduped = {r["date"]: r for r in rows}
+    return [deduped[d] for d in sorted(deduped)]
+
+
+def oil_series():
+    """Daily Brent crude closes for 365 days (Stooq cbf.f), WTI
+    (cl.f) as fallback, or None. Validates the payload parses as a
+    price CSV, so an HTML challenge page falls through to the next
+    symbol instead of poisoning the series."""
+    cutoff = (datetime.now(timezone.utc).date()
+              - timedelta(days=365)).isoformat()
+    for url in OIL_URLS:
+        try:
+            rows = _stooq_rows(fetch(url), cutoff)
+        except Exception as e:
+            print(f"OIL fetch failed ({url}): {e}")
+            continue
+        if rows:
+            return rows
+    return None
+
+
+def outage_series():
+    """IODA country-level internet outage events per day for 365
+    days, full re-pull: [{date, count}] or None."""
+    now = datetime.now(timezone.utc)
+    # A single 365-day events query times out even on a healthy
+    # network path; four quarterly chunks answer reliably.
+    events = []
+    ok_chunks = 0
+    for q in range(4):
+        start = now - timedelta(days=365 - q * 91)
+        end = now - timedelta(days=max(0, 274 - q * 91)) \
+            if q < 3 else now
+        url = ("https://api.ioda.inetintel.cc.gatech.edu/v2/outages/"
+               f"events/?entityType=country"
+               f"&from={int(start.timestamp())}"
+               f"&until={int(end.timestamp())}&format=ioda&limit=10000")
+        try:
+            data = _json_fetch(url)
+        except Exception as e:
+            print(f"IODA chunk {q} failed: {e}")
+            continue
+        chunk = data.get("data") if isinstance(data, dict) else None
+        if isinstance(chunk, dict):
+            chunk = chunk.get("events") or chunk.get("data")
+        if isinstance(chunk, list):
+            events.extend(chunk)
+            ok_chunks += 1
+    if not ok_chunks:
+        return None
+    # Raw IODA events are mostly trivial BGP blips (about 70 a day,
+    # median score ~600). The doom signal is significant outages:
+    # score >= 10000, roughly the top decile, a handful per day.
+    # Dedupe on (country, start) because chunk boundaries overlap.
+    counts = {}
+    seen = set()
+    for ev in events:
+        if not isinstance(ev, dict):
+            continue
+        try:
+            if float(ev.get("score") or 0) < 10000:
+                continue
+        except (TypeError, ValueError):
+            continue
+        ts = ev.get("from") or ev.get("startDate") or ev.get("start")
+        code = ((ev.get("entity") or {}).get("code")
+                if isinstance(ev.get("entity"), dict) else None)
+        key = (code, ts)
+        if key in seen:
+            continue
+        seen.add(key)
+        try:
+            day = datetime.fromtimestamp(int(ts), timezone.utc) \
+                .date().isoformat()
+        except (TypeError, ValueError, OSError, OverflowError):
+            continue
+        counts[day] = counts.get(day, 0) + 1
+    if not counts:
+        return None
+    return [{"date": d, "count": counts[d]} for d in sorted(counts)]
+
+
+def _epi_sunday(year, week):
+    """Sunday starting MMWR epi week `week` of epi year `year`."""
+    jan1 = datetime(year, 1, 1).date()
+    first = jan1 - timedelta(days=(jan1.weekday() + 1) % 7)
+    if (jan1 - first).days > 3:
+        first += timedelta(days=7)
+    return first + timedelta(weeks=week - 1)
+
+
+def _epiweek_of(d):
+    sunday = d - timedelta(days=(d.weekday() + 1) % 7)
+    year = (sunday + timedelta(days=3)).year
+    return year * 100 + ((sunday - _epi_sunday(year, 1)).days // 7) + 1
+
+
+def flu_series():
+    """CDC influenza-like illness (weighted ILI %) by epi week for
+    the trailing year, via CMU Delphi's FluView mirror:
+    [{date (Sunday of epi week), value}] or None."""
+    today_d = datetime.now(DENVER).date()
+    weeks = []
+    cursor = today_d - timedelta(days=371)
+    while cursor <= today_d:
+        w = _epiweek_of(cursor)
+        if w not in weeks:
+            weeks.append(w)
+        cursor += timedelta(days=7)
+    weeks.append(_epiweek_of(today_d))
+    url = ("https://api.delphi.cmu.edu/epidata/fluview/?epiweeks="
+           + ",".join(str(w) for w in weeks) + "&regions=nat")
+    try:
+        data = _json_fetch(url)
+        rows_in = data["epidata"]
+    except Exception as e:
+        print(f"FluView fetch failed: {e}")
+        return None
+    rows = []
+    for r in rows_in:
+        value = r.get("wili")
+        if value is None:
+            value = r.get("ili")
+        try:
+            ew = int(r["epiweek"])
+            day = _epi_sunday(ew // 100, ew % 100).isoformat()
+            rows.append({"date": day, "value": round(float(value), 2)})
+        except (KeyError, TypeError, ValueError):
+            continue
+    rows.sort(key=lambda r: r["date"])
+    return rows or None
+
+
+def drought_series():
+    """Percent of CONUS in severe drought or worse (USDM categories
+    D3 + D4), weekly for the trailing year, from the US Drought
+    Monitor data service: [{date, value}] or None."""
+    today_d = datetime.now(DENVER).date()
+    start = today_d - timedelta(days=370)
+    fmt = lambda d: f"{d.month}/{d.day}/{d.year}"
+    url = ("https://usdmdataservices.unl.edu/api/USStatistics/"
+           "GetDroughtSeverityStatisticsByAreaPercent?aoi=us"
+           f"&startdate={fmt(start)}&enddate={fmt(today_d)}"
+           "&statisticsType=1")
+    try:
+        raw = fetch(url)
+        if isinstance(raw, bytes):
+            raw = raw.decode("utf-8", "replace")
+        reader = csv.DictReader(raw.splitlines())
+        rows = []
+        for r in reader:
+            # The service returns both CONUS and Total rows per week;
+            # keep CONUS only or every date lands twice.
+            if (r.get("AreaOfInterest") or "").strip() != "CONUS":
+                continue
+            md = (r.get("MapDate") or "").strip()
+            if len(md) != 8:
+                continue
+            value = float(r["D3"]) + float(r["D4"])
+            rows.append({"date": f"{md[0:4]}-{md[4:6]}-{md[6:8]}",
+                         "value": round(value, 2)})
+    except Exception as e:
+        print(f"Drought fetch failed: {e}")
+        return None
+    rows.sort(key=lambda r: r["date"])
+    return rows or None
+
+
+def _fred_rows(series_id, days_back=400):
+    """FRED fredgraph CSV (no key): [{date, value}] oldest first."""
+    start = (datetime.now(timezone.utc).date()
+             - timedelta(days=days_back)).isoformat()
+    raw = fetch("https://fred.stlouisfed.org/graph/fredgraph.csv"
+                f"?id={series_id}&cosd={start}")
+    if isinstance(raw, bytes):
+        raw = raw.decode("utf-8", "replace")
+    rows = []
+    for line in raw.splitlines()[1:]:
+        parts = [p.strip() for p in line.split(",")]
+        if len(parts) < 2 or len(parts[0]) != 10:
+            continue
+        try:
+            rows.append({"date": parts[0], "value": float(parts[1])})
+        except ValueError:
+            continue
+    rows.sort(key=lambda r: r["date"])
+    return rows
+
+
+def claims_series():
+    """Weekly initial US jobless claims (FRED ICSA):
+    [{date, value}] or None."""
+    try:
+        rows = _fred_rows("ICSA")
+    except Exception as e:
+        print(f"Claims fetch failed: {e}")
+        return None
+    for r in rows:
+        r["value"] = int(r["value"])
+    return rows or None
+
+
+def curve_series():
+    """10Y minus 2Y Treasury spread (FRED T10Y2Y), daily:
+    [{date, value, inv}] where inv = -value, the doom direction
+    (inverted curve = positive doom), or None."""
+    try:
+        rows = _fred_rows("T10Y2Y")
+    except Exception as e:
+        print(f"Yield curve fetch failed: {e}")
+        return None
+    for r in rows:
+        r["value"] = round(r["value"], 2)
+        r["inv"] = round(-r["value"], 2)
+    return rows or None
+
+
+def food_series():
+    """Global food price index, monthly: [{date, value}] or None.
+    FAO's published CSV first (tolerant parse: a date-like first
+    column and the index in the second), FRED's IMF food price index
+    (PFOODINDEXM) as fallback."""
+    fao_urls = [
+        "https://www.fao.org/media/docs/worldfoodsituationlibraries/"
+        "food_price_indices_data_new.csv",
+        "https://www.fao.org/media/docs/worldfoodsituationlibraries/"
+        "food_price_indices_data.csv",
+    ]
+    for url in fao_urls:
+        try:
+            raw = fetch(url)
+            if isinstance(raw, bytes):
+                raw = raw.decode("utf-8", "replace")
+            rows = []
+            for line in raw.splitlines():
+                parts = [p.strip().strip('"') for p in line.split(",")]
+                if len(parts) < 2:
+                    continue
+                head = parts[0]
+                day = None
+                if len(head) == 7 and head[4] == "-":
+                    day = head + "-01"
+                elif len(head) == 4 and head.isdigit():
+                    day = head + "-01-01"
+                if not day:
+                    continue
+                try:
+                    rows.append({"date": day,
+                                 "value": round(float(parts[1]), 1)})
+                except ValueError:
+                    continue
+            rows.sort(key=lambda r: r["date"])
+            cutoff = (datetime.now(timezone.utc).date()
+                      - timedelta(days=400)).isoformat()
+            rows = [r for r in rows if r["date"] >= cutoff]
+            if len(rows) >= 6:
+                return rows
+        except Exception as e:
+            print(f"FAO food fetch failed ({url}): {e}")
+    try:
+        rows = _fred_rows("PFOODINDEXM")
+        for r in rows:
+            r["value"] = round(r["value"], 1)
+        return rows or None
+    except Exception as e:
+        print(f"FRED food fetch failed: {e}")
+        return None
+
+
+def flood_fresh(today_str):
+    """Active US flood alerts right now (NWS api.weather.gov):
+    [{date, count}] snapshot or None. Counts Flood Warnings, Flash
+    Flood Warnings and Flood Watches in the active alert feed."""
+    url = "https://api.weather.gov/alerts/active?status=actual&limit=500"
+    count = 0
+    seen_pages = 0
+    try:
+        while url and seen_pages < 4:
+            data = _json_fetch(url)
+            for feat in data.get("features") or []:
+                event = ((feat.get("properties") or {})
+                         .get("event") or "")
+                if "Flood" in event:
+                    count += 1
+            url = (data.get("pagination") or {}).get("next")
+            seen_pages += 1
+    except Exception as e:
+        print(f"NWS flood fetch failed: {e}")
+        return None
+    return [{"date": today_str, "count": count}]
+
+
+def volcano_fresh():
+    """Smithsonian GVP weekly volcanic activity report (RSS): one
+    row keyed to the newest report item's date, counting the
+    volcanoes in the report: [{date, count, names}] or None."""
+    try:
+        raw = fetch("https://volcano.si.edu/news/"
+                    "WeeklyVolcanicActivityReport.rss")
+        if isinstance(raw, bytes):
+            raw = raw.decode("utf-8", "replace")
+    except Exception as e:
+        print(f"GVP fetch failed: {e}")
+        return None
+    items = re.findall(r"<item>(.*?)</item>", raw, re.S)
+    rows = []
+    names = []
+    latest = None
+    for item in items:
+        tm = re.search(r"<title>(.*?)</title>", item, re.S)
+        title = ""
+        if tm:
+            title = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1",
+                           tm.group(1), flags=re.S).strip()
+        if title:
+            names.append(title)
+        pm = re.search(r"<pubDate>(.*?)</pubDate>", item, re.S)
+        if pm:
+            try:
+                dt = parsedate_to_datetime(pm.group(1).strip())
+                day = dt.date().isoformat()
+                if latest is None or day > latest:
+                    latest = day
+            except (TypeError, ValueError):
+                continue
+    if not items or latest is None:
+        return None
+    return [{"date": latest, "count": len(items), "names": names[:3]}]
+
+
+def temp_series():
+    """NASA GISS global land-ocean temperature anomaly by month
+    (degrees C vs the 1951-1980 baseline), trailing 400 days:
+    [{date, value}] or None."""
+    try:
+        raw = fetch("https://data.giss.nasa.gov/gistemp/"
+                    "tabledata_v4/GLB.Ts+dSST.csv")
+        if isinstance(raw, bytes):
+            raw = raw.decode("utf-8", "replace")
+    except Exception as e:
+        print(f"GISS fetch failed: {e}")
+        return None
+    cutoff = (datetime.now(timezone.utc).date()
+              - timedelta(days=400)).isoformat()
+    rows = []
+    for line in raw.splitlines():
+        parts = [p.strip() for p in line.split(",")]
+        if len(parts) < 13 or not parts[0].isdigit():
+            continue
+        year = int(parts[0])
+        for month in range(1, 13):
+            cell = parts[month]
+            if cell in ("***", "", "*** "):
+                continue
+            try:
+                value = float(cell)
+            except ValueError:
+                continue
+            day = f"{year:04d}-{month:02d}-01"
+            if day >= cutoff:
+                rows.append({"date": day, "value": value})
+    rows.sort(key=lambda r: r["date"])
+    return rows or None
+
+
 def mark_stale(feeds_ok, total_heads, n_feeds):
     """Too few feeds/headlines for an honest score. Keep the last good
     doom.json, flag it stale, and exit 0 so the workflow commits the
@@ -1079,6 +1501,46 @@ def main():
     odds = merge_series(prev.get("odds_history"), fresh) \
         if fresh else prev.get("odds_history")
 
+    # Batch 2 indicators (v1.29.0). Full re-pulls fall back to the
+    # previous series on failure; the two snapshot sources (NWS flood
+    # alerts, GVP weekly volcano report) merge and accumulate.
+    oil = oil_series()
+    if oil is None:
+        oil = prev.get("oil_history")
+    outage = outage_series()
+    if outage is None:
+        outage = prev.get("outage_history")
+    flu = flu_series()
+    if flu is None:
+        flu = prev.get("flu_history")
+    drought = drought_series()
+    if drought is None:
+        drought = prev.get("drought_history")
+    food = food_series()
+    if food is None:
+        food = prev.get("food_history")
+    claims = claims_series()
+    if claims is None:
+        claims = prev.get("claims_history")
+    curve = curve_series()
+    if curve is None:
+        curve = prev.get("curve_history")
+    temp = temp_series()
+    if temp is None:
+        temp = prev.get("temp_history")
+    fresh = flood_fresh(today)
+    flood = merge_series(prev.get("flood_history"), fresh) \
+        if fresh else prev.get("flood_history")
+    fresh = volcano_fresh()
+    volcano = merge_series(prev.get("volcano_history"), fresh) \
+        if fresh else prev.get("volcano_history")
+
+    print(f"Batch2: oil={len(oil or [])} outage={len(outage or [])} "
+          f"flu={len(flu or [])} drought={len(drought or [])} "
+          f"food={len(food or [])} claims={len(claims or [])} "
+          f"curve={len(curve or [])} flood={len(flood or [])} "
+          f"volcano={len(volcano or [])} temp={len(temp or [])}")
+
     gdacs_events = prev.get("gdacs_events") or []
     fresh_events = gdacs_fresh_events()
     if fresh_events is not None:
@@ -1104,8 +1566,11 @@ def main():
     # kept alongside for honesty. With no fresh indicator values the
     # score stays headline-only and blend stays None.
     headline_score = overall
-    world, world_parts = world_component(kev, vix, gdelt, quake, gdacs,
-                                         acled, odds, kp, neo, fire, today)
+    world, world_parts = world_component(
+        kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo, fire, today,
+        oil=oil, outage=outage, flu=flu, drought=drought, food=food,
+        claims=claims, curve=curve, flood=flood, volcano=volcano,
+        temp=temp)
     blend_info = None
     if world is not None:
         overall = round((1 - BLEND_WORLD_WEIGHT) * headline_score
@@ -1163,6 +1628,16 @@ def main():
         "kp_history": kp,
         "neo_history": neo,
         "fire_history": fire,
+        "oil_history": oil,
+        "outage_history": outage,
+        "flu_history": flu,
+        "drought_history": drought,
+        "food_history": food,
+        "claims_history": claims,
+        "curve_history": curve,
+        "flood_history": flood,
+        "volcano_history": volcano,
+        "temp_history": temp,
         "doomsday_clock": DOOMSDAY_CLOCK,
         "headline_score": headline_score,
         "world_score": world,

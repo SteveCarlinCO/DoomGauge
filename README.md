@@ -35,19 +35,40 @@ A daily index of how bleak the news is. Toy metric, straight face.
    previous series. The header badge is the Doomsday Clock setting
    (85 seconds, 2026), a constant in the fetcher updated by hand each
    January.
-6. The Doom Level itself is a blend: 70% headline score plus 30%
+6. Ten more overlays (v1.29.0), each with its own toggle: Brent crude
+   oil close (Stooq, WTI fallback), significant country-level internet
+   outages (IODA events with score 10000+, counted per day; the raw
+   feed is mostly trivial BGP blips), CDC influenza-like illness by
+   epi week (Delphi FluView), CONUS share in severe drought or worse
+   (US Drought Monitor, D3+D4), global food prices (FAO CSV, with
+   FRED's IMF food price index as fallback), weekly initial jobless
+   claims (FRED ICSA), the 10Y-2Y Treasury spread plotted inverted
+   (FRED T10Y2Y), active US flood alerts (NWS, daily snapshot,
+   accumulates), volcanoes in the Smithsonian GVP weekly report
+   (weekly snapshot, accumulates), and the NASA GISS global
+   temperature anomaly by month. Oil, IODA, FluView, drought, food,
+   claims, curve and temperature re-pull their full windows each run.
+7. The Doom Level itself is a blend: 70% headline score plus 30%
    real-world component. The component is the equal-weight average of
    each indicator's current value normalized to 0-100 against a fixed
    scale: VIX close 12 to 40; KEV additions today 0 to 10; GDELT
    conflict coverage 5% to 25%; M6+ quakes today 0 to 5; GDACS
    orange/red alerts today 0 to 3; ACLED fatalities 100 to 800;
    Polymarket basket odds as-is; Kp 0 to 9; asteroids within 10 lunar
-   distances today 0 to 2; US wildfires 100 to 2,500 active. Indicators
-   with no fresh value drop out and the rest re-weight. `doom.json`
-   carries `headline_score`, `world_score` and a `blend` breakdown the
-   page displays; history entries record the blended score plus both
-   components. Before v1.27.0 the score was headlines only, and days
-   recorded earlier keep their headline-only scores.
+   distances today 0 to 2; US wildfires 100 to 2,500 active; Brent
+   crude $50 to $120; significant internet outages 0 to 15 per day
+   (provisional); influenza-like illness 1% to 8%; severe drought
+   0% to 25% of CONUS; food price index 90 to 170; jobless claims
+   180,000 to 500,000; yield curve spread +0.5 to -1.0 (inverted);
+   active flood alerts 0 to 200 (provisional); volcanoes in the
+   weekly report 10 to 35 (provisional); temperature anomaly
+   +0.9 C to +1.9 C. Scales are set from observed data ranges and
+   recalibrated when live data proves them wrong (GDELT, v1.28.0).
+   Indicators with no fresh value drop out and the rest re-weight.
+   `doom.json` carries `headline_score`, `world_score` and a `blend`
+   breakdown the page displays; history entries record the blended
+   score plus both components. Before v1.27.0 the score was headlines
+   only, and days recorded earlier keep their headline-only scores.
 
 ## Deploy
 
