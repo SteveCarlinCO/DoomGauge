@@ -619,16 +619,16 @@ def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
     row = _latest(outage, 3)
     if row:
         parts["outages"] = _norm(row.get("count"), 0, 15)
-    row = _latest(flu, 14)
+    row = _latest(flu, 21)
     if row:
         parts["flu"] = _norm(row.get("value"), 1, 8)
     row = _latest(drought, 10)
     if row:
         parts["drought"] = _norm(row.get("value"), 0, 25)
-    row = _latest(food, 40)
+    row = _latest(food, 80)
     if row:
         parts["food"] = _norm(row.get("value"), 90, 170)
-    row = _latest(claims, 10)
+    row = _latest(claims, 14)
     if row:
         parts["claims"] = _norm(row.get("value"), 180000, 500000)
     row = _latest(curve, 4)
@@ -637,10 +637,10 @@ def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
     row = _latest(flood, 1)
     if row:
         parts["floods"] = _norm(row.get("count"), 0, 200)
-    row = _latest(volcano, 9)
+    row = _latest(volcano, 16)
     if row:
         parts["volcanoes"] = _norm(row.get("count"), 10, 35)
-    row = _latest(temp, 40)
+    row = _latest(temp, 60)
     if row:
         parts["temperature"] = _norm(row.get("value"), 0.9, 1.9)
     parts = {k: round(v, 1) for k, v in parts.items() if v is not None}
@@ -939,11 +939,21 @@ def _stooq_rows(text, cutoff):
     return [deduped[d] for d in sorted(deduped)]
 
 
+OIL_YAHOO_URLS = [
+    ("https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF"
+     "?range=1y&interval=1d"),
+    ("https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF"
+     "?range=1y&interval=1d"),
+]
+
+
 def oil_series():
     """Daily Brent crude closes for 365 days (Stooq cbf.f), WTI
     (cl.f) as fallback, or None. Validates the payload parses as a
     price CSV, so an HTML challenge page falls through to the next
-    symbol instead of poisoning the series."""
+    symbol instead of poisoning the series. Stooq challenges the
+    GitHub runner too, so Yahoo's chart API (Brent BZ=F, then WTI
+    CL=F) is the second fallback, same parsing as vix_series."""
     cutoff = (datetime.now(timezone.utc).date()
               - timedelta(days=365)).isoformat()
     for url in OIL_URLS:
@@ -954,6 +964,29 @@ def oil_series():
             continue
         if rows:
             return rows
+    for url in OIL_YAHOO_URLS:
+        try:
+            raw = fetch(url)
+            result = json.loads(raw)["chart"]["result"][0]
+            stamps = result.get("timestamp") or []
+            closes = (result.get("indicators", {})
+                      .get("quote", [{}])[0].get("close") or [])
+            rows = []
+            for ts, close in zip(stamps, closes):
+                if close is None:
+                    continue
+                day = datetime.fromtimestamp(ts, timezone.utc) \
+                    .date().isoformat()
+                if day >= cutoff:
+                    rows.append({"date": day,
+                                 "close": round(close, 2)})
+        except Exception as e:
+            print(f"OIL yahoo fetch failed ({url}): {e}")
+            continue
+        if rows:
+            rows.sort(key=lambda r: r["date"])
+            deduped = {r["date"]: r for r in rows}
+            return [deduped[d] for d in sorted(deduped)]
     return None
 
 
@@ -1209,7 +1242,8 @@ def flood_fresh(today_str):
     """Active US flood alerts right now (NWS api.weather.gov):
     [{date, count}] snapshot or None. Counts Flood Warnings, Flash
     Flood Warnings and Flood Watches in the active alert feed."""
-    url = "https://api.weather.gov/alerts/active?status=actual&limit=500"
+    # No limit parameter: the NWS API rejects it with HTTP 400.
+    url = "https://api.weather.gov/alerts/active?status=actual"
     count = 0
     seen_pages = 0
     try:
@@ -1234,7 +1268,7 @@ def volcano_fresh():
     volcanoes in the report: [{date, count, names}] or None."""
     try:
         raw = fetch("https://volcano.si.edu/news/"
-                    "WeeklyVolcanicActivityReport.rss")
+                    "WeeklyVolcanoRSS.xml")
         if isinstance(raw, bytes):
             raw = raw.decode("utf-8", "replace")
     except Exception as e:

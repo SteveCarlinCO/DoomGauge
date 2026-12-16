@@ -35,8 +35,9 @@ A daily index of how bleak the news is. Toy metric, straight face.
    previous series. The header badge is the Doomsday Clock setting
    (85 seconds, 2026), a constant in the fetcher updated by hand each
    January.
-6. Ten more overlays (v1.29.0), each with its own toggle: Brent crude
-   oil close (Stooq, WTI fallback), significant country-level internet
+6. Ten more overlays (v1.29.0; feed repairs in v1.29.1), each with
+   its own toggle: Brent crude
+   oil close (Stooq, Yahoo chart API fallback, WTI last), significant country-level internet
    outages (IODA events with score 10000+, counted per day; the raw
    feed is mostly trivial BGP blips), CDC influenza-like illness by
    epi week (Delphi FluView), CONUS share in severe drought or worse
@@ -65,6 +66,9 @@ A daily index of how bleak the news is. Toy metric, straight face.
    +0.9 C to +1.9 C. Scales are set from observed data ranges and
    recalibrated when live data proves them wrong (GDELT, v1.28.0).
    Indicators with no fresh value drop out and the rest re-weight.
+   Freshness windows are set wider than each source's publication
+   lag (v1.29.1: flu 21 days, food 80, temperature 60, volcano 16,
+   claims 14), so slow publishers still seat in the blend.
    `doom.json` carries `headline_score`, `world_score` and a `blend`
    breakdown the page displays; history entries record the blended
    score plus both components. Before v1.27.0 the score was headlines
