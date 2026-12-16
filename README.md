@@ -20,11 +20,17 @@ A daily index of how bleak the news is. Toy metric, straight face.
    each run, last 365 days, so it backfills immediately). Toggle them
    with the KEV button. The gold line is the VIX daily close
    (`vix_history` inside `doom.json`, Stooq with a Yahoo fallback,
-   trading days only), toggled with the VIX button.
+   trading days only), toggled with the VIX button. Since v1.30.0
+   every overlay (KEV, VIX and all the rest) is drawn at its true
+   weight in the Doom Level: normalized on the same fixed scale the
+   blend uses, then capped at its real share of the score
+   (30 / number of blend indicators, about 1.6 to 1.9 points). A
+   maxed-out indicator is a bump, not a tower; raw values stay in
+   the hover readout and the notes under the chart.
 5. Eight more indicator overlays, each opt-in with its own toggle:
-   GDELT conflict coverage (line, plotted x20), USGS M6+ earthquakes,
+   GDELT conflict coverage (line), USGS M6+ earthquakes,
    GDACS orange/red alerts, ACLED conflict fatalities, Polymarket
-   catastrophe odds (line), NOAA Kp geomagnetic index (true 0-9 scale),
+   catastrophe odds (line), NOAA Kp geomagnetic index,
    NASA asteroids within 10 lunar distances, and US wildfires (WFIGS).
    GDELT, USGS and ACLED re-pull a full 365 days each run; Kp, NeoWs,
    WFIGS and Polymarket publish only recent windows or snapshots, so

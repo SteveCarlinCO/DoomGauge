@@ -193,25 +193,38 @@
   var kevOn = true;
   var lastVix = [];
   var vixOn = true;
+  var blendCount = 0;
+
+  // True-weight plotting (v1.30.0): every overlay is normalized on
+  // the same fixed scale the fetcher's blend uses, then drawn at
+  // its real share of the score - at most 30 / blendCount points on
+  // the 0-100 axis. A maxed-out indicator is a bump, not a tower,
+  // because that is all it can actually do to the Doom Level.
+  function weightCap() { return 30 / Math.max(1, blendCount || 20); }
+  function wPlot(raw, lo, hi) {
+    var n = ((+raw || 0) - lo) / (hi - lo);
+    return Math.max(0, Math.min(1, n)) * weightCap();
+  }
 
   // Generic chart overlays for the other doom indicators. Each is
-  // opt-in via its toggle button and draws either bars scaled to its
-  // own window peak (or fixedMax) or a line on the 0-100 axis (value
-  // times scale). fmt() feeds the hover readout, note() the stats line.
+  // opt-in via its toggle button and draws bars or a line at its
+  // true weight in the score (see wPlot): norm is the same fixed
+  // [lo, hi] scale the fetcher's blend normalizes against. fmt()
+  // feeds the hover readout, note() the stats line.
   function fmtInt(n) {
     return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
   }
   var OVERLAYS = [
     { key: "gdelt_history", btn: "gdeltToggle", label: "GDELT",
-      color: "#4dd0e1", type: "line", field: "value", scale: 20,
+      color: "#4dd0e1", type: "line", field: "value", norm: [5, 25],
       fmt: function (r) { return "GDELT " + r.value.toFixed(1) + "% of news"; },
       note: function (rows) {
         var peak = rows.reduce(function (a, b) { return b.value > a.value ? b : a; });
-        return '<div class="note">Cyan line: GDELT conflict coverage, share of worldwide news matching war/conflict keywords (plotted x20), peak ' +
+        return '<div class="note">Cyan line: GDELT conflict coverage, share of worldwide news matching war/conflict keywords, peak ' +
           peak.value.toFixed(1) + "% on " + peak.date + ".</div>";
       } },
     { key: "quake_history", btn: "quakeToggle", label: "QUAKE",
-      color: "#ff9f43", type: "bars", field: "count",
+      color: "#ff9f43", type: "bars", field: "count", norm: [0, 5],
       fmt: function (r) {
         return "QUAKE " + r.count + " x M6+ (max M" + r.max_mag.toFixed(1) +
           (r.place ? ", " + r.place : "") + ")";
@@ -224,7 +237,7 @@
           esc(big.place) + ") on " + big.date + ".</div>";
       } },
     { key: "gdacs_history", btn: "gdacsToggle", label: "GDACS",
-      color: "#ff4757", type: "bars", field: "count",
+      color: "#ff4757", type: "bars", field: "count", norm: [0, 3],
       fmt: function (r) {
         return "GDACS " + r.count + " orange/red alert" + (r.count === 1 ? "" : "s");
       },
@@ -234,7 +247,7 @@
           " in this window. The feed only carries recent events, so this series accumulates from Dec 2026.</div>";
       } },
     { key: "acled_history", btn: "acledToggle", label: "ACLED",
-      color: "#a4b0be", type: "bars", field: "fatalities",
+      color: "#a4b0be", type: "bars", field: "fatalities", norm: [100, 800],
       fmt: function (r) { return "ACLED " + fmtInt(r.fatalities) + " reported deaths"; },
       note: function (rows) {
         var total = rows.reduce(function (a, r) { return a + r.fatalities; }, 0);
@@ -242,7 +255,7 @@
           fmtInt(total) + " in this window.</div>";
       } },
     { key: "odds_history", btn: "oddsToggle", label: "ODDS",
-      color: "#1dd1a1", type: "line", field: "value", scale: 1,
+      color: "#1dd1a1", type: "line", field: "value", norm: [0, 100],
       fmt: function (r) { return "ODDS " + r.value.toFixed(1) + "%"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
@@ -251,15 +264,15 @@
           "% on " + last.date + ". Accumulates daily, no backfill.</div>";
       } },
     { key: "kp_history", btn: "solarToggle", label: "SOLAR",
-      color: "#a29bfe", type: "bars", field: "kp", fixedMax: 9,
+      color: "#a29bfe", type: "bars", field: "kp", norm: [0, 9],
       fmt: function (r) { return "SOLAR Kp " + r.kp.toFixed(1); },
       note: function (rows) {
         var peak = rows.reduce(function (a, b) { return b.kp > a.kp ? b : a; });
-        return '<div class="note">Lavender bars: NOAA Kp geomagnetic index, daily max on the true 0-9 scale, peak Kp ' +
+        return '<div class="note">Lavender bars: NOAA Kp geomagnetic index, daily max, peak Kp ' +
           peak.kp.toFixed(1) + " on " + peak.date + ".</div>";
       } },
     { key: "neo_history", btn: "neoToggle", label: "ASTRO",
-      color: "#fd79a8", type: "bars", field: "count",
+      color: "#fd79a8", type: "bars", field: "count", norm: [0, 2],
       fmt: function (r) {
         return "ASTRO " + r.count + " within 10 LD" +
           (r.closest_ld != null ? " (closest " + r.closest_ld.toFixed(1) +
@@ -271,7 +284,7 @@
           total + " in this window. Accumulates from Dec 2026.</div>";
       } },
     { key: "fire_history", btn: "fireToggle", label: "FIRE",
-      color: "#e17055", type: "bars", field: "fires",
+      color: "#e17055", type: "bars", field: "fires", norm: [100, 2500],
       fmt: function (r) {
         return "FIRE " + fmtInt(r.fires) + " active, " + fmtInt(r.acres) + " acres";
       },
@@ -282,7 +295,7 @@
           " acres on " + last.date + ". Daily snapshots, accumulates.</div>";
       } },
     { key: "oil_history", btn: "oilToggle", label: "OIL",
-      color: "#e1b12c", type: "line", field: "close", scale: 1,
+      color: "#e1b12c", type: "line", field: "close", norm: [50, 120],
       fmt: function (r) { return "OIL $" + r.close.toFixed(2); },
       note: function (rows) {
         var last = rows[rows.length - 1];
@@ -292,7 +305,7 @@
           peak.close.toFixed(2) + " on " + peak.date + " in this window.</div>";
       } },
     { key: "outage_history", btn: "outageToggle", label: "OUTAGE",
-      color: "#74b9ff", type: "bars", field: "count",
+      color: "#74b9ff", type: "bars", field: "count", norm: [0, 15],
       fmt: function (r) { return "OUTAGE " + r.count + " significant"; },
       note: function (rows) {
         var total = rows.reduce(function (a, r) { return a + r.count; }, 0);
@@ -300,15 +313,15 @@
           total + " outage-days in this window.</div>";
       } },
     { key: "flu_history", btn: "fluToggle", label: "FLU",
-      color: "#55efc4", type: "line", field: "value", scale: 10,
+      color: "#55efc4", type: "line", field: "value", norm: [1, 8],
       fmt: function (r) { return "FLU ILI " + r.value.toFixed(1) + "%"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
-        return '<div class="note">Mint line: CDC influenza-like illness, weighted ILI percent by week (plotted x10), latest ' +
+        return '<div class="note">Mint line: CDC influenza-like illness, weighted ILI percent by week, latest ' +
           last.value.toFixed(1) + "% for the week of " + last.date + ".</div>";
       } },
     { key: "drought_history", btn: "droughtToggle", label: "DROUGHT",
-      color: "#fdcb6e", type: "bars", field: "value", fixedMax: 30,
+      color: "#fdcb6e", type: "bars", field: "value", norm: [0, 25],
       fmt: function (r) { return "DROUGHT " + r.value.toFixed(1) + "% severe+"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
@@ -316,15 +329,15 @@
           last.value.toFixed(1) + "% on " + last.date + ".</div>";
       } },
     { key: "food_history", btn: "foodToggle", label: "FOOD",
-      color: "#81ecec", type: "line", field: "value", scale: 0.5,
+      color: "#81ecec", type: "line", field: "value", norm: [90, 170],
       fmt: function (r) { return "FOOD index " + r.value.toFixed(0); },
       note: function (rows) {
         var last = rows[rows.length - 1];
-        return '<div class="note">Pale cyan line: global food price index (monthly, plotted x0.5), latest ' +
+        return '<div class="note">Pale cyan line: global food price index (monthly), latest ' +
           last.value.toFixed(1) + " for " + last.date.slice(0, 7) + ".</div>";
       } },
     { key: "claims_history", btn: "claimsToggle", label: "CLAIMS",
-      color: "#fab1a0", type: "bars", field: "value",
+      color: "#fab1a0", type: "bars", field: "value", norm: [180000, 500000],
       fmt: function (r) { return "CLAIMS " + Math.round(r.value / 1000) + "k"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
@@ -332,15 +345,15 @@
           fmtInt(last.value) + " for the week ending " + last.date + ".</div>";
       } },
     { key: "curve_history", btn: "curveToggle", label: "CURVE",
-      color: "#ff7675", type: "line", field: "inv", scale: 20,
+      color: "#ff7675", type: "line", field: "inv", norm: [-0.5, 1.0],
       fmt: function (r) { return "CURVE " + (r.value >= 0 ? "+" : "") + r.value.toFixed(2) + " (10Y-2Y)"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
-        return '<div class="note">Soft red line: yield curve inversion, plotted as minus the 10Y-2Y Treasury spread (x20), so the line rises as the curve inverts. Latest spread ' +
+        return '<div class="note">Soft red line: yield curve inversion, drawn as minus the 10Y-2Y Treasury spread, so it rises as the curve inverts. Latest spread ' +
           (last.value >= 0 ? "+" : "") + last.value.toFixed(2) + " on " + last.date + ".</div>";
       } },
     { key: "flood_history", btn: "floodToggle", label: "FLOOD",
-      color: "#6c5ce7", type: "bars", field: "count",
+      color: "#6c5ce7", type: "bars", field: "count", norm: [0, 200],
       fmt: function (r) { return "FLOOD " + r.count + " active alerts"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
@@ -348,7 +361,7 @@
           last.count + " on " + last.date + ". Daily snapshots, accumulates.</div>";
       } },
     { key: "volcano_history", btn: "volcanoToggle", label: "VOLCANO",
-      color: "#e77f67", type: "bars", field: "count",
+      color: "#e77f67", type: "bars", field: "count", norm: [10, 35],
       fmt: function (r) {
         return "VOLCANO " + r.count + " in weekly report" +
           (r.names && r.names.length ? ": " + r.names.join("; ") : "");
@@ -359,11 +372,11 @@
           last.count + " on " + last.date + ". Weekly snapshots, accumulates.</div>";
       } },
     { key: "temp_history", btn: "tempToggle", label: "TEMP",
-      color: "#48dbfb", type: "line", field: "value", scale: 40,
+      color: "#48dbfb", type: "line", field: "value", norm: [0.9, 1.9],
       fmt: function (r) { return "TEMP +" + r.value.toFixed(2) + " C"; },
       note: function (rows) {
         var last = rows[rows.length - 1];
-        return '<div class="note">Bright blue line: NASA GISS global temperature anomaly vs the 1951-1980 baseline (monthly, plotted x40), latest +' +
+        return '<div class="note">Bright blue line: NASA GISS global temperature anomaly vs the 1951-1980 baseline (monthly), latest +' +
           last.value.toFixed(2) + " C for " + last.date.slice(0, 7) + ".</div>";
       } }
   ];
@@ -433,24 +446,25 @@
         '" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4"/>');
     });
 
-    // CISA KEV additions per day: blue bars behind the doom line, scaled
-    // to the busiest KEV day in the window (counts, not percent).
+    // CISA KEV additions per day: blue bars behind the doom line, at
+    // true weight - normalized on the blend's 0-10/day scale, capped
+    // at KEV's real share of the score.
     var kevByDate = {};
     var kevDays = [];
-    var maxKev = 0;
     if (kevOn) {
       lastKev.forEach(function (k) {
         if (k.date >= startIso && k.date <= lastDay.date) {
           kevByDate[k.date] = k;
           kevDays.push(k);
-          if (k.count > maxKev) maxKev = k.count;
         }
       });
     }
-    if (kevDays.length && maxKev > 0) {
+    if (kevDays.length) {
       var bw = Math.max(2, Math.min(12, (iw / span) * 0.7));
       kevDays.forEach(function (k) {
-        var bh = (k.count / maxKev) * ih;
+        var bh = (wPlot(k.count, 0, 10) / 100) * ih;
+        if (bh <= 0) return;
+        bh = Math.max(2, bh);
         parts.push('<rect x="' + (X(k.date) - bw / 2).toFixed(1) +
           '" y="' + (T + ih - bh).toFixed(1) + '" width="' + bw.toFixed(1) +
           '" height="' + bh.toFixed(1) + '" fill="#5eb1ff" ' +
@@ -458,13 +472,14 @@
           k.date + "</title></rect>");
       });
       parts.push('<text x="' + (W - R) + '" y="' + (T + 9) +
-        '" text-anchor="end" font-size="9" fill="#5eb1ff">KEV peak ' +
-        maxKev + "/day</text>");
+        '" text-anchor="end" font-size="9" fill="#5eb1ff">overlays at ' +
+        "true weight, max " + weightCap().toFixed(1) + " pts each</text>");
     }
 
-    // VIX daily closes: gold line on the same 0-100 axis (VIX points
-    // roughly equal percent). Trading days only, so consecutive closes
-    // connect straight across weekends instead of breaking.
+    // VIX daily closes: gold line at true weight - normalized on the
+    // blend's 12-40 scale, capped at VIX's real share of the score.
+    // Trading days only, so consecutive closes connect straight
+    // across weekends instead of breaking.
     var vixByDate = {};
     var vixDays = [];
     if (vixOn) {
@@ -478,14 +493,14 @@
     if (vixDays.length > 1) {
       var vpath = vixDays.map(function (v, i) {
         return (i ? "L" : "M") + X(v.date).toFixed(1) + " " +
-          Y(v.close).toFixed(1);
+          Y(wPlot(v.close, 12, 40)).toFixed(1);
       }).join(" ");
       parts.push('<path d="' + vpath + '" fill="none" stroke="#ffd166" ' +
         'stroke-width="1.6" stroke-opacity="0.9" stroke-linejoin="round" ' +
         'stroke-linecap="round"><title>VIX close</title></path>');
       var lastV = vixDays[vixDays.length - 1];
       parts.push('<text x="' + X(lastV.date) + '" y="' +
-        (Y(lastV.close) - 5) + '" text-anchor="end" font-size="9" ' +
+        (Y(wPlot(lastV.close, 12, 40)) - 5) + '" text-anchor="end" font-size="9" ' +
         'fill="#ffd166">VIX ' + lastV.close.toFixed(1) + "</text>");
     }
 
@@ -503,25 +518,20 @@
       rows.forEach(function (r) { map[r.date] = r; });
       ovMaps[cfg.key] = map;
       if (cfg.type === "bars") {
-        var peak = cfg.fixedMax || rows.reduce(function (a, r) {
-          return Math.max(a, +r[cfg.field] || 0);
-        }, 0);
-        if (peak > 0) {
-          var obw = Math.max(2, Math.min(12, (iw / span) * 0.7));
-          rows.forEach(function (r) {
-            var v = +r[cfg.field] || 0;
-            if (!v) return;
-            var bh = (v / peak) * ih;
-            parts.push('<rect x="' + (X(r.date) - obw / 2).toFixed(1) +
-              '" y="' + (T + ih - bh).toFixed(1) + '" width="' + obw.toFixed(1) +
-              '" height="' + bh.toFixed(1) + '" fill="' + cfg.color +
-              '" fill-opacity="0.38" rx="1"><title>' + cfg.label + " " +
-              r.date + "</title></rect>");
-          });
-        }
+        var obw = Math.max(2, Math.min(12, (iw / span) * 0.7));
+        rows.forEach(function (r) {
+          var bh = (wPlot(r[cfg.field], cfg.norm[0], cfg.norm[1]) / 100) * ih;
+          if (bh <= 0) return;
+          bh = Math.max(2, bh);
+          parts.push('<rect x="' + (X(r.date) - obw / 2).toFixed(1) +
+            '" y="' + (T + ih - bh).toFixed(1) + '" width="' + obw.toFixed(1) +
+            '" height="' + bh.toFixed(1) + '" fill="' + cfg.color +
+            '" fill-opacity="0.38" rx="1"><title>' + cfg.label + " " +
+            r.date + "</title></rect>");
+        });
       } else if (rows.length > 1) {
         var lp = rows.map(function (r, i) {
-          var v = Math.min(100, (+r[cfg.field] || 0) * (cfg.scale || 1));
+          var v = wPlot(r[cfg.field], cfg.norm[0], cfg.norm[1]);
           return (i ? "L" : "M") + X(r.date).toFixed(1) + " " +
             Y(v).toFixed(1);
         }).join(" ");
@@ -555,7 +565,7 @@
       kevDays.forEach(function (k) {
         if (!days.some(function (h) { return h.date === k.date; })) {
           hoverPts.push({ x: X(k.date),
-            y: T + ih - (k.count / Math.max(1, maxKev)) * ih,
+            y: Y(wPlot(k.count, 0, 10)),
             date: k.date, score: null, verdict: "",
             kevCount: k.count, kevItems: k.items, vix: null });
         }
@@ -568,9 +578,9 @@
       });
       vixDays.forEach(function (v) {
         if (!hoverPts.some(function (p) { return p.date === v.date; })) {
-          hoverPts.push({ x: X(v.date), y: Y(v.close), date: v.date,
-            score: null, verdict: "", kevCount: 0, kevItems: [],
-            vix: v.close });
+          hoverPts.push({ x: X(v.date), y: Y(wPlot(v.close, 12, 40)),
+            date: v.date, score: null, verdict: "",
+            kevCount: 0, kevItems: [], vix: v.close });
         }
       });
       hoverPts.sort(function (a, b) { return a.x - b.x; });
@@ -726,6 +736,17 @@
         vixLast.date + ", peak " + vixPeak.close.toFixed(1) + " on " +
         vixPeak.date + " in this window.</div>";
     }
+    var anyOverlayOn = kevOn || vixOn || OVERLAYS.some(function (c) {
+      return overlayOn[c.key];
+    });
+    var weightNote = anyOverlayOn
+      ? '<div class="note">Overlays are drawn at their true weight in ' +
+        "the Doom Level: each is scaled on the same range the blend " +
+        "uses and capped at its real share of the score, about " +
+        weightCap().toFixed(1) + " points out of 100. Nothing on this " +
+        "chart can look bigger than the damage it can actually do; " +
+        "raw values are in the readout and the notes below.</div>"
+      : "";
     statsEl.innerHTML = "Average <b>" + avgAll.toFixed(1) + "%</b> · High <b>" +
       hi.score.toFixed(1) + "%</b> (" + hi.date + ") · Low <b>" +
       lo.score.toFixed(1) + "%</b> (" + lo.date + ")" + changeTxt +
@@ -734,7 +755,7 @@
           " days recorded in this window so far. History started " +
           sorted[0].date + " and the fetcher now keeps 365 days, so the " +
           "longer ranges fill in day by day.</div>"
-        : "") + kevNote + vixNote + ovNotes;
+        : "") + weightNote + kevNote + vixNote + ovNotes;
   }
 
   function initKevToggle() {
@@ -1318,6 +1339,9 @@
       var d = res[0], history = res[1];
       lastKev = d.kev_history || [];
       lastVix = d.vix_history || [];
+      blendCount = (d.blend && d.blend.indicators) ||
+        (d.blend && d.blend.parts
+          ? Object.keys(d.blend.parts).length : 0);
       OVERLAYS.forEach(function (cfg) {
         overlayData[cfg.key] = d[cfg.key] || [];
       });
