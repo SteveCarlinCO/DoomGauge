@@ -584,7 +584,7 @@ def world_component(kev, vix, gdelt, quake, gdacs, acled, odds, kp, neo,
         parts["KEV"] = _norm(count, 0, 10)
     row = _latest(gdelt)
     if row:
-        parts["GDELT"] = _norm(row.get("value"), 1.5, 4.5)
+        parts["GDELT"] = _norm(row.get("value"), 5, 25)
     count = _today_count(quake, today_str)
     if count is not None:
         parts["quakes"] = _norm(count, 0, 5)

@@ -39,7 +39,7 @@ A daily index of how bleak the news is. Toy metric, straight face.
    real-world component. The component is the equal-weight average of
    each indicator's current value normalized to 0-100 against a fixed
    scale: VIX close 12 to 40; KEV additions today 0 to 10; GDELT
-   conflict coverage 1.5% to 4.5%; M6+ quakes today 0 to 5; GDACS
+   conflict coverage 5% to 25%; M6+ quakes today 0 to 5; GDACS
    orange/red alerts today 0 to 3; ACLED fatalities 100 to 800;
    Polymarket basket odds as-is; Kp 0 to 9; asteroids within 10 lunar
    distances today 0 to 2; US wildfires 100 to 2,500 active. Indicators
