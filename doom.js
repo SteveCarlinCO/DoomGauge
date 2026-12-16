@@ -399,6 +399,23 @@
     return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
   }
 
+  // Color-coded notes (v1.31.0): each series note under the chart
+  // gets a swatch chip and its leading label ("Blue bars:", "Gold
+  // line:", ...) rendered in the exact color the chart draws that
+  // series in, so a reader can match text to chart at a glance.
+  // The note wording is untouched; markup is only added around
+  // the label, which always ends at the first colon.
+  function colorNote(html, color) {
+    var open = '<div class="note">';
+    if (html.indexOf(open) !== 0) return html;
+    var body = html.slice(open.length);
+    var ci = body.indexOf(":");
+    if (ci < 0) return html;
+    return open + '<span class="sw" style="background:' + color +
+      '"></span><b style="color:' + color + '">' +
+      body.slice(0, ci + 1) + "</b>" + body.slice(ci + 1);
+  }
+
   function renderChart(history) {
     lastHistory = history;
     var el = document.getElementById("chart");
@@ -430,17 +447,37 @@
     var iw = W - L - R, ih = H - T - B;
     var span = Math.max(1, historyRange - 1);
     function X(iso) { return L + (dayDiff(startIso, iso) / span) * iw; }
-    function Y(s) { return T + ih - (Math.min(100, Math.max(0, s)) / 100) * ih; }
+
+    // Dynamic axis ceiling (v1.31.0): fit the axis to what is
+    // actually plotted instead of always running to 100 and leaving
+    // the top half empty. The score line sets the scale; an enabled
+    // overlay can never plot above its true-weight cap, so the cap
+    // is the overlays' contribution to the max. Rounded up to the
+    // next multiple of 10, minimum 20, hard cap 100. Presentation
+    // only: scores, blend weights and true-weight overlay points
+    // are unchanged, they just get more pixels each.
+    var maxPlot = days.reduce(function (a, h) {
+      return h.score > a ? h.score : a;
+    }, 0);
+    if (kevOn || vixOn || OVERLAYS.some(function (c) {
+      return overlayOn[c.key];
+    })) maxPlot = Math.max(maxPlot, weightCap());
+    var ceil = Math.ceil(maxPlot / 10) * 10;
+    if (ceil <= maxPlot) ceil += 10;
+    ceil = Math.min(100, Math.max(20, ceil));
+    function Y(s) { return T + ih - (Math.min(ceil, Math.max(0, s)) / ceil) * ih; }
 
     var color = bandColor(lastDay.score);
     var parts = [];
-    [0, 25, 50, 75, 100].forEach(function (g) {
+    [0, 0.25, 0.5, 0.75, 1].forEach(function (f) {
+      var g = ceil * f;
+      var glab = g % 1 === 0 ? String(g) : g.toFixed(1);
       parts.push('<line x1="' + L + '" y1="' + Y(g) + '" x2="' + (W - R) +
         '" y2="' + Y(g) + '" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>' +
         '<text x="' + (L - 6) + '" y="' + (Y(g) + 3) +
-        '" text-anchor="end" font-size="9" fill="#8b93a7">' + g + "</text>");
+        '" text-anchor="end" font-size="9" fill="#8b93a7">' + glab + "</text>");
     });
-    [15, 30, 50].forEach(function (g) {
+    [15, 30, 50].filter(function (g) { return g < ceil; }).forEach(function (g) {
       parts.push('<line x1="' + L + '" y1="' + Y(g) + '" x2="' + (W - R) +
         '" y2="' + Y(g) + '" stroke="' + bandColor(g + 1) +
         '" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 4"/>');
@@ -462,7 +499,7 @@
     if (kevDays.length) {
       var bw = Math.max(2, Math.min(12, (iw / span) * 0.7));
       kevDays.forEach(function (k) {
-        var bh = (wPlot(k.count, 0, 10) / 100) * ih;
+        var bh = (wPlot(k.count, 0, 10) / ceil) * ih;
         if (bh <= 0) return;
         bh = Math.max(2, bh);
         parts.push('<rect x="' + (X(k.date) - bw / 2).toFixed(1) +
@@ -520,7 +557,7 @@
       if (cfg.type === "bars") {
         var obw = Math.max(2, Math.min(12, (iw / span) * 0.7));
         rows.forEach(function (r) {
-          var bh = (wPlot(r[cfg.field], cfg.norm[0], cfg.norm[1]) / 100) * ih;
+          var bh = (wPlot(r[cfg.field], cfg.norm[0], cfg.norm[1]) / ceil) * ih;
           if (bh <= 0) return;
           bh = Math.max(2, bh);
           parts.push('<rect x="' + (X(r.date) - obw / 2).toFixed(1) +
@@ -539,7 +576,7 @@
           '" stroke-width="1.6" stroke-opacity="0.9" stroke-linejoin="round" ' +
           'stroke-linecap="round"><title>' + cfg.label + "</title></path>");
       }
-      ovNotes += cfg.note(rows);
+      ovNotes += colorNote(cfg.note(rows), cfg.color);
     });
 
     // Line segments break across missing days so gaps stay honest.
@@ -720,10 +757,10 @@
       var kevPeak = kevDays.reduce(function (a, b) {
         return b.count > a.count ? b : a;
       });
-      kevNote = '<div class="note">Blue bars: CISA KEV additions, ' +
+      kevNote = colorNote('<div class="note">Blue bars: CISA KEV additions, ' +
         kevTotal + " in this window, peak " + kevPeak.count + " on " +
         kevPeak.date + ". KEV lists vulnerabilities with confirmed " +
-        "active exploitation.</div>";
+        "active exploitation.</div>", "#5eb1ff");
     }
     var vixNote = "";
     if (vixOn && vixDays.length) {
@@ -731,10 +768,10 @@
         return b.close > a.close ? b : a;
       });
       var vixLast = vixDays[vixDays.length - 1];
-      vixNote = '<div class="note">Gold line: VIX close (the market ' +
+      vixNote = colorNote('<div class="note">Gold line: VIX close (the market ' +
         "fear index), latest " + vixLast.close.toFixed(1) + " on " +
         vixLast.date + ", peak " + vixPeak.close.toFixed(1) + " on " +
-        vixPeak.date + " in this window.</div>";
+        vixPeak.date + " in this window.</div>", "#ffd166");
     }
     var anyOverlayOn = kevOn || vixOn || OVERLAYS.some(function (c) {
       return overlayOn[c.key];

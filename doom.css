@@ -91,6 +91,7 @@ button.pill:hover { border-color: rgba(255,255,255,0.28); background: #1a2338; }
 .pill.bad .dot { background: #ff5a52; }
 .pill.bad { border-color: rgba(255,90,82,0.35); }
 .note { margin-top: 10px; font-size: 11.5px; color: #8b93a7; }
+.note .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 6px; }
 .topic-row { cursor: pointer; border-radius: 6px; }
 .topic-row:hover { background: rgba(255,255,255,0.05); }
 .topic-row.active { background: rgba(245,166,35,0.10); outline: 1px solid rgba(245,166,35,0.45); }

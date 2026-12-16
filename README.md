@@ -26,7 +26,15 @@ A daily index of how bleak the news is. Toy metric, straight face.
    blend uses, then capped at its real share of the score
    (30 / number of blend indicators, about 1.6 to 1.9 points). A
    maxed-out indicator is a bump, not a tower; raw values stay in
-   the hover readout and the notes under the chart.
+   the hover readout and the notes under the chart. Since v1.31.0
+   those notes are color-coded: each series description carries a
+   swatch chip and its label in the exact color the chart draws
+   that series in, so text and chart match at a glance. The chart
+   axis also fits the data now: the ceiling is the highest plotted
+   value rounded up to the next multiple of 10 (minimum 20, cap
+   100) instead of a fixed 100, so the chart no longer sits in the
+   bottom half when scores stay low. Axis presentation only; the
+   scoring and the true-weight overlay math are unchanged.
 5. Eight more indicator overlays, each opt-in with its own toggle:
    GDELT conflict coverage (line), USGS M6+ earthquakes,
    GDACS orange/red alerts, ACLED conflict fatalities, Polymarket
