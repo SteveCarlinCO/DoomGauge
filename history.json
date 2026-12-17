@@ -2056,57 +2056,52 @@
   },
   {
     "date": "2026-12-17",
-    "score": 14.1,
+    "score": 13.8,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 5.0,
-      "Al Jazeera": 12.0,
-      "CBS": 3.3,
-      "PBS": 15.0,
+      "BBC": 2.5,
+      "Al Jazeera": 20.0,
+      "CBS": 6.7,
+      "PBS": 10.0,
       "ABC": 8.0,
       "NBC": 8.0,
-      "Sky": 10.0,
+      "Sky": 20.0,
       "DW": 7.1,
-      "France24": 8.3,
-      "Guardian": 13.3,
+      "France24": 4.2,
+      "Guardian": 11.1,
       "The Hill": 8.0,
-      "ZeroHedge": 24.0,
+      "ZeroHedge": 12.0,
       "ReliefWeb": 0.0,
-      "TOI": 6.7,
-      "ABC-AU": 12.0,
+      "TOI": 8.9,
+      "ABC-AU": 4.0,
       "Slate": 4.0,
-      "Euronews": 14.0,
+      "Euronews": 12.0,
       "CNBC": 3.3,
       "ProPublica": 0.0,
       "Dawn": 3.4,
       "Japan Times": 10.0,
-      "The Diplomat": 8.3,
-      "Reason": 10.4,
-      "The Hindu": 6.7,
-      "Jerusalem Post": 11.5,
-      "FOX News": 0.0,
-      "CNN": 9.0,
+      "The Diplomat": 9.4,
+      "Reason": 12.5,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 19.2,
+      "FOX News": 4.0,
+      "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 30.1,
-      "Economy": 11.8,
-      "Crime": 11.8,
-      "Disaster": 6.5,
+      "War": 28.4,
+      "Crime": 12.5,
+      "Economy": 9.1,
+      "Disaster": 4.5,
       "Politics": 1.1
     },
     "top_keywords": [
       "war",
       "death",
-      "deadly"
+      "killed"
     ],
     "top": [
-      {
-        "title": "Jesus Ochoa: nationwide arrest warrant issued for federal agent charged in the fatal shooting of Alex Pretti",
-        "score": 50,
-        "source": "CNN"
-      },
       {
         "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
         "score": 49,
@@ -2126,9 +2121,14 @@
         "title": "'Could not bear this civil war': Ex-Gaza hostage Rom Braslavski says he is leaving Israel",
         "score": 42,
         "source": "Jerusalem Post"
+      },
+      {
+        "title": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
+        "score": 40,
+        "source": "CNN"
       }
     ],
-    "headline_score": 8.6,
-    "world_score": 26.9
+    "headline_score": 8.3,
+    "world_score": 26.7
   }
 ]
