@@ -1981,43 +1981,43 @@
     "verdict": "Getting spicy.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 12.5,
-      "Al Jazeera": 12.0,
-      "CBS": 3.3,
+      "BBC": 5.6,
+      "Al Jazeera": 8.0,
+      "CBS": 6.7,
       "PBS": 15.0,
-      "ABC": 12.0,
-      "NBC": 12.0,
-      "Sky": 30.0,
-      "DW": 9.4,
+      "ABC": 8.0,
+      "NBC": 16.0,
+      "Sky": 20.0,
+      "DW": 8.6,
       "France24": 12.5,
-      "Guardian": 15.6,
-      "The Hill": 11.0,
-      "ZeroHedge": 8.0,
+      "Guardian": 26.7,
+      "The Hill": 12.0,
+      "ZeroHedge": 16.0,
       "ReliefWeb": 0.0,
-      "TOI": 6.7,
-      "ABC-AU": 12.0,
+      "TOI": 6.5,
+      "ABC-AU": 0.0,
       "Slate": 0.0,
       "Vox": 10.0,
       "Euronews": 20.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
       "Dawn": 10.3,
-      "Japan Times": 13.3,
+      "Japan Times": 10.0,
       "The Diplomat": 8.3,
       "Reason": 10.4,
       "The Hindu": 1.7,
-      "Jerusalem Post": 15.4,
-      "FOX News": 4.0,
+      "Jerusalem Post": 11.5,
+      "FOX News": 12.0,
       "CNN": 14.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 33.6,
-      "Crime": 10.3,
-      "Disaster": 7.5,
-      "Economy": 3.7,
-      "Health": 3.7,
-      "Politics": 0.9
+      "War": 34.9,
+      "Crime": 10.1,
+      "Disaster": 7.3,
+      "Economy": 5.5,
+      "Politics": 3.7,
+      "Health": 2.8
     },
     "top_keywords": [
       "war",
@@ -2025,11 +2025,6 @@
       "killed"
     ],
     "top": [
-      {
-        "title": "Fifty years ago | Nuclear “overkill” capacity increases and threat of war too",
-        "score": 54,
-        "source": "The Hindu"
-      },
       {
         "title": "Jesus Ochoa: nationwide arrest warrant issued for federal agent charged in the fatal shooting of Alex Pretti",
         "score": 50,
@@ -2046,12 +2041,17 @@
         "source": "Euronews"
       },
       {
-        "title": "Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR",
+        "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
         "score": 40,
-        "source": "Dawn"
+        "source": "Jerusalem Post"
+      },
+      {
+        "title": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
+        "score": 40,
+        "source": "CNN"
       }
     ],
-    "headline_score": 9.8,
-    "world_score": 32.6
+    "headline_score": 9.9,
+    "world_score": 32.3
   }
 ]
