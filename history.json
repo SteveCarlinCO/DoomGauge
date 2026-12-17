@@ -2056,52 +2056,50 @@
   },
   {
     "date": "2026-12-17",
-    "score": 14.0,
+    "score": 14.1,
     "verdict": "Mostly survivable.",
     "sources": {
-      "NPR": 10.0,
-      "BBC": 3.1,
-      "Al Jazeera": 8.0,
-      "CBS": 6.7,
+      "NPR": 0.0,
+      "BBC": 5.0,
+      "Al Jazeera": 12.0,
+      "CBS": 3.3,
       "PBS": 15.0,
       "ABC": 8.0,
-      "NBC": 12.0,
+      "NBC": 8.0,
       "Sky": 10.0,
-      "DW": 7.2,
-      "France24": 4.2,
+      "DW": 7.1,
+      "France24": 8.3,
       "Guardian": 13.3,
-      "The Hill": 9.0,
-      "ZeroHedge": 16.0,
-      "ReliefWeb": 20.0,
-      "TOI": 4.4,
-      "ABC-AU": 0.0,
-      "Slate": 0.0,
-      "Vox": 10.0,
+      "The Hill": 8.0,
+      "ZeroHedge": 24.0,
+      "ReliefWeb": 0.0,
+      "TOI": 6.7,
+      "ABC-AU": 12.0,
+      "Slate": 4.0,
       "Euronews": 14.0,
-      "CNBC": 0.0,
+      "CNBC": 3.3,
       "ProPublica": 0.0,
-      "Dawn": 7.4,
+      "Dawn": 3.4,
       "Japan Times": 10.0,
       "The Diplomat": 8.3,
       "Reason": 10.4,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 19.2,
-      "FOX News": 4.0,
-      "CNN": 10.0,
+      "The Hindu": 6.7,
+      "Jerusalem Post": 11.5,
+      "FOX News": 0.0,
+      "CNN": 9.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 34.7,
-      "Crime": 11.6,
-      "Disaster": 7.4,
-      "Economy": 7.4,
-      "Health": 3.2,
-      "Politics": 2.1
+      "War": 30.1,
+      "Economy": 11.8,
+      "Crime": 11.8,
+      "Disaster": 6.5,
+      "Politics": 1.1
     },
     "top_keywords": [
       "war",
       "death",
-      "shooting"
+      "deadly"
     ],
     "top": [
       {
@@ -2115,22 +2113,22 @@
         "source": "Reason"
       },
       {
-        "title": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+        "title": "What happens if ICE officer in fatal Alex Pretti shooting doesn’t turn himself in?",
         "score": 42,
-        "source": "Euronews"
+        "source": "The Hill"
+      },
+      {
+        "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
+        "score": 42,
+        "source": "The Hill"
       },
       {
         "title": "'Could not bear this civil war': Ex-Gaza hostage Rom Braslavski says he is leaving Israel",
         "score": 42,
         "source": "Jerusalem Post"
-      },
-      {
-        "title": "US nuclear upgrade hits cost hurdle as Sentinel missile bill swells to $185 billion",
-        "score": 40,
-        "source": "TOI"
       }
     ],
-    "headline_score": 8.7,
-    "world_score": 26.3
+    "headline_score": 8.6,
+    "world_score": 26.9
   }
 ]
