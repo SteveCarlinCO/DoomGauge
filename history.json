@@ -2056,45 +2056,46 @@
   },
   {
     "date": "2026-12-17",
-    "score": 13.8,
+    "score": 14.4,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 2.5,
+      "BBC": 2.8,
       "Al Jazeera": 20.0,
-      "CBS": 6.7,
+      "CBS": 16.7,
       "PBS": 10.0,
-      "ABC": 8.0,
-      "NBC": 8.0,
-      "Sky": 20.0,
-      "DW": 7.1,
+      "ABC": 4.0,
+      "NBC": 16.0,
+      "Sky": 30.0,
+      "DW": 7.9,
       "France24": 4.2,
-      "Guardian": 11.1,
-      "The Hill": 8.0,
-      "ZeroHedge": 12.0,
-      "ReliefWeb": 0.0,
-      "TOI": 8.9,
-      "ABC-AU": 4.0,
+      "Guardian": 13.3,
+      "The Hill": 6.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 15.0,
+      "TOI": 6.5,
+      "ABC-AU": 16.0,
       "Slate": 4.0,
-      "Euronews": 12.0,
+      "Euronews": 14.0,
       "CNBC": 3.3,
       "ProPublica": 0.0,
-      "Dawn": 3.4,
+      "Dawn": 7.1,
       "Japan Times": 10.0,
       "The Diplomat": 9.4,
       "Reason": 12.5,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 19.2,
-      "FOX News": 4.0,
-      "CNN": 7.0,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 15.4,
+      "FOX News": 12.0,
+      "CNN": 10.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 28.4,
-      "Crime": 12.5,
-      "Economy": 9.1,
-      "Disaster": 4.5,
-      "Politics": 1.1
+      "War": 25.5,
+      "Crime": 16.7,
+      "Disaster": 6.9,
+      "Economy": 5.9,
+      "Politics": 1.0,
+      "Health": 1.0
     },
     "top_keywords": [
       "war",
@@ -2103,9 +2104,19 @@
     ],
     "top": [
       {
+        "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
+        "score": 52,
+        "source": "CNN"
+      },
+      {
         "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
         "score": 49,
         "source": "Reason"
+      },
+      {
+        "title": "Officials to reboot investigation into deadly campsite shooting",
+        "score": 46,
+        "source": "CBS"
       },
       {
         "title": "What happens if ICE officer in fatal Alex Pretti shooting doesn’t turn himself in?",
@@ -2116,19 +2127,9 @@
         "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
         "score": 42,
         "source": "The Hill"
-      },
-      {
-        "title": "'Could not bear this civil war': Ex-Gaza hostage Rom Braslavski says he is leaving Israel",
-        "score": 42,
-        "source": "Jerusalem Post"
-      },
-      {
-        "title": "Air Force’s new nuclear missile program coming at higher cost, later than planned",
-        "score": 40,
-        "source": "CNN"
       }
     ],
-    "headline_score": 8.3,
-    "world_score": 26.7
+    "headline_score": 9.5,
+    "world_score": 26.0
   }
 ]
