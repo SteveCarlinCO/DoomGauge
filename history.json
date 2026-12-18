@@ -2134,45 +2134,45 @@
   },
   {
     "date": "2026-12-18",
-    "score": 13.3,
+    "score": 14.6,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 0.0,
-      "Al Jazeera": 12.0,
-      "CBS": 3.3,
+      "BBC": 5.9,
+      "Al Jazeera": 8.0,
+      "CBS": 10.0,
       "PBS": 5.0,
       "ABC": 0.0,
-      "NBC": 8.0,
+      "NBC": 12.0,
       "Sky": 40.0,
-      "DW": 10.0,
-      "France24": 12.5,
+      "DW": 9.3,
+      "France24": 8.3,
       "Guardian": 6.7,
-      "The Hill": 7.0,
-      "ZeroHedge": 8.0,
+      "The Hill": 3.0,
+      "ZeroHedge": 16.0,
       "ReliefWeb": 25.0,
       "TOI": 4.3,
-      "ABC-AU": 12.0,
-      "Slate": 0.0,
+      "ABC-AU": 4.0,
+      "Slate": 4.0,
       "Euronews": 22.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
       "Dawn": 3.4,
       "Japan Times": 10.0,
-      "The Diplomat": 9.4,
-      "Reason": 8.3,
-      "The Hindu": 5.0,
+      "The Diplomat": 10.4,
+      "Reason": 6.2,
+      "The Hindu": 1.7,
       "Jerusalem Post": 11.5,
       "FOX News": 12.0,
-      "CNN": 8.0,
+      "CNN": 6.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 23.9,
-      "Crime": 8.7,
-      "Disaster": 7.6,
-      "Economy": 7.6,
-      "Health": 3.3
+      "War": 21.6,
+      "Crime": 12.5,
+      "Disaster": 8.0,
+      "Economy": 6.8,
+      "Health": 2.3
     },
     "top_keywords": [
       "war",
@@ -2186,27 +2186,27 @@
         "source": "CNN"
       },
       {
-        "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
-        "score": 49,
-        "source": "Reason"
+        "title": "3 arrested in deadly Florida campsite shooting",
+        "score": 46,
+        "source": "CBS"
       },
       {
-        "title": "What happens if ICE officer in fatal Alex Pretti shooting doesn’t turn himself in?",
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
         "score": 42,
-        "source": "The Hill"
+        "source": "The Diplomat"
       },
       {
-        "title": "Teen accused of street racing over crash that killed pregnant woman",
-        "score": 41,
-        "source": "ABC-AU"
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "score": 39,
+        "source": "BBC"
       },
       {
-        "title": "US strike kills three 'narco-terrorists' in Caribbean",
-        "score": 38,
-        "source": "DW"
+        "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+        "score": 36,
+        "source": "Sky"
       }
     ],
-    "headline_score": 8.4,
-    "world_score": 24.6
+    "headline_score": 8.1,
+    "world_score": 29.9
   }
 ]
