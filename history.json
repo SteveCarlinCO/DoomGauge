@@ -2131,5 +2131,82 @@
     ],
     "headline_score": 9.5,
     "world_score": 26.0
+  },
+  {
+    "date": "2026-12-18",
+    "score": 13.7,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 0.0,
+      "Al Jazeera": 12.0,
+      "CBS": 13.3,
+      "PBS": 10.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 50.0,
+      "DW": 8.6,
+      "France24": 8.3,
+      "Guardian": 15.6,
+      "The Hill": 6.0,
+      "ZeroHedge": 12.0,
+      "ReliefWeb": 10.0,
+      "TOI": 4.4,
+      "ABC-AU": 12.0,
+      "Slate": 0.0,
+      "Euronews": 20.0,
+      "CNBC": 3.3,
+      "ProPublica": 0.0,
+      "Dawn": 0.0,
+      "Japan Times": 10.0,
+      "The Diplomat": 9.4,
+      "Reason": 10.4,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 15.4,
+      "FOX News": 4.0,
+      "CNN": 9.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 25.5,
+      "Crime": 12.8,
+      "Disaster": 6.4,
+      "Economy": 4.3,
+      "Health": 2.1
+    },
+    "top_keywords": [
+      "war",
+      "death",
+      "killed"
+    ],
+    "top": [
+      {
+        "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
+        "score": 52,
+        "source": "CNN"
+      },
+      {
+        "title": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
+        "score": 49,
+        "source": "Reason"
+      },
+      {
+        "title": "Officials to reboot investigation into deadly campsite shooting",
+        "score": 46,
+        "source": "CBS"
+      },
+      {
+        "title": "What happens if ICE officer in fatal Alex Pretti shooting doesn’t turn himself in?",
+        "score": 42,
+        "source": "The Hill"
+      },
+      {
+        "title": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says",
+        "score": 42,
+        "source": "The Hill"
+      }
+    ],
+    "headline_score": 8.8,
+    "world_score": 25.2
   }
 ]
