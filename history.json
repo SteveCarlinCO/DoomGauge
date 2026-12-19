@@ -2208,5 +2208,81 @@
     ],
     "headline_score": 7.9,
     "world_score": 29.9
+  },
+  {
+    "date": "2026-12-19",
+    "score": 12.2,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "Al Jazeera": 12.0,
+      "CBS": 10.0,
+      "PBS": 5.0,
+      "ABC": 0.0,
+      "NBC": 16.0,
+      "Sky": 30.0,
+      "DW": 8.6,
+      "France24": 16.7,
+      "Guardian": 6.7,
+      "The Hill": 2.0,
+      "ZeroHedge": 12.0,
+      "TOI": 4.4,
+      "ABC-AU": 8.0,
+      "Slate": 4.0,
+      "Vox": 10.0,
+      "Euronews": 18.0,
+      "CNBC": 3.3,
+      "ProPublica": 0.0,
+      "Dawn": 8.0,
+      "Japan Times": 6.7,
+      "The Diplomat": 9.4,
+      "Reason": 4.2,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 3.8,
+      "FOX News": 8.0,
+      "CNN": 5.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 26.9,
+      "Crime": 14.1,
+      "Disaster": 9.0,
+      "Economy": 6.4,
+      "Health": 2.6
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "3 arrests made in deadly campsite shooting",
+        "score": 54,
+        "source": "CBS"
+      },
+      {
+        "title": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
+        "score": 44,
+        "source": "CBS"
+      },
+      {
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
+        "score": 36,
+        "source": "Sky"
+      },
+      {
+        "title": "Three killed in Ukrainian strike on occupied territory as Crimean Bridge targeted again",
+        "score": 35,
+        "source": "Euronews"
+      }
+    ],
+    "headline_score": 7.6,
+    "world_score": 22.9
   }
 ]
