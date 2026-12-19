@@ -2134,60 +2134,65 @@
   },
   {
     "date": "2026-12-18",
-    "score": 14.6,
+    "score": 14.5,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 5.9,
-      "Al Jazeera": 8.0,
+      "BBC": 3.0,
+      "Al Jazeera": 16.0,
       "CBS": 10.0,
       "PBS": 5.0,
       "ABC": 0.0,
-      "NBC": 12.0,
-      "Sky": 40.0,
-      "DW": 9.3,
+      "NBC": 8.0,
+      "Sky": 30.0,
+      "DW": 9.4,
       "France24": 8.3,
       "Guardian": 6.7,
-      "The Hill": 3.0,
+      "The Hill": 2.0,
       "ZeroHedge": 16.0,
-      "ReliefWeb": 25.0,
-      "TOI": 4.3,
+      "ReliefWeb": 20.0,
+      "TOI": 6.4,
       "ABC-AU": 4.0,
       "Slate": 4.0,
       "Euronews": 22.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 3.4,
-      "Japan Times": 10.0,
-      "The Diplomat": 10.4,
+      "Dawn": 7.1,
+      "Japan Times": 6.7,
+      "The Diplomat": 9.4,
       "Reason": 6.2,
-      "The Hindu": 1.7,
-      "Jerusalem Post": 11.5,
-      "FOX News": 12.0,
-      "CNN": 6.0,
+      "The Hindu": 3.3,
+      "Jerusalem Post": 3.8,
+      "FOX News": 8.0,
+      "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 21.6,
-      "Crime": 12.5,
-      "Disaster": 8.0,
-      "Economy": 6.8,
-      "Health": 2.3
+      "War": 21.2,
+      "Crime": 14.1,
+      "Disaster": 8.2,
+      "Economy": 5.9,
+      "Health": 3.5
     },
     "top_keywords": [
       "war",
-      "death",
-      "killed"
+      "killed",
+      "death"
     ],
     "top": [
+      {
+        "title": "3 arrests made in deadly campsite shooting",
+        "score": 54,
+        "source": "CBS"
+      },
       {
         "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
         "score": 52,
         "source": "CNN"
       },
       {
-        "title": "3 arrested in deadly Florida campsite shooting",
-        "score": 46,
+        "title": "3 men arrested in connection with shooting death of 19-year-old on Florida camping trip",
+        "score": 44,
         "source": "CBS"
       },
       {
@@ -2196,17 +2201,12 @@
         "source": "The Diplomat"
       },
       {
-        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-        "score": 39,
-        "source": "BBC"
-      },
-      {
         "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
         "score": 36,
         "source": "Sky"
       }
     ],
-    "headline_score": 8.1,
+    "headline_score": 7.9,
     "world_score": 29.9
   }
 ]
