@@ -2211,25 +2211,25 @@
   },
   {
     "date": "2026-12-19",
-    "score": 13.6,
+    "score": 14.2,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 7.7,
-      "Al Jazeera": 20.0,
-      "CBS": 10.0,
+      "BBC": 7.1,
+      "Al Jazeera": 24.0,
+      "CBS": 16.7,
       "PBS": 10.0,
       "ABC": 8.0,
-      "NBC": 16.0,
+      "NBC": 20.0,
       "Sky": 30.0,
-      "DW": 9.4,
+      "DW": 10.1,
       "France24": 16.7,
-      "Guardian": 8.9,
-      "The Hill": 3.0,
-      "ZeroHedge": 16.0,
+      "Guardian": 11.1,
+      "The Hill": 4.0,
+      "ZeroHedge": 8.0,
       "ReliefWeb": 25.0,
-      "TOI": 13.0,
-      "ABC-AU": 12.0,
+      "TOI": 17.0,
+      "ABC-AU": 4.0,
       "Vox": 10.0,
       "Euronews": 18.0,
       "CNBC": 3.3,
@@ -2238,19 +2238,19 @@
       "Japan Times": 6.7,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 8.3,
+      "The Hindu": 6.7,
       "Jerusalem Post": 12.5,
-      "FOX News": 0.0,
+      "FOX News": 8.0,
       "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 27.5,
-      "Disaster": 8.8,
-      "Economy": 6.9,
-      "Crime": 6.9,
-      "Health": 4.9,
-      "Politics": 1.0
+      "War": 29.0,
+      "Disaster": 9.3,
+      "Crime": 8.4,
+      "Economy": 4.7,
+      "Health": 2.8,
+      "Politics": 1.9
     },
     "top_keywords": [
       "killed",
@@ -2264,27 +2264,27 @@
         "source": "NBC"
       },
       {
+        "title": "4 arrests made in deadly campsite shooting",
+        "score": 54,
+        "source": "CBS"
+      },
+      {
+        "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
+        "score": 54,
+        "source": "NBC"
+      },
+      {
         "title": "Ukrainian authorities charge man over car bombing that killed four people",
         "score": 50,
         "source": "ABC-AU"
       },
       {
-        "title": "Several charged in connection with fatal campsite shooting",
-        "score": 42,
-        "source": "CBS"
-      },
-      {
-        "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-        "score": 42,
-        "source": "ABC"
-      },
-      {
-        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
-        "score": 42,
-        "source": "The Diplomat"
+        "title": "Fathers of murdered Californians criticize Newsom over 'offensive' last-minute push to clear death row",
+        "score": 44,
+        "source": "FOX News"
       }
     ],
-    "headline_score": 9.7,
-    "world_score": 22.8
+    "headline_score": 10.0,
+    "world_score": 24.0
   }
 ]
