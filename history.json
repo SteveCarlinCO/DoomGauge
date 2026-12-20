@@ -2211,24 +2211,23 @@
   },
   {
     "date": "2026-12-19",
-    "score": 14.2,
+    "score": 14.3,
     "verdict": "Mostly survivable.",
     "sources": {
-      "NPR": 10.0,
-      "BBC": 7.1,
-      "Al Jazeera": 24.0,
-      "CBS": 16.7,
-      "PBS": 10.0,
+      "NPR": 0.0,
+      "BBC": 6.2,
+      "Al Jazeera": 16.0,
+      "CBS": 13.3,
+      "PBS": 15.0,
       "ABC": 8.0,
       "NBC": 20.0,
       "Sky": 30.0,
-      "DW": 10.1,
+      "DW": 10.4,
       "France24": 16.7,
-      "Guardian": 11.1,
+      "Guardian": 8.9,
       "The Hill": 4.0,
-      "ZeroHedge": 8.0,
-      "ReliefWeb": 25.0,
-      "TOI": 17.0,
+      "ZeroHedge": 12.0,
+      "TOI": 14.9,
       "ABC-AU": 4.0,
       "Vox": 10.0,
       "Euronews": 18.0,
@@ -2238,23 +2237,23 @@
       "Japan Times": 6.7,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 6.7,
-      "Jerusalem Post": 12.5,
-      "FOX News": 8.0,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 7.7,
+      "FOX News": 12.0,
       "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 29.0,
-      "Disaster": 9.3,
-      "Crime": 8.4,
-      "Economy": 4.7,
-      "Health": 2.8,
-      "Politics": 1.9
+      "War": 29.6,
+      "Crime": 11.2,
+      "Disaster": 10.2,
+      "Economy": 6.1,
+      "Health": 2.0,
+      "Politics": 1.0
     },
     "top_keywords": [
-      "killed",
       "war",
+      "killed",
       "death"
     ],
     "top": [
@@ -2274,17 +2273,17 @@
         "source": "NBC"
       },
       {
-        "title": "Ukrainian authorities charge man over car bombing that killed four people",
-        "score": 50,
-        "source": "ABC-AU"
+        "title": "4 arrested in connection with fatal shooting of teen camping with friends",
+        "score": 42,
+        "source": "ABC"
       },
       {
-        "title": "Fathers of murdered Californians criticize Newsom over 'offensive' last-minute push to clear death row",
-        "score": 44,
-        "source": "FOX News"
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
       }
     ],
-    "headline_score": 10.0,
-    "world_score": 24.0
+    "headline_score": 9.3,
+    "world_score": 26.0
   }
 ]
