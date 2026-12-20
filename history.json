@@ -2288,61 +2288,57 @@
   },
   {
     "date": "2026-12-20",
-    "score": 14.1,
+    "score": 13.2,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 3.4,
-      "Al Jazeera": 16.0,
-      "CBS": 13.3,
+      "BBC": 11.1,
+      "Al Jazeera": 12.0,
+      "CBS": 6.7,
       "PBS": 15.0,
-      "ABC": 8.0,
-      "NBC": 32.0,
-      "Sky": 30.0,
+      "ABC": 4.0,
+      "NBC": 36.0,
+      "Sky": 20.0,
       "DW": 9.6,
-      "France24": 20.8,
-      "Guardian": 13.3,
-      "The Hill": 4.0,
-      "ZeroHedge": 24.0,
-      "TOI": 8.5,
+      "France24": 8.3,
+      "Guardian": 8.9,
+      "The Hill": 3.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 25.0,
+      "TOI": 8.9,
       "ABC-AU": 12.0,
       "Vox": 10.0,
       "Euronews": 18.0,
       "CNBC": 3.3,
       "ProPublica": 0.0,
-      "Dawn": 6.9,
+      "Dawn": 3.4,
       "Japan Times": 3.3,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 13.3,
+      "The Hindu": 3.3,
       "Jerusalem Post": 15.4,
-      "FOX News": 8.0,
-      "CNN": 9.0,
+      "FOX News": 12.0,
+      "CNN": 8.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 28.0,
-      "Crime": 12.1,
-      "Disaster": 9.3,
-      "Economy": 3.7,
-      "Health": 2.8,
-      "Politics": 0.9
+      "War": 26.3,
+      "Crime": 12.6,
+      "Disaster": 7.4,
+      "Economy": 4.2,
+      "Politics": 3.2,
+      "Health": 2.1
     },
     "top_keywords": [
       "war",
-      "killed",
-      "death"
+      "death",
+      "killed"
     ],
     "top": [
       {
         "title": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
         "score": 58,
         "source": "NBC"
-      },
-      {
-        "title": "4 arrests made in deadly campsite shooting",
-        "score": 54,
-        "source": "CBS"
       },
       {
         "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
@@ -2355,12 +2351,17 @@
         "source": "NBC"
       },
       {
+        "title": "Jordan executes three men over deadly church shooting",
+        "score": 46,
+        "source": "BBC"
+      },
+      {
         "title": "4 charged in deadly campsite shooting of Florida State student",
         "score": 46,
         "source": "NBC"
       }
     ],
-    "headline_score": 10.2,
+    "headline_score": 8.9,
     "world_score": 23.2
   }
 ]
