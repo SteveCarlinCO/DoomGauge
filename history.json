@@ -2288,40 +2288,41 @@
   },
   {
     "date": "2026-12-20",
-    "score": 13.3,
+    "score": 13.1,
     "verdict": "Mostly survivable.",
     "sources": {
-      "BBC": 7.1,
-      "Al Jazeera": 20.0,
+      "BBC": 9.7,
+      "Al Jazeera": 24.0,
       "CBS": 3.3,
-      "PBS": 15.0,
+      "PBS": 20.0,
       "ABC": 4.0,
-      "NBC": 20.0,
-      "Sky": 20.0,
+      "NBC": 8.0,
+      "Sky": 10.0,
       "DW": 10.4,
       "France24": 16.7,
       "Guardian": 11.1,
-      "The Hill": 3.0,
-      "ZeroHedge": 16.0,
-      "TOI": 10.6,
-      "ABC-AU": 8.0,
+      "The Hill": 4.0,
+      "ZeroHedge": 12.0,
+      "TOI": 8.3,
+      "ABC-AU": 0.0,
       "Vox": 10.0,
       "Euronews": 20.0,
       "CNBC": 3.3,
+      "ProPublica": 0.0,
       "Dawn": 6.9,
       "Japan Times": 3.3,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 6.7,
+      "The Hindu": 8.3,
       "Jerusalem Post": 7.7,
-      "FOX News": 0.0,
+      "FOX News": 4.0,
       "CNN": 9.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 24.7,
-      "Crime": 12.9,
-      "Disaster": 8.6,
+      "War": 26.1,
+      "Crime": 12.0,
+      "Disaster": 8.7,
       "Economy": 4.3,
       "Politics": 1.1,
       "Health": 1.1
@@ -2333,8 +2334,8 @@
     ],
     "top": [
       {
-        "title": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
-        "score": 58,
+        "title": "New arrests in connection with deadly campground shooting",
+        "score": 54,
         "source": "NBC"
       },
       {
@@ -2343,9 +2344,9 @@
         "source": "NBC"
       },
       {
-        "title": "New arrests in connection with deadly campground shooting",
-        "score": 54,
-        "source": "NBC"
+        "title": "Eight killed, seven wounded in Colombia shooting",
+        "score": 49,
+        "source": "The Hindu"
       },
       {
         "title": "Jordan executes three men over deadly church shooting",
@@ -2353,12 +2354,12 @@
         "source": "BBC"
       },
       {
-        "title": "4 charged in deadly campsite shooting of Florida State student",
-        "score": 46,
-        "source": "NBC"
+        "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+        "score": 42,
+        "source": "Guardian"
       }
     ],
-    "headline_score": 9.2,
-    "world_score": 22.8
+    "headline_score": 8.9,
+    "world_score": 22.9
   }
 ]
