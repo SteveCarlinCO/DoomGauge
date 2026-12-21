@@ -2362,5 +2362,82 @@
     ],
     "headline_score": 10.0,
     "world_score": 23.4
+  },
+  {
+    "date": "2026-12-21",
+    "score": 13.3,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "BBC": 0.0,
+      "Al Jazeera": 20.0,
+      "CBS": 3.3,
+      "PBS": 15.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 0.0,
+      "DW": 10.4,
+      "France24": 29.2,
+      "Guardian": 8.9,
+      "The Hill": 4.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 20.0,
+      "TOI": 19.1,
+      "ABC-AU": 0.0,
+      "Vox": 10.0,
+      "Euronews": 14.0,
+      "CNBC": 10.0,
+      "ProPublica": 0.0,
+      "Dawn": 8.0,
+      "Japan Times": 10.0,
+      "The Diplomat": 9.4,
+      "Reason": 4.2,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 30.8,
+      "FOX News": 16.0,
+      "CNN": 5.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 28.1,
+      "Disaster": 9.4,
+      "Economy": 8.3,
+      "Crime": 7.3,
+      "Politics": 3.1,
+      "Health": 2.1
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "deadly"
+    ],
+    "top": [
+      {
+        "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
+        "score": 47,
+        "source": "Euronews"
+      },
+      {
+        "title": "4 charged in deadly campsite shooting of Florida State student",
+        "score": 46,
+        "source": "NBC"
+      },
+      {
+        "title": "Shooting at Hezbollah rally unlikely to turn riots into full-scale civil war, expert tells 'Post'",
+        "score": 46,
+        "source": "Jerusalem Post"
+      },
+      {
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says",
+        "score": 42,
+        "source": "CNN"
+      }
+    ],
+    "headline_score": 9.0,
+    "world_score": 23.3
   }
 ]
