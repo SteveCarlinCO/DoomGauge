@@ -2288,61 +2288,52 @@
   },
   {
     "date": "2026-12-20",
-    "score": 13.1,
+    "score": 14.0,
     "verdict": "Mostly survivable.",
     "sources": {
-      "BBC": 9.7,
+      "BBC": 8.6,
       "Al Jazeera": 24.0,
-      "CBS": 3.3,
+      "CBS": 0.0,
       "PBS": 20.0,
       "ABC": 4.0,
-      "NBC": 8.0,
-      "Sky": 10.0,
-      "DW": 10.4,
-      "France24": 16.7,
-      "Guardian": 11.1,
+      "NBC": 4.0,
+      "Sky": 0.0,
+      "DW": 11.1,
+      "France24": 20.8,
+      "Guardian": 13.3,
       "The Hill": 4.0,
       "ZeroHedge": 12.0,
-      "TOI": 8.3,
-      "ABC-AU": 0.0,
+      "ReliefWeb": 15.0,
+      "TOI": 8.9,
+      "ABC-AU": 4.0,
       "Vox": 10.0,
       "Euronews": 20.0,
-      "CNBC": 3.3,
+      "CNBC": 10.0,
       "ProPublica": 0.0,
-      "Dawn": 6.9,
-      "Japan Times": 3.3,
+      "Dawn": 3.6,
+      "Japan Times": 6.7,
       "The Diplomat": 9.4,
       "Reason": 4.2,
       "The Hindu": 8.3,
-      "Jerusalem Post": 7.7,
-      "FOX News": 4.0,
+      "Jerusalem Post": 11.5,
+      "FOX News": 24.0,
       "CNN": 9.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 26.1,
-      "Crime": 12.0,
-      "Disaster": 8.7,
-      "Economy": 4.3,
-      "Politics": 1.1,
-      "Health": 1.1
+      "War": 21.9,
+      "Crime": 13.3,
+      "Disaster": 10.5,
+      "Economy": 6.7,
+      "Politics": 2.9,
+      "Health": 1.9
     },
     "top_keywords": [
       "war",
       "killed",
-      "shooting"
+      "death"
     ],
     "top": [
-      {
-        "title": "New arrests in connection with deadly campground shooting",
-        "score": 54,
-        "source": "NBC"
-      },
-      {
-        "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-        "score": 54,
-        "source": "NBC"
-      },
       {
         "title": "Eight killed, seven wounded in Colombia shooting",
         "score": 49,
@@ -2354,12 +2345,22 @@
         "source": "BBC"
       },
       {
+        "title": "4 charged in deadly campsite shooting of Florida State student",
+        "score": 46,
+        "source": "NBC"
+      },
+      {
+        "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+        "score": 44,
+        "source": "Al Jazeera"
+      },
+      {
         "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
         "score": 42,
         "source": "Guardian"
       }
     ],
-    "headline_score": 8.9,
-    "world_score": 22.9
+    "headline_score": 10.0,
+    "world_score": 23.4
   }
 ]
