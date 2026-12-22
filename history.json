@@ -2365,62 +2365,61 @@
   },
   {
     "date": "2026-12-21",
-    "score": 13.3,
+    "score": 13.2,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 5.4,
-      "Al Jazeera": 24.0,
+      "BBC": 5.3,
+      "Al Jazeera": 20.0,
       "CBS": 3.3,
-      "PBS": 25.0,
-      "ABC": 8.0,
-      "NBC": 4.0,
+      "PBS": 20.0,
+      "ABC": 12.0,
+      "NBC": 8.0,
       "Sky": 0.0,
-      "DW": 11.9,
-      "France24": 25.0,
-      "Guardian": 11.1,
+      "DW": 11.2,
+      "France24": 29.2,
+      "Guardian": 13.3,
       "The Hill": 2.0,
-      "ZeroHedge": 24.0,
-      "ReliefWeb": 25.0,
-      "TOI": 4.3,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 5.0,
+      "TOI": 13.3,
       "ABC-AU": 8.0,
       "Vox": 10.0,
-      "Euronews": 12.0,
-      "CNBC": 6.7,
+      "Euronews": 10.0,
+      "CNBC": 10.0,
       "ProPublica": 0.0,
-      "Dawn": 10.7,
-      "Japan Times": 10.0,
+      "Dawn": 14.3,
+      "Japan Times": 6.7,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 5.0,
+      "The Hindu": 1.7,
       "Jerusalem Post": 19.2,
-      "FOX News": 8.0,
-      "CNN": 4.0,
+      "FOX News": 12.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 25.3,
-      "Economy": 11.6,
-      "Disaster": 7.4,
-      "Crime": 7.4,
-      "Health": 3.2,
-      "Politics": 2.1
+      "War": 37.4,
+      "Disaster": 9.9,
+      "Economy": 8.8,
+      "Politics": 4.4,
+      "Health": 3.3,
+      "Crime": 1.1
     },
     "top_keywords": [
-      "killed",
       "war",
+      "killed",
       "death"
     ],
     "top": [
       {
+        "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "score": 71,
+        "source": "Al Jazeera"
+      },
+      {
         "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
         "score": 59,
         "source": "PBS"
-      },
-      {
-        "title": "Teen pleads not guilty in NYC shooting of 15-year-old boy killed walking to school",
-        "score": 49,
-        "source": "ABC"
       },
       {
         "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
@@ -2428,17 +2427,17 @@
         "source": "Euronews"
       },
       {
+        "title": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms",
+        "score": 46,
+        "source": "ABC"
+      },
+      {
         "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
         "score": 45,
         "source": "PBS"
-      },
-      {
-        "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
-        "score": 42,
-        "source": "PBS"
       }
     ],
-    "headline_score": 8.9,
-    "world_score": 23.5
+    "headline_score": 9.4,
+    "world_score": 22.2
   }
 ]
