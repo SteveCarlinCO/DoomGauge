@@ -2439,5 +2439,80 @@
     ],
     "headline_score": 9.4,
     "world_score": 22.2
+  },
+  {
+    "date": "2026-12-22",
+    "score": 12.9,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 20.0,
+      "BBC": 5.4,
+      "Al Jazeera": 28.0,
+      "CBS": 3.3,
+      "PBS": 20.0,
+      "ABC": 8.0,
+      "NBC": 4.0,
+      "Sky": 0.0,
+      "DW": 11.1,
+      "France24": 16.7,
+      "Guardian": 11.1,
+      "The Hill": 2.0,
+      "ZeroHedge": 16.0,
+      "TOI": 11.1,
+      "ABC-AU": 12.0,
+      "Euronews": 12.0,
+      "CNBC": 6.7,
+      "ProPublica": 0.0,
+      "Dawn": 8.0,
+      "Japan Times": 10.0,
+      "The Diplomat": 8.3,
+      "Reason": 6.2,
+      "The Hindu": 1.7,
+      "Jerusalem Post": 23.1,
+      "FOX News": 8.0,
+      "CNN": 5.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 34.1,
+      "Economy": 7.7,
+      "Crime": 5.5,
+      "Health": 4.4,
+      "Disaster": 3.3
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+        "score": 59,
+        "source": "PBS"
+      },
+      {
+        "title": "Iranian chemical chief killed in car bombing amid growing indications, accusations of Mossad role",
+        "score": 50,
+        "source": "Jerusalem Post"
+      },
+      {
+        "title": "Families demand answers week after deadly coal mine blast in east India killed 42",
+        "score": 47,
+        "source": "Euronews"
+      },
+      {
+        "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+        "score": 45,
+        "source": "PBS"
+      },
+      {
+        "title": "Iraq warns US against using its territory for drone strikes after Iranian commanders killed",
+        "score": 45,
+        "source": "Jerusalem Post"
+      }
+    ],
+    "headline_score": 8.7,
+    "world_score": 22.6
   }
 ]
