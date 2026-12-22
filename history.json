@@ -2442,55 +2442,52 @@
   },
   {
     "date": "2026-12-22",
-    "score": 12.9,
+    "score": 13.2,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 20.0,
-      "BBC": 5.4,
-      "Al Jazeera": 28.0,
-      "CBS": 3.3,
-      "PBS": 20.0,
-      "ABC": 8.0,
+      "BBC": 5.3,
+      "Al Jazeera": 20.0,
+      "CBS": 16.7,
+      "PBS": 15.0,
+      "ABC": 12.0,
       "NBC": 4.0,
       "Sky": 0.0,
-      "DW": 11.1,
-      "France24": 16.7,
-      "Guardian": 11.1,
-      "The Hill": 2.0,
-      "ZeroHedge": 16.0,
-      "TOI": 11.1,
-      "ABC-AU": 12.0,
-      "Euronews": 12.0,
+      "DW": 11.0,
+      "France24": 8.3,
+      "Guardian": 15.6,
+      "The Hill": 3.0,
+      "ZeroHedge": 8.0,
+      "TOI": 10.9,
+      "ABC-AU": 0.0,
+      "Slate": 0.0,
+      "Euronews": 14.0,
       "CNBC": 6.7,
       "ProPublica": 0.0,
-      "Dawn": 8.0,
+      "Dawn": 7.7,
       "Japan Times": 10.0,
       "The Diplomat": 8.3,
-      "Reason": 6.2,
-      "The Hindu": 1.7,
-      "Jerusalem Post": 23.1,
-      "FOX News": 8.0,
-      "CNN": 5.0,
+      "Reason": 4.2,
+      "The Hindu": 3.3,
+      "Jerusalem Post": 26.9,
+      "FOX News": 4.0,
+      "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 34.1,
-      "Economy": 7.7,
-      "Crime": 5.5,
-      "Health": 4.4,
-      "Disaster": 3.3
+      "War": 39.3,
+      "Disaster": 7.9,
+      "Crime": 6.7,
+      "Economy": 5.6,
+      "Health": 3.4,
+      "Politics": 1.1
     },
     "top_keywords": [
       "war",
-      "killed",
-      "death"
+      "death",
+      "killed"
     ],
     "top": [
-      {
-        "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-        "score": 59,
-        "source": "PBS"
-      },
       {
         "title": "Iranian chemical chief killed in car bombing amid growing indications, accusations of Mossad role",
         "score": 50,
@@ -2502,17 +2499,22 @@
         "source": "Euronews"
       },
       {
-        "title": "Man who killed 10 Black people at Buffalo market is convicted of hate crimes, could get death sentence",
+        "title": "'He had been killed': Six members of Maradona's medical team convicted over his death",
         "score": 45,
-        "source": "PBS"
+        "source": "TOI"
       },
       {
-        "title": "Iraq warns US against using its territory for drone strikes after Iranian commanders killed",
-        "score": 45,
-        "source": "Jerusalem Post"
+        "title": "6 people arrested in fatal shooting of 2 American women at Panama farm: Police",
+        "score": 42,
+        "source": "ABC"
+      },
+      {
+        "title": "MHA says 10 wanted terrorists linked to 26/11 attacks have active Red Corner notices",
+        "score": 42,
+        "source": "TOI"
       }
     ],
-    "headline_score": 8.7,
-    "world_score": 22.6
+    "headline_score": 8.3,
+    "world_score": 24.7
   }
 ]
