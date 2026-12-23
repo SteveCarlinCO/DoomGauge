@@ -2442,52 +2442,58 @@
   },
   {
     "date": "2026-12-22",
-    "score": 13.2,
+    "score": 13.6,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 20.0,
-      "BBC": 5.3,
-      "Al Jazeera": 20.0,
-      "CBS": 16.7,
-      "PBS": 15.0,
-      "ABC": 12.0,
+      "BBC": 8.1,
+      "Al Jazeera": 32.0,
+      "CBS": 10.0,
+      "PBS": 20.0,
+      "ABC": 4.0,
       "NBC": 4.0,
       "Sky": 0.0,
-      "DW": 11.0,
-      "France24": 8.3,
+      "DW": 11.4,
+      "France24": 12.5,
       "Guardian": 15.6,
       "The Hill": 3.0,
-      "ZeroHedge": 8.0,
-      "TOI": 10.9,
-      "ABC-AU": 0.0,
+      "ZeroHedge": 4.0,
+      "ReliefWeb": 20.0,
+      "TOI": 6.5,
+      "ABC-AU": 12.0,
       "Slate": 0.0,
-      "Euronews": 14.0,
+      "Euronews": 16.0,
       "CNBC": 6.7,
       "ProPublica": 0.0,
       "Dawn": 7.7,
-      "Japan Times": 10.0,
+      "Japan Times": 3.3,
       "The Diplomat": 8.3,
       "Reason": 4.2,
       "The Hindu": 3.3,
       "Jerusalem Post": 26.9,
-      "FOX News": 4.0,
-      "CNN": 7.0,
+      "FOX News": 0.0,
+      "CNN": 8.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 39.3,
-      "Disaster": 7.9,
-      "Crime": 6.7,
-      "Economy": 5.6,
-      "Health": 3.4,
+      "War": 37.9,
+      "Disaster": 10.5,
+      "Crime": 6.3,
+      "Economy": 4.2,
+      "Health": 3.2,
       "Politics": 1.1
     },
     "top_keywords": [
       "war",
-      "death",
-      "killed"
+      "killed",
+      "death"
     ],
     "top": [
+      {
+        "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "score": 61,
+        "source": "Al Jazeera"
+      },
       {
         "title": "Iranian chemical chief killed in car bombing amid growing indications, accusations of Mossad role",
         "score": 50,
@@ -2499,22 +2505,17 @@
         "source": "Euronews"
       },
       {
-        "title": "'He had been killed': Six members of Maradona's medical team convicted over his death",
-        "score": 45,
-        "source": "TOI"
+        "title": "Two men arrested over deadly Sydney pub shooting",
+        "score": 46,
+        "source": "ABC-AU"
       },
       {
-        "title": "6 people arrested in fatal shooting of 2 American women at Panama farm: Police",
+        "title": "Inside the deadly San Francisco Bible study hostage situation",
         "score": 42,
-        "source": "ABC"
-      },
-      {
-        "title": "MHA says 10 wanted terrorists linked to 26/11 attacks have active Red Corner notices",
-        "score": 42,
-        "source": "TOI"
+        "source": "CBS"
       }
     ],
-    "headline_score": 8.3,
+    "headline_score": 8.9,
     "world_score": 24.7
   }
 ]
