@@ -2596,44 +2596,44 @@
   },
   {
     "date": "2026-12-24",
-    "score": 15.2,
-    "verdict": "Getting spicy.",
+    "score": 14.7,
+    "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 8.3,
-      "Al Jazeera": 8.0,
-      "CBS": 10.0,
+      "BBC": 12.5,
+      "Al Jazeera": 12.0,
+      "CBS": 6.7,
       "PBS": 10.0,
-      "ABC": 4.0,
-      "NBC": 16.0,
+      "ABC": 0.0,
+      "NBC": 20.0,
       "Sky": 0.0,
-      "DW": 10.0,
-      "France24": 25.0,
-      "Guardian": 4.4,
+      "DW": 9.2,
+      "France24": 20.8,
+      "Guardian": 6.7,
       "The Hill": 5.0,
       "ZeroHedge": 16.0,
       "ReliefWeb": 0.0,
-      "TOI": 6.5,
+      "TOI": 4.3,
       "ABC-AU": 12.0,
       "Euronews": 14.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 14.8,
+      "Dawn": 14.3,
       "Japan Times": 20.0,
-      "The Diplomat": 9.4,
+      "The Diplomat": 8.3,
       "Reason": 4.2,
-      "The Hindu": 11.7,
-      "Jerusalem Post": 19.2,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 15.4,
       "FOX News": 12.0,
-      "CNN": 9.0,
+      "CNN": 8.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 41.4,
-      "Economy": 7.1,
-      "Disaster": 6.1,
-      "Crime": 5.1,
-      "Health": 1.0
+      "War": 35.9,
+      "Economy": 9.8,
+      "Disaster": 7.6,
+      "Crime": 6.5,
+      "Health": 1.1
     },
     "top_keywords": [
       "war",
@@ -2652,11 +2652,6 @@
         "source": "Euronews"
       },
       {
-        "title": "Jewish groups urge Canada to extradite man convicted in deadly 1980 Paris synagogue bombing",
-        "score": 47,
-        "source": "Jerusalem Post"
-      },
-      {
         "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
         "score": 46,
         "source": "PBS"
@@ -2665,9 +2660,14 @@
         "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
         "score": 44,
         "source": "Euronews"
+      },
+      {
+        "title": "ICE officer fired months after fatal shooting in Maine",
+        "score": 42,
+        "source": "The Hill"
       }
     ],
-    "headline_score": 9.4,
-    "world_score": 28.6
+    "headline_score": 8.8,
+    "world_score": 28.4
   }
 ]
