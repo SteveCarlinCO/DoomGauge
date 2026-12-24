@@ -2520,45 +2520,44 @@
   },
   {
     "date": "2026-12-23",
-    "score": 15.1,
-    "verdict": "Getting spicy.",
+    "score": 14.9,
+    "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 5.0,
-      "Al Jazeera": 12.0,
-      "CBS": 6.7,
-      "PBS": 5.0,
-      "ABC": 0.0,
-      "NBC": 16.0,
+      "BBC": 4.8,
+      "Al Jazeera": 16.0,
+      "CBS": 10.0,
+      "PBS": 10.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
       "Sky": 0.0,
-      "DW": 9.8,
-      "France24": 20.8,
+      "DW": 9.2,
+      "France24": 16.7,
       "Guardian": 8.9,
-      "The Hill": 5.0,
-      "ZeroHedge": 40.0,
+      "The Hill": 6.0,
+      "ZeroHedge": 16.0,
       "ReliefWeb": 15.0,
-      "TOI": 11.6,
+      "TOI": 10.6,
       "ABC-AU": 8.0,
       "Euronews": 14.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 11.5,
+      "Dawn": 14.3,
       "Japan Times": 6.7,
       "The Diplomat": 8.3,
-      "Reason": 4.2,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 11.5,
-      "FOX News": 16.0,
-      "CNN": 12.0,
+      "Reason": 2.1,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 15.4,
+      "FOX News": 4.0,
+      "CNN": 11.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 35.7,
-      "Disaster": 7.1,
-      "Crime": 6.1,
-      "Economy": 5.1,
-      "Health": 5.1,
-      "Politics": 1.0
+      "War": 32.6,
+      "Economy": 9.5,
+      "Disaster": 6.3,
+      "Health": 5.3,
+      "Crime": 4.2
     },
     "top_keywords": [
       "war",
@@ -2572,9 +2571,9 @@
         "source": "Euronews"
       },
       {
-        "title": "Cross-Border Firestorm As Pakistan Unleashes Deadly Airstrikes In Afghanistan, Killing 19",
+        "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
         "score": 46,
-        "source": "ZeroHedge"
+        "source": "PBS"
       },
       {
         "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
@@ -2587,12 +2586,12 @@
         "source": "The Hill"
       },
       {
-        "title": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban",
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
         "score": 42,
-        "source": "ZeroHedge"
+        "source": "The Diplomat"
       }
     ],
-    "headline_score": 9.2,
+    "headline_score": 8.9,
     "world_score": 29.0
   }
 ]
