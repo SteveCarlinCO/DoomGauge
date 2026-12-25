@@ -2672,43 +2672,43 @@
   },
   {
     "date": "2026-12-25",
-    "score": 13.5,
+    "score": 13.1,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 3.7,
-      "Al Jazeera": 20.0,
-      "CBS": 6.7,
+      "BBC": 0.0,
+      "Al Jazeera": 12.0,
+      "CBS": 10.0,
       "PBS": 15.0,
-      "ABC": 8.0,
+      "ABC": 4.0,
       "NBC": 8.0,
       "Sky": 0.0,
       "DW": 9.4,
       "France24": 20.8,
       "Guardian": 6.7,
       "The Hill": 4.0,
-      "ZeroHedge": 12.0,
-      "TOI": 8.5,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 0.0,
+      "TOI": 10.6,
       "ABC-AU": 8.0,
-      "Euronews": 14.0,
+      "Euronews": 12.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 6.9,
+      "Dawn": 3.4,
       "Japan Times": 3.3,
-      "The Diplomat": 8.3,
+      "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 3.3,
-      "Jerusalem Post": 19.2,
-      "FOX News": 4.0,
-      "CNN": 8.0,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 26.9,
+      "FOX News": 8.0,
+      "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 40.5,
-      "Disaster": 8.9,
-      "Economy": 7.6,
-      "Crime": 5.1,
-      "Politics": 1.3,
+      "War": 39.0,
+      "Disaster": 6.5,
+      "Crime": 6.5,
+      "Economy": 5.2,
       "Health": 1.3
     },
     "top_keywords": [
@@ -2718,19 +2718,14 @@
     ],
     "top": [
       {
-        "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
-        "score": 97,
-        "source": "Jerusalem Post"
-      },
-      {
         "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
         "score": 49,
         "source": "Euronews"
       },
       {
-        "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-        "score": 46,
-        "source": "PBS"
+        "title": "Australian technology set to change detection of deadly leftovers from war",
+        "score": 44,
+        "source": "ABC-AU"
       },
       {
         "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
@@ -2738,12 +2733,17 @@
         "source": "Euronews"
       },
       {
+        "title": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes",
+        "score": 43,
+        "source": "Jerusalem Post"
+      },
+      {
         "title": "ICE officer fired months after fatal shooting in Maine",
         "score": 42,
         "source": "The Hill"
       }
     ],
-    "headline_score": 7.7,
-    "world_score": 27.1
+    "headline_score": 7.4,
+    "world_score": 26.4
   }
 ]
