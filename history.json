@@ -2749,57 +2749,52 @@
   },
   {
     "date": "2026-12-26",
-    "score": 13.4,
+    "score": 14.3,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 10.0,
+      "BBC": 10.7,
       "Al Jazeera": 24.0,
-      "CBS": 13.3,
-      "PBS": 15.0,
-      "ABC": 4.0,
+      "CBS": 10.0,
+      "PBS": 20.0,
+      "ABC": 8.0,
       "NBC": 12.0,
-      "Sky": 10.0,
-      "DW": 10.2,
+      "Sky": 20.0,
+      "DW": 9.4,
       "France24": 20.8,
-      "Guardian": 15.6,
+      "Guardian": 17.8,
       "The Hill": 3.0,
-      "ZeroHedge": 12.0,
+      "ZeroHedge": 20.0,
       "ReliefWeb": 0.0,
-      "TOI": 6.5,
-      "ABC-AU": 24.0,
+      "TOI": 16.3,
+      "ABC-AU": 16.0,
       "Euronews": 12.0,
-      "CNBC": 0.0,
+      "CNBC": 3.3,
       "ProPublica": 0.0,
-      "Dawn": 4.2,
+      "Dawn": 10.7,
       "Japan Times": 16.7,
       "The Diplomat": 9.4,
       "Reason": 2.1,
-      "The Hindu": 13.3,
-      "Jerusalem Post": 15.4,
-      "FOX News": 4.0,
-      "CNN": 5.0,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 19.2,
+      "FOX News": 8.0,
+      "CNN": 8.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 38.1,
-      "Disaster": 8.3,
-      "Economy": 8.3,
-      "Health": 6.0,
-      "Crime": 1.2,
-      "Politics": 1.2
+      "War": 36.1,
+      "Disaster": 9.3,
+      "Economy": 6.2,
+      "Crime": 6.2,
+      "Health": 5.2,
+      "Politics": 3.1
     },
     "top_keywords": [
-      "war",
       "killed",
+      "war",
       "missile"
     ],
     "top": [
-      {
-        "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-        "score": 77,
-        "source": "France24"
-      },
       {
         "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
         "score": 49,
@@ -2816,12 +2811,17 @@
         "source": "ABC-AU"
       },
       {
-        "title": "Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
+        "title": "2 women killed, 24 injured, including Indians, as missile debris hits Riyadh homes",
+        "score": 45,
+        "source": "TOI"
+      },
+      {
+        "title": "2 women killed in Saudi capital by debris from intercepted missile",
         "score": 45,
         "source": "The Hindu"
       }
     ],
-    "headline_score": 8.2,
-    "world_score": 25.7
+    "headline_score": 9.4,
+    "world_score": 25.9
   }
 ]
