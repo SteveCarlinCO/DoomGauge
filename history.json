@@ -2746,5 +2746,82 @@
     ],
     "headline_score": 8.3,
     "world_score": 24.1
+  },
+  {
+    "date": "2026-12-26",
+    "score": 13.4,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 10.0,
+      "Al Jazeera": 24.0,
+      "CBS": 13.3,
+      "PBS": 15.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
+      "Sky": 10.0,
+      "DW": 10.2,
+      "France24": 20.8,
+      "Guardian": 15.6,
+      "The Hill": 3.0,
+      "ZeroHedge": 12.0,
+      "ReliefWeb": 0.0,
+      "TOI": 6.5,
+      "ABC-AU": 24.0,
+      "Euronews": 12.0,
+      "CNBC": 0.0,
+      "ProPublica": 0.0,
+      "Dawn": 4.2,
+      "Japan Times": 16.7,
+      "The Diplomat": 9.4,
+      "Reason": 2.1,
+      "The Hindu": 13.3,
+      "Jerusalem Post": 15.4,
+      "FOX News": 4.0,
+      "CNN": 5.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 38.1,
+      "Disaster": 8.3,
+      "Economy": 8.3,
+      "Health": 6.0,
+      "Crime": 1.2,
+      "Politics": 1.2
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "missile"
+    ],
+    "top": [
+      {
+        "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+        "score": 77,
+        "source": "France24"
+      },
+      {
+        "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+        "score": 49,
+        "source": "Euronews"
+      },
+      {
+        "title": "World rallies behind Pakistan after deadly KP bombing",
+        "score": 47,
+        "source": "Dawn"
+      },
+      {
+        "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+        "score": 46,
+        "source": "ABC-AU"
+      },
+      {
+        "title": "Top news of the day: Hasina says death warrant doesn’t deter her return to Bangladesh; nine killed in avalanches, rockfall in Kashmir, Ladakh; and more",
+        "score": 45,
+        "source": "The Hindu"
+      }
+    ],
+    "headline_score": 8.2,
+    "world_score": 25.7
   }
 ]
