@@ -2672,44 +2672,45 @@
   },
   {
     "date": "2026-12-25",
-    "score": 12.8,
+    "score": 13.0,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 3.7,
-      "Al Jazeera": 20.0,
-      "CBS": 16.7,
+      "BBC": 11.5,
+      "Al Jazeera": 36.0,
+      "CBS": 13.3,
       "PBS": 15.0,
       "ABC": 4.0,
-      "NBC": 8.0,
+      "NBC": 12.0,
       "Sky": 0.0,
       "DW": 9.4,
       "France24": 20.8,
-      "Guardian": 8.9,
+      "Guardian": 13.3,
       "The Hill": 3.0,
-      "ZeroHedge": 12.0,
+      "ZeroHedge": 8.0,
       "ReliefWeb": 0.0,
       "TOI": 8.5,
-      "ABC-AU": 4.0,
+      "ABC-AU": 16.0,
       "Euronews": 12.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 3.4,
-      "Japan Times": 3.3,
+      "Dawn": 7.7,
+      "Japan Times": 16.7,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 3.3,
-      "Jerusalem Post": 23.1,
-      "FOX News": 4.0,
-      "CNN": 6.0,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 19.2,
+      "FOX News": 0.0,
+      "CNN": 7.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 39.5,
-      "Disaster": 9.2,
-      "Economy": 6.6,
-      "Crime": 5.3,
-      "Health": 1.3
+      "War": 41.9,
+      "Disaster": 11.6,
+      "Economy": 7.0,
+      "Crime": 3.5,
+      "Politics": 1.2,
+      "Health": 1.2
     },
     "top_keywords": [
       "war",
@@ -2718,9 +2719,19 @@
     ],
     "top": [
       {
+        "title": "Tea outing turns deadly: 3 women among 4 students killed as Fortuner crashes in Bhopal",
+        "score": 63,
+        "source": "TOI"
+      },
+      {
         "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
         "score": 49,
         "source": "Euronews"
+      },
+      {
+        "title": "World rallies behind Pakistan after deadly KP bombing",
+        "score": 47,
+        "source": "Dawn"
       },
       {
         "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
@@ -2731,19 +2742,9 @@
         "title": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes",
         "score": 43,
         "source": "Jerusalem Post"
-      },
-      {
-        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
-        "score": 42,
-        "source": "The Diplomat"
-      },
-      {
-        "title": "Dune Is Animal Farm for the War on Terror Age",
-        "score": 42,
-        "source": "Reason"
       }
     ],
-    "headline_score": 7.3,
-    "world_score": 25.8
+    "headline_score": 8.3,
+    "world_score": 24.1
   }
 ]
