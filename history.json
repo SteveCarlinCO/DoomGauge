@@ -2672,25 +2672,25 @@
   },
   {
     "date": "2026-12-25",
-    "score": 13.1,
+    "score": 12.8,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 0.0,
-      "Al Jazeera": 12.0,
-      "CBS": 10.0,
+      "BBC": 3.7,
+      "Al Jazeera": 20.0,
+      "CBS": 16.7,
       "PBS": 15.0,
       "ABC": 4.0,
       "NBC": 8.0,
       "Sky": 0.0,
       "DW": 9.4,
       "France24": 20.8,
-      "Guardian": 6.7,
-      "The Hill": 4.0,
-      "ZeroHedge": 8.0,
+      "Guardian": 8.9,
+      "The Hill": 3.0,
+      "ZeroHedge": 12.0,
       "ReliefWeb": 0.0,
-      "TOI": 10.6,
-      "ABC-AU": 8.0,
+      "TOI": 8.5,
+      "ABC-AU": 4.0,
       "Euronews": 12.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
@@ -2698,17 +2698,17 @@
       "Japan Times": 3.3,
       "The Diplomat": 9.4,
       "Reason": 4.2,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 26.9,
-      "FOX News": 8.0,
-      "CNN": 7.0,
+      "The Hindu": 3.3,
+      "Jerusalem Post": 23.1,
+      "FOX News": 4.0,
+      "CNN": 6.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 39.0,
-      "Disaster": 6.5,
-      "Crime": 6.5,
-      "Economy": 5.2,
+      "War": 39.5,
+      "Disaster": 9.2,
+      "Economy": 6.6,
+      "Crime": 5.3,
       "Health": 1.3
     },
     "top_keywords": [
@@ -2723,11 +2723,6 @@
         "source": "Euronews"
       },
       {
-        "title": "Australian technology set to change detection of deadly leftovers from war",
-        "score": 44,
-        "source": "ABC-AU"
-      },
-      {
         "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
         "score": 44,
         "source": "Euronews"
@@ -2738,12 +2733,17 @@
         "source": "Jerusalem Post"
       },
       {
-        "title": "ICE officer fired months after fatal shooting in Maine",
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
         "score": 42,
-        "source": "The Hill"
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Dune Is Animal Farm for the War on Terror Age",
+        "score": 42,
+        "source": "Reason"
       }
     ],
-    "headline_score": 7.4,
-    "world_score": 26.4
+    "headline_score": 7.3,
+    "world_score": 25.8
   }
 ]

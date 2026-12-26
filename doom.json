@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T19:53:08.262785+00:00",
-  "fetched_at": "2026-12-25 12:52 MST",
+  "generated_at": "2026-12-26T00:03:19.273200+00:00",
+  "fetched_at": "2026-12-25 17:02 MST",
   "date": "2026-12-25",
-  "score": 13.1,
+  "score": 12.8,
   "stale": false,
   "verdict": "Mostly survivable.",
-  "delta": -0.8,
+  "delta": -1.1,
   "delta_date": "2026-12-24",
   "sources": [
     {
@@ -16,21 +16,21 @@
     },
     {
       "name": "BBC",
-      "score": 0.0,
-      "count": 26,
-      "doom": 0
+      "score": 3.7,
+      "count": 27,
+      "doom": 1
     },
     {
       "name": "Al Jazeera",
-      "score": 12.0,
+      "score": 20.0,
       "count": 25,
-      "doom": 3
+      "doom": 5
     },
     {
       "name": "CBS",
-      "score": 10.0,
+      "score": 16.7,
       "count": 30,
-      "doom": 3
+      "doom": 5
     },
     {
       "name": "PBS",
@@ -59,7 +59,7 @@
     {
       "name": "DW",
       "score": 9.4,
-      "count": 128,
+      "count": 127,
       "doom": 12
     },
     {
@@ -70,21 +70,21 @@
     },
     {
       "name": "Guardian",
-      "score": 6.7,
+      "score": 8.9,
       "count": 45,
-      "doom": 3
-    },
-    {
-      "name": "The Hill",
-      "score": 4.0,
-      "count": 100,
       "doom": 4
     },
     {
+      "name": "The Hill",
+      "score": 3.0,
+      "count": 100,
+      "doom": 3
+    },
+    {
       "name": "ZeroHedge",
-      "score": 8.0,
+      "score": 12.0,
       "count": 25,
-      "doom": 2
+      "doom": 3
     },
     {
       "name": "ReliefWeb",
@@ -94,15 +94,15 @@
     },
     {
       "name": "TOI",
-      "score": 10.6,
+      "score": 8.5,
       "count": 47,
-      "doom": 5
+      "doom": 4
     },
     {
       "name": "ABC-AU",
-      "score": 8.0,
+      "score": 4.0,
       "count": 25,
-      "doom": 2
+      "doom": 1
     },
     {
       "name": "Slate",
@@ -160,27 +160,27 @@
     },
     {
       "name": "The Hindu",
-      "score": 5.0,
+      "score": 3.3,
       "count": 60,
-      "doom": 3
-    },
-    {
-      "name": "Jerusalem Post",
-      "score": 26.9,
-      "count": 26,
-      "doom": 7
-    },
-    {
-      "name": "FOX News",
-      "score": 8.0,
-      "count": 25,
       "doom": 2
     },
     {
+      "name": "Jerusalem Post",
+      "score": 23.1,
+      "count": 26,
+      "doom": 6
+    },
+    {
+      "name": "FOX News",
+      "score": 4.0,
+      "count": 25,
+      "doom": 1
+    },
+    {
       "name": "CNN",
-      "score": 7.0,
+      "score": 6.0,
       "count": 100,
-      "doom": 7
+      "doom": 6
     },
     {
       "name": "MSNBC",
@@ -199,22 +199,22 @@
     {
       "name": "War",
       "count": 30,
-      "share": 39.0
+      "share": 39.5
     },
     {
       "name": "Disaster",
-      "count": 5,
-      "share": 6.5
-    },
-    {
-      "name": "Crime",
-      "count": 5,
-      "share": 6.5
+      "count": 7,
+      "share": 9.2
     },
     {
       "name": "Economy",
+      "count": 5,
+      "share": 6.6
+    },
+    {
+      "name": "Crime",
       "count": 4,
-      "share": 5.2
+      "share": 5.3
     },
     {
       "name": "Health",
@@ -239,25 +239,6 @@
         {
           "keyword": "airstrike",
           "weight": 24
-        }
-      ]
-    },
-    {
-      "title": "Australian technology set to change detection of deadly leftovers from war",
-      "score": 44,
-      "source": "ABC-AU",
-      "link": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
-      "topics": [
-        "War"
-      ],
-      "hits": [
-        {
-          "keyword": "deadly",
-          "weight": 22
-        },
-        {
-          "keyword": "war",
-          "weight": 22
         }
       ]
     },
@@ -306,44 +287,6 @@
       ]
     },
     {
-      "title": "ICE officer fired months after fatal shooting in Maine",
-      "score": 42,
-      "source": "The Hill",
-      "link": "https://thehill.com/homenews/administration/6299787-david-brouillette-ice-officer-fired-maine-shooting/",
-      "topics": [
-        "Crime"
-      ],
-      "hits": [
-        {
-          "keyword": "shooting",
-          "weight": 24
-        },
-        {
-          "keyword": "fatal",
-          "weight": 18
-        }
-      ]
-    },
-    {
-      "title": "Ukraine war to spillover? Russian cruise missile shot down in Finland",
-      "score": 42,
-      "source": "TOI",
-      "link": "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms",
-      "topics": [
-        "War"
-      ],
-      "hits": [
-        {
-          "keyword": "war",
-          "weight": 22
-        },
-        {
-          "keyword": "missile",
-          "weight": 20
-        }
-      ]
-    },
-    {
       "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
       "score": 42,
       "source": "The Diplomat",
@@ -380,6 +323,61 @@
           "weight": 20
         }
       ]
+    },
+    {
+      "title": "4 men arrested in fatal shooting of a Florida college student at a campground",
+      "score": 42,
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjk0STdaY01LUFd6bUtqMTZuejFIcVh0VGZjdkV5TVVTVmRJWlNvZHdUWVFUOHdkVkFEa09vaV9LY0NhQ3JRb3VDZWtfMTg1M2sxdkFiajBYdEVBeTY1dGJVQmpGNnlWcEhsR0xXWEZoYmZUMU5MWDdDSGVDT3VjTXdaZWlKMk81VE1F?oc=5",
+      "topics": [
+        "Crime"
+      ],
+      "hits": [
+        {
+          "keyword": "shooting",
+          "weight": 24
+        },
+        {
+          "keyword": "fatal",
+          "weight": 18
+        }
+      ]
+    },
+    {
+      "title": "New York family killed in car crash while driving wrongly accused son home from jail",
+      "score": 41,
+      "source": "NBC",
+      "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413",
+      "topics": [
+        "Economy"
+      ],
+      "hits": [
+        {
+          "keyword": "killed",
+          "weight": 25
+        },
+        {
+          "keyword": "crash",
+          "weight": 16
+        }
+      ]
+    },
+    {
+      "title": "Authorities identify 3 people killed in Texas warehouse collapse",
+      "score": 41,
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5",
+      "topics": [],
+      "hits": [
+        {
+          "keyword": "killed",
+          "weight": 25
+        },
+        {
+          "keyword": "collapse",
+          "weight": 16
+        }
+      ]
     }
   ],
   "top_contributor": {
@@ -399,6 +397,11 @@
           "title": "Woman recalls how she became an organ donor for a child",
           "score": 6,
           "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child"
+        },
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "score": 0,
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
         },
         {
           "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
@@ -429,11 +432,6 @@
           "title": "How 'love thy neighbor' became a political rallying cry",
           "score": 0,
           "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
-        },
-        {
-          "title": "Morning news brief",
-          "score": 0,
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief"
         }
       ]
     },
@@ -441,9 +439,14 @@
       "name": "BBC",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "ok": true,
-      "headlines": 26,
+      "headlines": 27,
       "error": null,
       "sample": [
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "score": 34,
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "title": "China warns of global economic chaos over US chip law",
           "score": 10,
@@ -470,19 +473,14 @@
           "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
           "score": 0,
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
           "score": 0,
           "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "score": 0,
-          "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -494,14 +492,19 @@
       "error": null,
       "sample": [
         {
-          "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-          "score": 40,
-          "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "score": 34,
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
         },
         {
-          "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-          "score": 22,
-          "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss"
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "score": 34,
+          "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+        },
+        {
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "score": 20,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
         },
         {
           "title": "Finland says it likely shot down an armed Russian cruise missile",
@@ -509,24 +512,19 @@
           "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
         },
         {
-          "title": "Air attack kills two at Yemen fuel port",
-          "score": 14,
-          "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
-        },
-        {
-          "title": "Sudan accuses RSF of launching attacks from Ethiopia",
-          "score": 14,
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
-        },
-        {
-          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-          "score": 12,
-          "link": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
+          "title": "AI Disaster Deadlines",
+          "score": 18,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss"
         },
         {
           "title": "Israeli strikes leave widespread destruction across Gaza",
           "score": 10,
           "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+        },
+        {
+          "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+          "score": 10,
+          "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
         },
         {
           "title": "Supply chain ‘chaos’: China warns US against signing export bill",
@@ -542,6 +540,16 @@
       "headlines": 30,
       "error": null,
       "sample": [
+        {
+          "title": "Ukrainian mother determined to keep holiday spirit despite war",
+          "score": 22,
+          "link": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/"
+        },
+        {
+          "title": "Ukrainian mother determined to keep holiday spirit despite war",
+          "score": 22,
+          "link": "https://www.cbsnews.com/video/ukrainian-mother-determined-to-keep-holiday-spirit-despite-war/"
+        },
         {
           "title": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
           "score": 22,
@@ -571,16 +579,6 @@
           "title": "DOJ trying to indict former White House aide who testified about Jan. 6",
           "score": 10,
           "link": "https://www.cbsnews.com/news/doj-seeking-indictment-cassidy-hutchinson-jan-6/"
-        },
-        {
-          "title": "King Charles says tech must not eclipse humanity, compassion",
-          "score": 0,
-          "link": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/"
-        },
-        {
-          "title": "Chevy Chase recovering from \"a small heart issue,\" wife says",
-          "score": 0,
-          "link": "https://www.cbsnews.com/news/chevy-chase-recovering-heart-health/"
         }
       ]
     },
@@ -597,9 +595,9 @@
           "link": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa"
         },
         {
-          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-          "score": 22,
-          "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+          "title": "News Wrap: Finland says object shot down in its airspace was likely a Russian missile",
+          "score": 20,
+          "link": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile"
         },
         {
           "title": "Finnish president says it's 'highly likley' downed object was a Russian cruise missile",
@@ -612,24 +610,24 @@
           "link": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
         },
         {
-          "title": "Federal hemp THC ban puts popular products and businesses at risk",
-          "score": 5,
-          "link": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
+          "title": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+          "score": 8,
+          "link": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches"
         },
         {
-          "title": "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
-          "score": 5,
-          "link": "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times"
-        },
-        {
-          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+          "title": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
           "score": 0,
-          "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade"
+          "link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027"
         },
         {
-          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+          "title": "Why \"It's a Wonderful Life\" still resonates after 80 years",
           "score": 0,
-          "link": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities"
+          "link": "https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years"
+        },
+        {
+          "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+          "score": 0,
+          "link": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
         }
       ]
     },
@@ -646,6 +644,11 @@
           "link": "https://abcnews.com/video/139175933/"
         },
         {
+          "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
+          "score": 6,
+          "link": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507"
+        },
+        {
           "title": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
           "score": 6,
           "link": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429"
@@ -659,11 +662,6 @@
           "title": "LIVE:  ABC News Live",
           "score": 0,
           "link": "https://abcnews.com/video/41463246/"
-        },
-        {
-          "title": "Hundreds of flights cancelled as storm batters the East Coast",
-          "score": 0,
-          "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
         },
         {
           "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -690,9 +688,9 @@
       "error": null,
       "sample": [
         {
-          "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
-          "score": 22,
-          "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391"
+          "title": "New York family killed in car crash while driving wrongly accused son home from jail",
+          "score": 41,
+          "link": "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413"
         },
         {
           "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
@@ -705,14 +703,19 @@
           "link": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708"
         },
         {
+          "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+          "score": 0,
+          "link": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+        },
+        {
           "title": "Trump posts Christmas message focused on crime, immigration and midterm elections",
           "score": 0,
           "link": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
         },
         {
-          "title": "Get a Close-Up Look at Royal Christmas Traditions",
+          "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
           "score": 0,
-          "link": "https://www.today.com/video/how-the-royal-family-marks-christmas-with-cherished-traditions-275885637560"
+          "link": "https://www.nbcnews.com/video/king-charles-calls-for-humanity-amid-the-growth-of-ai-in-christmas-message-275892805999"
         },
         {
           "title": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
@@ -723,11 +726,6 @@
           "title": "Great Americans: A conversation with iconic singer Darlene Love",
           "score": 0,
           "link": "https://www.nbcnews.com/nightly-news/video/great-americans-a-conversation-with-iconic-singer-darlene-love-275556933731"
-        },
-        {
-          "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
-          "score": 0,
-          "link": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261"
         }
       ]
     },
@@ -744,14 +742,9 @@
           "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564"
         },
         {
-          "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+          "title": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
           "score": 0,
-          "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
-        },
-        {
-          "title": "UK expresses solidarity with Finland after president says object was shot down in its airspace",
-          "score": 0,
-          "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377"
+          "link": "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507"
         },
         {
           "title": "Thousands gather to mark Christmas Eve in Bethlehem",
@@ -762,6 +755,11 @@
           "title": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
           "score": 0,
           "link": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177"
+        },
+        {
+          "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+          "score": 0,
+          "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
         },
         {
           "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
@@ -784,7 +782,7 @@
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "ok": true,
-      "headlines": 128,
+      "headlines": 127,
       "error": null,
       "sample": [
         {
@@ -847,9 +845,9 @@
           "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc"
         },
         {
-          "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
-          "score": 22,
-          "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+          "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+          "score": 20,
+          "link": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
         },
         {
           "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
@@ -867,14 +865,14 @@
           "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action"
         },
         {
-          "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
           "score": 0,
-          "link": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message"
+          "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
         },
         {
-          "title": "Ex-PM Hasina plans to enter Bangladesh",
+          "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
           "score": 0,
-          "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
+          "link": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
         }
       ]
     },
@@ -901,14 +899,14 @@
           "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
         },
         {
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "score": 20,
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
           "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
           "score": 14,
           "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
-        },
-        {
-          "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-          "score": 14,
-          "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
         },
         {
           "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -935,11 +933,6 @@
       "error": null,
       "sample": [
         {
-          "title": "ICE officer fired months after fatal shooting in Maine",
-          "score": 42,
-          "link": "https://thehill.com/homenews/administration/6299787-david-brouillette-ice-officer-fired-maine-shooting/"
-        },
-        {
           "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
           "score": 40,
           "link": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit/"
@@ -960,6 +953,16 @@
           "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/"
         },
         {
+          "title": "LinkedIn founder warns of ‘cybersecurity apocalypse’ in 2027",
+          "score": 10,
+          "link": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+        },
+        {
+          "title": "Top House Democrat clashes with Justice Department over Epstein files",
+          "score": 10,
+          "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+        },
+        {
           "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
           "score": 10,
           "link": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/"
@@ -968,11 +971,6 @@
           "title": "CDC warns of rise of new mpox strain",
           "score": 10,
           "link": "https://thehill.com/policy/healthcare/6300239-cdc-warns-mpox-clade-ib-rise/"
-        },
-        {
-          "title": "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
-          "score": 8,
-          "link": "https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions/"
         }
       ]
     },
@@ -983,6 +981,11 @@
       "headlines": 25,
       "error": null,
       "sample": [
+        {
+          "title": "Fists & Feet Killed 673 Americans, Rifles 378... Guess Which One Warren Wants To Ban",
+          "score": 25,
+          "link": "https://www.zerohedge.com/political/no-greater-friend-turley-says-elizabeth-warren-just-did-nra-huge-favor"
+        },
         {
           "title": "Cuba's Communist Boss Warns Of \"True Hell\" As Trump Weighs Strike Options",
           "score": 20,
@@ -1004,24 +1007,19 @@
           "link": "https://www.zerohedge.com/geopolitical/beijing-newspaper-warns-trumps-nvidia-chip-crackdown-will-backfire"
         },
         {
-          "title": "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\"",
+          "title": "US Special Ops Floating Base Spotted Off Cuba As Communists In Havana Terrified Of Trump's Next Move",
           "score": 0,
-          "link": "https://www.zerohedge.com/political/cia-can-topple-foreign-govts-too-scared-say-merry-christmas"
+          "link": "https://www.zerohedge.com/geopolitical/us-special-ops-floating-base-spotted-cuba-communists-havana-terrified-trumps-next-move"
         },
         {
-          "title": "\"Just Because You Dislike Something\": Judge Tosses Suit Over Trump's $67 Million Waterfront 'Library'",
+          "title": "The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards",
           "score": 0,
-          "link": "https://www.zerohedge.com/political/just-because-you-dislike-something-judge-tosses-suit-over-trumps-67-million-waterfront"
+          "link": "https://www.zerohedge.com/geopolitical/man-asteroid-named-after-him-says-ai-doomers-have-it-backwards"
         },
         {
-          "title": "\"Completely Unacceptable\": Stanford Researcher Says Claude Quietly Stripped His Team's Protein Data",
+          "title": "Guess What Minneapolis Set Aside $400,000 For While It's Drowning In Red Ink",
           "score": 0,
-          "link": "https://www.zerohedge.com/ai/completely-unacceptable-stanford-researcher-says-claude-quietly-stripped-his-teams-protein-data"
-        },
-        {
-          "title": "The Grinch Stole Crypto: Coinbase Admits Christmas Heist After $86 Million Moves Into 40 Wallets",
-          "score": 0,
-          "link": "https://www.zerohedge.com/crypto/small-amount-coinbase-admits-christmas-heist-after-86-million-moves-40-wallets"
+          "link": "https://www.zerohedge.com/political/guess-what-minneapolis-set-aside-400000-while-its-drowning-red-ink"
         }
       ]
     },
@@ -1033,9 +1031,29 @@
       "error": null,
       "sample": [
         {
+          "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+          "score": 14,
+          "link": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2"
+        },
+        {
           "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
           "score": 12,
           "link": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005"
+        },
+        {
+          "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+          "score": 0,
+          "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026"
+        },
+        {
+          "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+          "score": 0,
+          "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026"
+        },
+        {
+          "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+          "score": 0,
+          "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026"
         },
         {
           "title": "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
@@ -1051,26 +1069,6 @@
           "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Octobre 2026)",
           "score": 0,
           "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026"
-        },
-        {
-          "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Septembre 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026"
-        },
-        {
-          "title": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026"
-        },
-        {
-          "title": "Haiti: HAÏTI : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 1 (au 19 décembre 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-1-au-19-decembre-2026"
-        },
-        {
-          "title": "South Sudan Humanitarian Update (1-22 December 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026"
         }
       ]
     },
@@ -1082,19 +1080,14 @@
       "error": null,
       "sample": [
         {
-          "title": "Ukraine war to spillover? Russian cruise missile shot down in Finland",
-          "score": 42,
-          "link": "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms"
+          "title": "5.5-magnitude earthquake strikes Indonesia",
+          "score": 26,
+          "link": "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms"
         },
         {
           "title": "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
           "score": 25,
           "link": "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms"
-        },
-        {
-          "title": "‘Testament to peace’: Shah says no CRPF jawan killed in 2026, first in nearly 40 years",
-          "score": 25,
-          "link": "https://timesofindia.indiatimes.com/india/testament-to-peace-amit-shah-says-no-crpf-jawan-killed-in-2026-first-in-nearly-40-years/articleshow/137038817.cms"
         },
         {
           "title": "37-year-old woman from Gujarat murdered by husband at US home",
@@ -1107,19 +1100,24 @@
           "link": "https://timesofindia.indiatimes.com/city/shimla/himachal-consumer-commission-orders-united-india-insurance-to-pay-widow-rs-15-lakh-with-9-interest-after-rejecting-insurers-plea-that-her-husbands-vehicle-insurance-policy-was-not-transferred-to-his-name-following-the-purchase/articleshow/137042918.cms"
         },
         {
+          "title": "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack",
+          "score": 14,
+          "link": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms"
+        },
+        {
           "title": "Woman blinded, another assaulted at New York subway after bleach powder attack - video",
           "score": 14,
           "link": "https://timesofindia.indiatimes.com/world/us/woman-blinded-another-assaulted-at-new-york-subway-after-bleach-powder-attack-video/articleshow/137043914.cms"
         },
         {
-          "title": "China urges US to stop military threats against Cuba, lift sanctions",
-          "score": 12,
-          "link": "https://timesofindia.indiatimes.com/world/us/china-urges-us-to-stop-military-threats-against-cuba-lift-sanctions/articleshow/137040612.cms"
+          "title": "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+          "score": 6,
+          "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms"
         },
         {
-          "title": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
+          "title": "Akhilesh pitches for ‘Ahir PM’, day after Rahul’s ‘I don’t care’ remark",
           "score": 0,
-          "link": "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms"
+          "link": "https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms"
         }
       ]
     },
@@ -1139,11 +1137,6 @@
       "error": null,
       "sample": [
         {
-          "title": "Australian technology set to change detection of deadly leftovers from war",
-          "score": 44,
-          "link": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"
-        },
-        {
           "title": "Australia's housing crisis pushes would-be home owners overseas",
           "score": 16,
           "link": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
@@ -1152,6 +1145,11 @@
           "title": "Russian attack kills two, threatening fragile truce with Ukraine",
           "score": 14,
           "link": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
+        },
+        {
+          "title": "Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss",
+          "score": 10,
+          "link": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
         },
         {
           "title": "King warns of 'great harm' of new technology",
@@ -1164,19 +1162,19 @@
           "link": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"
         },
         {
-          "title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+          "title": "'They've got one target': Dogs sniffing out toxic toads in tropical north",
           "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+          "link": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"
         },
         {
-          "title": "Why Australia's first NBA coach has mixed feelings about getting the gig",
+          "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
           "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350"
+          "link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642"
         },
         {
-          "title": "The Sydney Hobart Yacht Race explained",
+          "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
           "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538"
+          "link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"
         }
       ]
     },
@@ -1188,24 +1186,14 @@
       "error": null,
       "sample": [
         {
-          "title": "We Just Found Out Baby Number Two Is on the Way. My Husband Is Resisting What This Means for Our “Roommate.”",
-          "score": 0,
-          "link": "https://slate.com/advice/2026/12/parenting-advice-father-in-law-bad-roommate.html?via=rss"
-        },
-        {
           "title": "My Brother-in-Law Blames My 3-Year-Old Son for His Divorce",
           "score": 0,
           "link": "https://slate.com/advice/2026/12/parenting-advice-toddler-divorce-blame.html?via=rss"
         },
         {
-          "title": "My Husband’s “Trick” in Bed Was Fun at First. But Now I See It for What It Really Is.",
+          "title": "We Just Found Out Baby Number Two Is on the Way. My Husband Is Resisting What This Means for Our “Roommate.”",
           "score": 0,
-          "link": "https://slate.com/advice/2026/12/sex-advice-husband-positions-switching.html?via=rss"
-        },
-        {
-          "title": "Slate Pears Game 498: Dec. 25, 2026",
-          "score": 0,
-          "link": "https://slate.com/life/2026/12/word-game-slate-pears-498-for-december-25-2026.html?via=rss"
+          "link": "https://slate.com/advice/2026/12/parenting-advice-father-in-law-bad-roommate.html?via=rss"
         },
         {
           "title": "My Boyfriend and I Play a Special Sex Game Every Summer. We Look Forward to It All Year.",
@@ -1213,14 +1201,24 @@
           "link": "https://slate.com/advice/2026/12/sex-advice-boyfriend-game-summer.html?via=rss"
         },
         {
+          "title": "Slate Pears Game 498: Dec. 25, 2026",
+          "score": 0,
+          "link": "https://slate.com/life/2026/12/word-game-slate-pears-498-for-december-25-2026.html?via=rss"
+        },
+        {
+          "title": "My Husband’s “Trick” in Bed Was Fun at First. But Now I See It for What It Really Is.",
+          "score": 0,
+          "link": "https://slate.com/advice/2026/12/sex-advice-husband-positions-switching.html?via=rss"
+        },
+        {
           "title": "His Previous Movie Was a Surprise Blockbuster. His New Movie Is Going to Leave Audiences Furious.",
           "score": 0,
           "link": "https://slate.com/culture/2026/12/werwulf-werewolf-movie-ending-robert-eggers-aaron-taylor-johnson.html?via=rss"
         },
         {
-          "title": "I Date Men. But I’d Love to Have Sex With a Certain Kind of Woman.",
+          "title": "Slate SoundBites for December 25, 2026",
           "score": 0,
-          "link": "https://slate.com/advice/2026/12/sex-advice-how-to-fulfill-sexual-fantasy.html?via=rss"
+          "link": "https://slate.com/life/2026/12/slate-soundbites-for-december-25-2026.html?via=rss"
         },
         {
           "title": "I’m Expected to Spend Over $200 Each Year on Co-Workers’ Birthdays. But They Spend $0 on Mine.",
@@ -1368,14 +1366,14 @@
           "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
         },
         {
-          "title": "Business is booming in the year-round Christmas town",
-          "score": 0,
-          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-        },
-        {
           "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
           "score": 0,
           "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+        },
+        {
+          "title": "Business is booming in the year-round Christmas town",
+          "score": 0,
+          "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
         },
         {
           "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -1518,6 +1516,11 @@
           "link": "https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/"
         },
         {
+          "title": "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’",
+          "score": 0,
+          "link": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/"
+        },
+        {
           "title": "Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success",
           "score": 0,
           "link": "https://www.japantimes.co.jp/sports/2026/12/25/soccer/go-oiwa-samurai-blue-manager/"
@@ -1531,11 +1534,6 @@
           "title": "Japan’s divided opposition set to splinter even further",
           "score": 0,
           "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/politics/liberal-party-launch/"
-        },
-        {
-          "title": "Old books found new lives in 2026",
-          "score": 0,
-          "link": "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/"
         }
       ]
     },
@@ -1650,11 +1648,6 @@
           "link": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
         },
         {
-          "title": "For first time in decades, no CRPF personnel was killed this year, says Union Minister Amit Shah",
-          "score": 25,
-          "link": "https://www.thehindu.com/news/national/for-first-time-in-decades-no-crpf-personnel-was-killed-this-year-says-union-minister-amit-shah/article71857024.ece"
-        },
-        {
           "title": "34-year-old man murdered over illicit affair; four arrested in Kanakapura",
           "score": 24,
           "link": "https://www.thehindu.com/news/national/karnataka/34-year-old-man-murdered-over-illicit-affair-four-arrested-in-kanakapura/article71856717.ece"
@@ -1665,24 +1658,29 @@
           "link": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece"
         },
         {
+          "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+          "score": 12,
+          "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+        },
+        {
+          "title": "National women’s hockey championship: Odisha and Punjab in title clash",
+          "score": 10,
+          "link": "https://www.thehindu.com/sport/hockey/national-womens-hockey-championship-odisha-and-punjab-in-title-clash/article71857591.ece"
+        },
+        {
           "title": "Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru",
           "score": 6,
           "link": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece"
         },
         {
-          "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+          "title": "Sahaja downs Shrivalli, makes the semifinals",
           "score": 0,
-          "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece"
+          "link": "https://www.thehindu.com/sport/tennis/sahaja-downs-shrivalli-makes-the-semifinals/article71857590.ece"
         },
         {
-          "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+          "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
           "score": 0,
-          "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece"
-        },
-        {
-          "title": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-          "score": 0,
-          "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece"
+          "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
         }
       ]
     },
@@ -1699,14 +1697,9 @@
           "link": "https://www.jpost.com/israel-news/defense-news/article-919373"
         },
         {
-          "title": "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
+          "title": "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
           "score": 30,
-          "link": "https://www.jpost.com/israel-news/defense-news/article-919321"
-        },
-        {
-          "title": "Netanyahu is dragging Israel toward civil war, this time he cannot escape responsibility - opinion",
-          "score": 22,
-          "link": "https://www.jpost.com/opinion/article-919351"
+          "link": "https://www.jpost.com/israel-news/article-919376"
         },
         {
           "title": "'I have been marked as a target': MK Yonatan Shalev responds to threats, assault - interview",
@@ -1714,14 +1707,14 @@
           "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919371"
         },
         {
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile",
+          "score": 20,
+          "link": "https://www.jpost.com/international/article-919357"
+        },
+        {
           "title": "No. 1: Jared Kushner and Ivanka Trump: Remembering who brought the hostages home",
           "score": 20,
           "link": "https://www.jpost.com/influencers-26/50jews-26/article-908121"
-        },
-        {
-          "title": "Over 70% of Israelis fear violent clashes between gov't supporters, opponents - poll",
-          "score": 16,
-          "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372"
         },
         {
           "title": "A lifeline in the dark: SAHAR answers Israel's growing mental health crisis",
@@ -1732,6 +1725,11 @@
           "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
           "score": 10,
           "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
+        },
+        {
+          "title": "King Charles warns AI must never eclipse 'light of humanity' in annual Christmas message",
+          "score": 10,
+          "link": "https://www.jpost.com/international/article-919375"
         }
       ]
     },
@@ -1748,39 +1746,39 @@
           "link": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
         },
         {
-          "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-          "score": 22,
-          "link": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns"
+          "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+          "score": 8,
+          "link": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
         },
         {
-          "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-          "score": 10,
-          "link": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
-        },
-        {
-          "title": "BetMGM Bonus Code FOXNEWS Covers Your Seahawks vs Rams Bet up to $1500 to Celebrate Christmas Day",
+          "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
           "score": 0,
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-seahawks-vs-rams-bet-up-1500-celebrate-christmas-day"
+          "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
         },
         {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash Available for New Users Betting on Bills-Broncos on C",
+          "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
           "score": 0,
-          "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-1000-fancash-available-new-users-betting-bills-broncos-c"
+          "link": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
         },
         {
-          "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for the Bills-Broncos Christmas Day Game",
+          "title": "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
           "score": 0,
-          "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-bills-broncos-christmas-day-game"
+          "link": "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty"
         },
         {
-          "title": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Bills / Broncos",
+          "title": "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams",
           "score": 0,
-          "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-a-50-deposit-match-up-to-100-a-mystery-free-entry-ahead-of-bills-broncos"
+          "link": "https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams"
         },
         {
-          "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+          "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
           "score": 0,
-          "link": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power"
+          "link": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
+        },
+        {
+          "title": "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
+          "score": 0,
+          "link": "https://www.foxnews.com/outkick-sports/bears-give-fans-ultimate-christmas-present-playoff-berth-win-archrival-packers"
         }
       ]
     },
@@ -1807,14 +1805,9 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDF2aHhIYWNON3d2UG1yZDFJOFByZ0lybGdLU0Rsb3l4a3UycFhjNWVFZEI1U2xZSm03N3hTZFpZTWxSSlQzVE82OUcyQ05HeEQ3ek9paGk2TGgxWU9mZ2xITHhDX3JVVHpMRF9paHBaSWVwR19lZVg5b0hCRE5YZHpBR0t1WTlPV0RobXBDV1RyUQ?oc=5"
         },
         {
-          "title": "Trump’s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
-          "score": 28,
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw?oc=5"
-        },
-        {
           "title": "Christmas ceasefire takes hold in Ukraine after deadly Russian barrage",
           "score": 22,
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkxLeW9Td3o5NFoxX0NWV09GeTQ0SDUwT2xIVUNzTm9UaVV5X0pPMEZkQVNMN3loYXctTHpveGRtZjJuNmpaRHNLSVozRnN5LVNLb2NQWDFPeGtoWWlEU1Q3dWFZYWF6TEM2TThEYVBuZE1FLVBjWHk4aVBIbzhhM1BBMlhzbVFWWTdieWdaOXNLbWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5"
         },
         {
           "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
@@ -1830,6 +1823,11 @@
           "title": "State of emergency declared after major flooding in Georgia",
           "score": 14,
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY2pIRkgzOVFveGY5LWpMUG54RVh2TVgwYmhDbE41VkNhd1RqSkdDRDFoTkdUYVFwc2ZYY1JMajhncGRMRWprNHhINTRSTm5VMUpwVk51bnQzcjY5Y0Npd2FDbEU2eDlQZ2pXcWF4UjVTSzBHclFvbkU1dlp4SGdCSEZmUWxZZjM0ZVhqalpQb29XVGYzWEpZdGZ2WlJhUkJMbXR1UjBJVkxMUnZGYkRSYll0aTVaQ0FVWmlVRA?oc=5"
+        },
+        {
+          "title": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia",
+          "score": 14,
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE5UamxFdXR4NklpZ0xHQmhSenRmeTdlVEhHOUt5cmhwREp2a3BKUWhNMjRvS0FOY0pIZ1ZaMGxJMUZLMGtqSmRkY2hRRTJsaWlfTnhBd3ZWM0VlZl93X2laeHJnTXVRWFZoOVJLTXM5SUNCcFlFaXVXT0F6Q1pGNndsUnBtYmVCQmRxY0lGYmdNSk81U0stUDVmLXBfUQ?oc=5"
         }
       ]
     },
@@ -1943,19 +1941,19 @@
   },
   "feed_count": 31,
   "headline_count": 1166,
-  "unique_stories": 1040,
+  "unique_stories": 1039,
   "keyword_tally": [
     {
       "keyword": "war",
-      "weight": 440
+      "weight": 374
     },
     {
       "keyword": "killed",
-      "weight": 250
+      "weight": 225
     },
     {
       "keyword": "missile",
-      "weight": 140
+      "weight": 180
     },
     {
       "keyword": "death",
@@ -1963,26 +1961,30 @@
     },
     {
       "keyword": "deadly",
-      "weight": 110
+      "weight": 88
     },
     {
       "keyword": "crisis",
-      "weight": 96
+      "weight": 80
     },
     {
       "keyword": "terror",
       "weight": 60
     },
     {
+      "keyword": "attack",
+      "weight": 56
+    },
+    {
       "keyword": "terrorist",
       "weight": 56
     },
     {
-      "keyword": "fatal",
+      "keyword": "disaster",
       "weight": 54
     },
     {
-      "keyword": "shooting",
+      "keyword": "earthquake",
       "weight": 48
     },
     {
@@ -1990,40 +1992,36 @@
       "weight": 48
     },
     {
-      "keyword": "nuclear",
+      "keyword": "strike",
       "weight": 40
     },
     {
-      "keyword": "warns",
-      "weight": 40
-    },
-    {
-      "keyword": "disaster",
+      "keyword": "fatal",
       "weight": 36
     },
     {
-      "keyword": "threat",
-      "weight": 36
+      "keyword": "crash",
+      "weight": 32
     },
     {
       "keyword": "collapse",
       "weight": 32
     },
     {
-      "keyword": "earthquake",
-      "weight": 32
-    },
-    {
-      "keyword": "strike",
+      "keyword": "warns",
       "weight": 30
     },
     {
-      "keyword": "attack",
-      "weight": 28
+      "keyword": "genocide",
+      "weight": 30
     },
     {
       "keyword": "bombing",
       "weight": 25
+    },
+    {
+      "keyword": "airstrike",
+      "weight": 24
     }
   ],
   "all_headlines": [
@@ -2032,12 +2030,6 @@
       49,
       "Euronews",
       "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
-    ],
-    [
-      "Australian technology set to change detection of deadly leftovers from war",
-      44,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"
     ],
     [
       "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
@@ -2050,18 +2042,6 @@
       43,
       "Jerusalem Post",
       "https://www.jpost.com/israel-news/defense-news/article-919373"
-    ],
-    [
-      "ICE officer fired months after fatal shooting in Maine",
-      42,
-      "The Hill",
-      "https://thehill.com/homenews/administration/6299787-david-brouillette-ice-officer-fired-maine-shooting/"
-    ],
-    [
-      "Ukraine war to spillover? Russian cruise missile shot down in Finland",
-      42,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/europe/object-downed-by-finland-likely-a-russian-cruise-missile-president/articleshow/137039024.cms"
     ],
     [
       "Missile Defense Lessons From the Iran War for the Pacific Theater",
@@ -2082,16 +2062,16 @@
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjk0STdaY01LUFd6bUtqMTZuejFIcVh0VGZjdkV5TVVTVmRJWlNvZHdUWVFUOHdkVkFEa09vaV9LY0NhQ3JRb3VDZWtfMTg1M2sxdkFiajBYdEVBeTY1dGJVQmpGNnlWcEhsR0xXWEZoYmZUMU5MWDdDSGVDT3VjTXdaZWlKMk81VE1F?oc=5"
     ],
     [
+      "New York family killed in car crash while driving wrongly accused son home from jail",
+      41,
+      "NBC",
+      "https://www.nbcnews.com/news/us-news/new-york-family-killed-car-crash-driving-wrongly-accused-son-home-jail-rcna616413"
+    ],
+    [
       "Authorities identify 3 people killed in Texas warehouse collapse",
       41,
       "CNN",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxORk4tMVZKMGExWTI2SDV2bVhDd0ZPQWgwZ1p1N0JXOS13M3V1WmRYc09wVVRnNzFvc1NkS0ZtampjbEpnQzhzeVVBTTkySDhIa0duYmtfT2lGajNtX25aOGh1Z3NvRFZ4SGhvYVVDcjFQMEJwOG1zaWRPMXlLOEFleEpPUjA?oc=5"
-    ],
-    [
-      "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      40,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss"
     ],
     [
       "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
@@ -2112,6 +2092,24 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDF2aHhIYWNON3d2UG1yZDFJOFByZ0lybGdLU0Rsb3l4a3UycFhjNWVFZEI1U2xZSm03N3hTZFpZTWxSSlQzVE82OUcyQ05HeEQ3ek9paGk2TGgxWU9mZ2xITHhDX3JVVHpMRF9paHBaSWVwR19lZVg5b0hCRE5YZHpBR0t1WTlPV0RobXBDV1RyUQ?oc=5"
     ],
     [
+      "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      34,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      34,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+    ],
+    [
+      "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      34,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+    ],
+    [
       "Berlin Christmas market attack reshaped how Germany confronts terror",
       34,
       "DW",
@@ -2130,10 +2128,10 @@
       "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
     ],
     [
-      "After Iran's chemicals weapons chief killed, Liberman demurs: 'We will do what needs to be done'",
+      "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
       30,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/defense-news/article-919321"
+      "https://www.jpost.com/israel-news/article-919376"
     ],
     [
       "ECB raises interest rates again amid Iran war energy inflation",
@@ -2148,10 +2146,10 @@
       "https://thediplomat.com/2026/12/why-sri-lanka-finally-acted-on-foreign-terrorist-fighters/"
     ],
     [
-      "Trump’s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
-      28,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw?oc=5"
+      "5.5-magnitude earthquake strikes Indonesia",
+      26,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms"
     ],
     [
       "At least 115 people killed in Congo during days of flooding in Kinshasa",
@@ -2166,16 +2164,16 @@
       "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
     ],
     [
+      "Fists & Feet Killed 673 Americans, Rifles 378... Guess Which One Warren Wants To Ban",
+      25,
+      "ZeroHedge",
+      "https://www.zerohedge.com/political/no-greater-friend-turley-says-elizabeth-warren-just-did-nra-huge-favor"
+    ],
+    [
       "19 killed, 12 injured in Nigeria crowd crush over false Christmas rice distribution information",
       25,
       "TOI",
       "https://timesofindia.indiatimes.com/world/rest-of-world/19-killed-12-injured-in-nigeria-crowd-crush-over-false-christmas-rice-distribution-information/articleshow/137042606.cms"
-    ],
-    [
-      "‘Testament to peace’: Shah says no CRPF jawan killed in 2026, first in nearly 40 years",
-      25,
-      "TOI",
-      "https://timesofindia.indiatimes.com/india/testament-to-peace-amit-shah-says-no-crpf-jawan-killed-in-2026-first-in-nearly-40-years/articleshow/137038817.cms"
     ],
     [
       "At least two killed in explosion at chemical plant in northern China according to state media",
@@ -2196,12 +2194,6 @@
       "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
     ],
     [
-      "For first time in decades, no CRPF personnel was killed this year, says Union Minister Amit Shah",
-      25,
-      "The Hindu",
-      "https://www.thehindu.com/news/national/for-first-time-in-decades-no-crpf-personnel-was-killed-this-year-says-union-minister-amit-shah/article71857024.ece"
-    ],
-    [
       "37-year-old woman from Gujarat murdered by husband at US home",
       24,
       "TOI",
@@ -2214,22 +2206,16 @@
       "https://www.thehindu.com/news/national/karnataka/34-year-old-man-murdered-over-illicit-affair-four-arrested-in-kanakapura/article71856717.ece"
     ],
     [
-      "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "Ukrainian mother determined to keep holiday spirit despite war",
       22,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/"
     ],
     [
       "Pope Leo makes appeal for human dignity amid wars, rise in AI",
       22,
       "CBS",
       "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"
-    ],
-    [
-      "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-      22,
-      "PBS",
-      "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
     ],
     [
       "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
@@ -2262,12 +2248,6 @@
       "https://www.france24.com/en/santa-visits-war-torn-goma-drc"
     ],
     [
-      "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
-      22,
-      "France24",
-      "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
-    ],
-    [
       "DR Congo: Christmas brings a rare moment of joy to war-hit Goma",
       22,
       "Euronews",
@@ -2292,28 +2272,28 @@
       "https://thediplomat.com/2026/12/china-and-the-geopolitics-of-undersea-war/"
     ],
     [
-      "Netanyahu is dragging Israel toward civil war, this time he cannot escape responsibility - opinion",
-      22,
-      "Jerusalem Post",
-      "https://www.jpost.com/opinion/article-919351"
-    ],
-    [
       "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
       22,
       "FOX News",
       "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
     ],
     [
-      "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-      22,
-      "FOX News",
-      "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns"
-    ],
-    [
       "Christmas ceasefire takes hold in Ukraine after deadly Russian barrage",
       22,
       "CNN",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkxLeW9Td3o5NFoxX0NWV09GeTQ0SDUwT2xIVUNzTm9UaVV5X0pPMEZkQVNMN3loYXctTHpveGRtZjJuNmpaRHNLSVozRnN5LVNLb2NQWDFPeGtoWWlEU1Q3dWFZYWF6TEM2TThEYVBuZE1FLVBjWHk4aVBIbzhhM1BBMlhzbVFWWTdieWdaOXNLbWc?oc=5"
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5"
+    ],
+    [
+      "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      20,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+    ],
+    [
+      "Finland says it likely shot down an armed Russian cruise missile",
+      20,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
     ],
     [
       "Finnish president says downed object was likely a Russian missile",
@@ -2340,6 +2320,12 @@
       "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-all-1573-rdf"
     ],
     [
+      "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      20,
+      "France24",
+      "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+    ],
+    [
       "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
       20,
       "France24",
@@ -2350,6 +2336,12 @@
       20,
       "Guardian",
       "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
+    ],
+    [
+      "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      20,
+      "Guardian",
+      "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
     ],
     [
       "Cuba's Communist Boss Warns Of \"True Hell\" As Trump Weighs Strike Options",
@@ -2412,6 +2404,12 @@
       "https://www.jpost.com/influencers-26/50jews-26/article-908121"
     ],
     [
+      "AI Disaster Deadlines",
+      18,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss"
+    ],
+    [
       "Serbia deals with aftermath of Baric disaster in a power vacuum",
       18,
       "DW",
@@ -2460,12 +2458,6 @@
       "https://reason.com/2026/12/24/88-senators-just-voted-to-worsen-americas-debt-crisis/"
     ],
     [
-      "Over 70% of Israelis fear violent clashes between gov't supporters, opponents - poll",
-      16,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372"
-    ],
-    [
       "A lifeline in the dark: SAHAR answers Israel's growing mental health crisis",
       16,
       "Jerusalem Post",
@@ -2490,28 +2482,10 @@
       "https://www.dw.com/en/what-is-looksmaxxing-risks-bonesmashing-and-warning-signs/a-80059034?maca=en-rss-en-all-1573-rdf"
     ],
     [
-      "Air attack kills two at Yemen fuel port",
-      14,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
-    ],
-    [
-      "Sudan accuses RSF of launching attacks from Ethiopia",
-      14,
-      "Al Jazeera",
-      "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss"
-    ],
-    [
       "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
       14,
       "PBS",
       "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
-    ],
-    [
-      "Sudan army says it repelled alleged RSF attacks from Ethiopia",
-      14,
-      "DW",
-      "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf"
     ],
     [
       "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
@@ -2520,10 +2494,16 @@
       "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
     ],
     [
-      "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+      "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
       14,
-      "Guardian",
-      "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+      "ReliefWeb",
+      "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2"
+    ],
+    [
+      "Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack",
+      14,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms"
     ],
     [
       "Woman blinded, another assaulted at New York subway after bleach powder attack - video",
@@ -2580,12 +2560,6 @@
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aV0UzbjIxbXRDMFJIekY2Q3hmTWtlWlFucUlBNXRhcmxrRFNfUVBDODdiZmc3OGJMdGdYbGM5Z3AtOEpvdDN6Y29SaDM3TWN5eEtxTWNyRG5PVnpfamNScXVXMElUOHVsMjhXZlBqeTdQWTNSaVVUSUFJTQ?oc=5"
     ],
     [
-      "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      12,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
-    ],
-    [
       "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
       12,
       "CBS",
@@ -2640,12 +2614,6 @@
       "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005"
     ],
     [
-      "China urges US to stop military threats against Cuba, lift sanctions",
-      12,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/us/china-urges-us-to-stop-military-threats-against-cuba-lift-sanctions/articleshow/137040612.cms"
-    ],
-    [
       "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
       12,
       "Euronews",
@@ -2664,6 +2632,12 @@
       "https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/"
     ],
     [
+      "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+      12,
+      "The Hindu",
+      "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+    ],
+    [
       "China warns of global economic chaos over US chip law",
       10,
       "BBC",
@@ -2674,6 +2648,12 @@
       10,
       "Al Jazeera",
       "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss"
+    ],
+    [
+      "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      10,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
     ],
     [
       "Supply chain ‘chaos’: China warns US against signing export bill",
@@ -2724,6 +2704,12 @@
       "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
     ],
     [
+      "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      10,
+      "Guardian",
+      "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    ],
+    [
       "Oil price falls after Trump says no immediate plans for strikes on Iran",
       10,
       "Guardian",
@@ -2740,6 +2726,18 @@
       10,
       "Guardian",
       "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+    ],
+    [
+      "LinkedIn founder warns of ‘cybersecurity apocalypse’ in 2027",
+      10,
+      "The Hill",
+      "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+    ],
+    [
+      "Top House Democrat clashes with Justice Department over Epstein files",
+      10,
+      "The Hill",
+      "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
     ],
     [
       "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
@@ -2764,6 +2762,12 @@
       10,
       "ZeroHedge",
       "https://www.zerohedge.com/geopolitical/beijing-newspaper-warns-trumps-nvidia-chip-crackdown-will-backfire"
+    ],
+    [
+      "Live: Weatherald falls cheaply on Test return as NZ strikes after winning toss",
+      10,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
     ],
     [
       "King warns of 'great harm' of new technology",
@@ -2802,22 +2806,34 @@
       "https://thediplomat.com/2026/12/mindat-strikes-back-against-the-myanmar-military/"
     ],
     [
+      "National women’s hockey championship: Odisha and Punjab in title clash",
+      10,
+      "The Hindu",
+      "https://www.thehindu.com/sport/hockey/national-womens-hockey-championship-odisha-and-punjab-in-title-clash/article71857591.ece"
+    ],
+    [
       "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
       10,
       "Jerusalem Post",
       "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368"
     ],
     [
-      "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+      "King Charles warns AI must never eclipse 'light of humanity' in annual Christmas message",
       10,
-      "FOX News",
-      "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
+      "Jerusalem Post",
+      "https://www.jpost.com/international/article-919375"
     ],
     [
       "Murder arrest after man found stabbed in Birmingham house",
       8,
       "BBC",
       "https://www.bbc.co.uk/news/articles/cwm22l418qnno?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+      8,
+      "PBS",
+      "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches"
     ],
     [
       "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
@@ -2838,10 +2854,22 @@
       "https://www.dawn.com/news/2053736/police-arrest-suspect-in-karachis-pechs-triple-murder-case"
     ],
     [
+      "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+      8,
+      "FOX News",
+      "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest"
+    ],
+    [
       "Woman recalls how she became an organ donor for a child",
       6,
       "NPR",
       "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child"
+    ],
+    [
+      "Trinidad and Tobago recalls its diplomats from Cuba",
+      6,
+      "CBS",
+      "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
     ],
     [
       "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
@@ -2860,6 +2888,12 @@
       6,
       "DW",
       "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf"
+    ],
+    [
+      "US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule",
+      6,
+      "TOI",
+      "https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms"
     ],
     [
       "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -2902,12 +2936,6 @@
       6,
       "Jerusalem Post",
       "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919367"
-    ],
-    [
-      "Eisenkot coalition fears protests, racist violence could cost government its Arab support",
-      6,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919362"
     ],
     [
       "US judge dismisses lawsuit to block Trump’s presidential library in Florida",
@@ -3024,18 +3052,6 @@
       "https://launchyournextchapter.com/layoffs/company/scis-air-security"
     ],
     [
-      "Federal hemp THC ban puts popular products and businesses at risk",
-      5,
-      "PBS",
-      "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"
-    ],
-    [
-      "New book explores why 'Joy Is a Risk Worth Taking,' even in difficult times",
-      5,
-      "PBS",
-      "https://www.pbs.org/newshour/show/new-book-explores-why-joy-is-a-risk-worth-taking-even-in-difficult-times"
-    ],
-    [
       "How AI is raising cybersecurity risks for digital banking",
       5,
       "DW",
@@ -3102,6 +3118,18 @@
       "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"
     ],
     [
+      "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      2,
+      "DW",
+      "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+    ],
+    [
+      "Faith leaders warn AI personhood would harm society",
+      0,
+      "NPR",
+      "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+    ],
+    [
       "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
       0,
       "NPR",
@@ -3150,18 +3178,6 @@
       "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes"
     ],
     [
-      "California encourages Colorado River states to follow its lead",
-      0,
-      "NPR",
-      "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis"
-    ],
-    [
-      "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-      0,
-      "BBC",
-      "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
       "Watch: The King's Christmas message in full",
       0,
       "BBC",
@@ -3174,10 +3190,10 @@
       "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "Harry Potter fans and critics give their verdicts on new TV show",
       0,
       "BBC",
-      "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
     ],
     [
       "Wham's Last Christmas makes history as the 75th Christmas number one",
@@ -3186,22 +3202,16 @@
       "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "Harry Potter fans and critics give their verdicts on new TV show",
-      0,
-      "BBC",
-      "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
       "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
       0,
       "BBC",
       "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "Couple who let a stranger in at Christmas hope their story has inspired others",
+      "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
       0,
       "BBC",
-      "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
     ],
     [
       "The 26 best sports photos of 2026 - and the stories behind them",
@@ -3222,10 +3232,22 @@
       "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
     ],
     [
+      "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
       "UK sees one of its mildest Christmas Days on record",
       0,
       "BBC",
       "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "Bruce Willis' wife calls for US dementia registry",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
     ],
     [
       "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -3240,7 +3262,7 @@
       "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "US storms leave thousands without power and travel disrupted on Christmas Day",
       0,
       "BBC",
       "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
@@ -3288,10 +3310,34 @@
       "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "What is it like to play sport on Christmas Day?",
+      "Pro-unification parties agree to form Northern Cyprus government",
       0,
-      "BBC",
-      "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
+    ],
+    [
+      "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss"
+    ],
+    [
+      "Analyst criticises closure of Al Jazeera in Pakistan",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss"
+    ],
+    [
+      "UK homeless remain on streets despite PM’s festive pledge",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss"
+    ],
+    [
+      "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss"
     ],
     [
       "Pakistan shuts Al Jazeera bureau in Islamabad",
@@ -3354,34 +3400,10 @@
       "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
     ],
     [
-      "‘Somali refugees can seek other relief options against deportation,’ says U",
+      "Hilary Swank gives birth to her third child at age 52",
       0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss"
-    ],
-    [
-      "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
-    ],
-    [
-      "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-      0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss"
-    ],
-    [
-      "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss"
-    ],
-    [
-      "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/"
     ],
     [
       "King Charles says tech must not eclipse humanity, compassion",
@@ -3408,12 +3430,6 @@
       "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/"
     ],
     [
-      "Adorable pygmy hippo born just days before Christmas at Virginia zoo",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/"
-    ],
-    [
       "Winter storm hinders travel with snow, rain, flooding",
       0,
       "CBS",
@@ -3430,12 +3446,6 @@
       0,
       "CBS",
       "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
-    ],
-    [
-      "Judge rules ICE agents who arrested man at airport violated his rights",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
     ],
     [
       "Trump says he will sign export controls bill into law",
@@ -3468,24 +3478,6 @@
       "https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/"
     ],
     [
-      "Cuban ambassador on talks with U.S., potential military action",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/"
-    ],
-    [
-      "Major cross-country Christmas storm snarling holiday travel plans for millions",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/"
-    ],
-    [
-      "12/24: CBS Evening News",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/122426-cbs-evening-news/"
-    ],
-    [
       "U.S. military to provide planes to support Trump's deportation efforts",
       0,
       "CBS",
@@ -3498,28 +3490,58 @@
       "https://www.cbsnews.com/news/santa-tracker-2026/"
     ],
     [
-      "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/watch-trump-talks-to-kids-about-santa-takes-questions-from-reporters-on-nvidia-ukraine-and-more/"
-    ],
-    [
       "Diesel prices dip below $5 for the first time since July",
       0,
       "CBS",
       "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/"
     ],
     [
-      "How Indiana's failed redistricting push may have helped Democrats",
+      "Army detonates toxic explosives at Iowa plant despite concerns",
       0,
       "CBS",
-      "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/"
+      "https://www.cbsnews.com/news/iowa-army-ammunition-plant-unstable-explosives-detonation/"
     ],
     [
       "5 things to know about Mike Pence",
       0,
       "CBS",
       "https://www.cbsnews.com/news/5-things-to-know-about-trumps-vp-pick-mike-pence/"
+    ],
+    [
+      "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027"
+    ],
+    [
+      "Why \"It's a Wonderful Life\" still resonates after 80 years",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/why-its-a-wonderful-life-still-resonates-after-80-years"
+    ],
+    [
+      "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+    ],
+    [
+      "Incoming Democrats &mdash; Muslims, Sikhs, Jains and more &mdash; raise religious diversity at all levels U.S. politics",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/politics/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-at-all-levels-u-s-politics"
+    ],
+    [
+      "Despite a tough crackdown on defectors, these North Koreans risked it all to reach the South",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/world/despite-a-tough-crackdown-on-defectors-these-north-koreans-risked-it-all-to-reach-the-south"
+    ],
+    [
+      "It's a time of collective career anxiety. Some employees are turning to 'loud working'",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/nation/its-a-time-of-collective-career-anxiety-some-employees-are-turning-to-loud-working"
     ],
     [
       "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
@@ -3552,6 +3574,12 @@
       "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid"
     ],
     [
+      "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power"
+    ],
+    [
       "WATCH: Trump takes calls from kids and service members on Christmas Eve",
       0,
       "PBS",
@@ -3564,36 +3592,6 @@
       "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran"
     ],
     [
-      "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan"
-    ],
-    [
-      "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates"
-    ],
-    [
-      "Spotted lanternfly honey stirs up strong reactions",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions"
-    ],
-    [
-      "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker"
-    ],
-    [
-      "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports"
-    ],
-    [
       "King Charles, William, Kate and kids step out for Christmas service",
       0,
       "ABC",
@@ -3604,12 +3602,6 @@
       0,
       "ABC",
       "https://abcnews.com/video/41463246/"
-    ],
-    [
-      "Hundreds of flights cancelled as storm batters the East Coast",
-      0,
-      "ABC",
-      "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
     ],
     [
       "WATCH:  Deck the screens: What to watch this Christmas weekend",
@@ -3678,12 +3670,6 @@
       "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571"
     ],
     [
-      "Wildlife officials were left in the dark when Trump upended an endangered species law",
-      0,
-      "ABC",
-      "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612"
-    ],
-    [
       "Judge says man arrested by ICE on airport jetway can't be detained again",
       0,
       "ABC",
@@ -3726,16 +3712,16 @@
       "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708"
     ],
     [
+      "Russia-Ukraine Christmas truce ends despite requests for an extension",
+      0,
+      "NBC",
+      "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+    ],
+    [
       "Trump posts Christmas message focused on crime, immigration and midterm elections",
       0,
       "NBC",
       "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
-    ],
-    [
-      "Get a Close-Up Look at Royal Christmas Traditions",
-      0,
-      "NBC",
-      "https://www.today.com/video/how-the-royal-family-marks-christmas-with-cherished-traditions-275885637560"
     ],
     [
       "There’s good news tonight: Amazon delivery driver hides Christmas gift",
@@ -3768,12 +3754,6 @@
       "https://www.today.com/video/thoughtful-ways-to-give-back-this-holiday-season-275835973993"
     ],
     [
-      "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
-      0,
-      "NBC",
-      "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365"
-    ],
-    [
       "Meningitis cases quadruple in Gaza amid intense flooding and storms",
       0,
       "NBC",
@@ -3786,13 +3766,19 @@
       "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932"
     ],
     [
+      "New law on Epstein files sparks fight between Democrats and DOJ",
+      0,
+      "NBC",
+      "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+    ],
+    [
       "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
       0,
       "NBC",
       "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403"
     ],
     [
-      "340 flights canceled and thousands without power as storms stretch into Christmas Day",
+      "More than 400 flights canceled and thousands without power as storms stretch into Christmas Day",
       0,
       "NBC",
       "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400"
@@ -3834,16 +3820,10 @@
       "https://www.nbcnews.com/select/shopping/best-vibration-plates-rcna602987"
     ],
     [
-      "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+      "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
       0,
       "Sky",
-      "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
-    ],
-    [
-      "UK expresses solidarity with Finland after president says object was shot down in its airspace",
-      0,
-      "Sky",
-      "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377"
+      "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507"
     ],
     [
       "Thousands gather to mark Christmas Eve in Bethlehem",
@@ -3856,6 +3836,12 @@
       0,
       "Sky",
       "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177"
+    ],
+    [
+      "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+      0,
+      "Sky",
+      "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326"
     ],
     [
       "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
@@ -3928,6 +3914,12 @@
       0,
       "DW",
       "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf"
+    ],
+    [
+      "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end",
+      0,
+      "DW",
+      "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf"
     ],
     [
       "Storms spark US holiday travel chaos",
@@ -4488,10 +4480,16 @@
       "https://www.dw.com/en/ai-goes-from-math-dunce-to-genius/a-80067691?maca=en-rss-en-all-1573-rdf"
     ],
     [
-      "EU-Indonesia trade deal opens new markets, but challenges remain",
+      "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
       0,
-      "DW",
-      "https://www.dw.com/en/eu-indonesia-trade-deal-opens-new-markets-but-challenges-remain/a-80059568?maca=en-rss-en-all-1573-rdf"
+      "France24",
+      "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
+    ],
+    [
+      "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+      0,
+      "France24",
+      "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch"
     ],
     [
       "Ex-PM Hasina plans to enter Bangladesh",
@@ -4542,6 +4540,12 @@
       "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos"
     ],
     [
+      "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
+      0,
+      "France24",
+      "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
+    ],
+    [
       "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
       0,
       "France24",
@@ -4558,24 +4562,6 @@
       0,
       "France24",
       "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque"
-    ],
-    [
-      "Christmas: What do Ukrainians and Russians think about the truce?",
-      0,
-      "France24",
-      "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce"
-    ],
-    [
-      "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-      0,
-      "France24",
-      "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
-    ],
-    [
-      "Ukraine: Is there any chance of an extension to the ceasefire?",
-      0,
-      "France24",
-      "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
     ],
     [
       "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -4680,12 +4666,6 @@
       "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
     ],
     [
-      "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      0,
-      "Guardian",
-      "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-    ],
-    [
       "Alarm at US building new Jerusalem embassy on Palestinian land",
       0,
       "Guardian",
@@ -4746,6 +4726,12 @@
       "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu"
     ],
     [
+      "New York governor extends moratorium on datacenters until end of 2027",
+      0,
+      "Guardian",
+      "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+    ],
+    [
       "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
       0,
       "Guardian",
@@ -4764,10 +4750,10 @@
       "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
     ],
     [
-      "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options",
       0,
-      "Guardian",
-      "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+      "The Hill",
+      "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
     ],
     [
       "The 3 Trump projects at the center of a legal fight with DC",
@@ -5058,16 +5044,16 @@
       "https://thehill.com/opinion/national-security/6293627-weaponized-christmas-ukraine-war/"
     ],
     [
-      "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      0,
-      "The Hill",
-      "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
-    ],
-    [
       "House GOP fumes at Ted Cruz’s hardball tactics",
       0,
       "The Hill",
       "https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension/"
+    ],
+    [
+      "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+      0,
+      "The Hill",
+      "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/"
     ],
     [
       "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
@@ -5238,22 +5224,34 @@
       "https://thehill.com/business/6299768-new-home-sales-four-year-low/"
     ],
     [
-      "Federal judge pauses Trump administration’s plan to deport Somali refugees",
+      "US Special Ops Floating Base Spotted Off Cuba As Communists In Havana Terrified Of Trump's Next Move",
       0,
-      "The Hill",
-      "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/"
+      "ZeroHedge",
+      "https://www.zerohedge.com/geopolitical/us-special-ops-floating-base-spotted-cuba-communists-havana-terrified-trumps-next-move"
     ],
     [
-      "Lawmakers urge Trump to approve federal backing for investment in Syria",
+      "The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards",
       0,
-      "The Hill",
-      "https://thehill.com/policy/international/6299830-shaheen-wilson-seek-syria-investment-support/"
+      "ZeroHedge",
+      "https://www.zerohedge.com/geopolitical/man-asteroid-named-after-him-says-ai-doomers-have-it-backwards"
     ],
     [
-      "’60 Minutes’ exposes Trump’s ties to Big Tobacco",
+      "Guess What Minneapolis Set Aside $400,000 For While It's Drowning In Red Ink",
       0,
-      "The Hill",
-      "https://thehill.com/opinion/lindseys-lens/6298176-trump-big-tobacco-donations/"
+      "ZeroHedge",
+      "https://www.zerohedge.com/political/guess-what-minneapolis-set-aside-400000-while-its-drowning-red-ink"
+    ],
+    [
+      "\"Essentially A Copy\": Cryptographer Says Claude Passed Off Her Work As Its Own",
+      0,
+      "ZeroHedge",
+      "https://www.zerohedge.com/ai/essentially-copy-cryptographer-says-claude-passed-her-work-its-own"
+    ],
+    [
+      "Bill Gates Wants Your Next Booster Already Inside You Before You Can Say No",
+      0,
+      "ZeroHedge",
+      "https://www.zerohedge.com/medical/bill-gates-wants-your-next-booster-already-inside-you-you-can-say-no"
     ],
     [
       "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\"",
@@ -5346,52 +5344,16 @@
       "https://www.zerohedge.com/markets/2026-20-crazy-market-stats-never-happened"
     ],
     [
-      "German Minister Says Investors Are Ready To Buy Control Of TikTok Europe",
+      "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
       0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/geopolitical/german-minister-says-investors-are-ready-buy-control-tiktok-europe"
-    ],
-    [
-      "Decay Of Great Britain: Milei Bets On Trump To Reclaim Oil-Rich Falklands From UK",
-      0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/geopolitical/decay-great-britain-milei-bets-trump-reclaim-oil-rich-falklands-uk"
-    ],
-    [
-      "Is Trump The Only Person Who Can Realistically Bring Peace To Ukraine?",
-      0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/geopolitical/trump-only-person-who-can-realistically-bring-peace-ukraine"
-    ],
-    [
-      "Epstein Had Rooms Ready For Andrew's Bodyguards, And Scotland Yard Has Asked Them What They Saw",
-      0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/political/epstein-had-rooms-ready-andrews-bodyguards-and-scotland-yard-has-asked-them-what-they-saw"
-    ],
-    [
-      "Britain Has A Knife Crime Problem. Naturally, The Government Is Coming For Your Silverware",
-      0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/political/britain-has-knife-crime-problem-naturally-government-coming-your-silverware"
-    ],
-    [
-      "CDC Tells Doctors Nationwide To Take Sexual Histories As Newer Monkeypox Strain Spreads",
-      0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/medical/cdc-tells-doctors-nationwide-take-sexual-histories-newer-monkeypox-strain-spreads"
+      "ReliefWeb",
+      "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026"
     ],
     [
       "South Sudan: Public Health Situation Analysis (PHSA) (22 December 2026)",
       0,
       "ReliefWeb",
       "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026"
-    ],
-    [
-      "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Novembre 2026)",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026"
     ],
     [
       "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
@@ -5448,34 +5410,106 @@
       "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026"
     ],
     [
-      "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026"
-    ],
-    [
-      "DR Congo: République démocratique du Congo - Nord-Kivu : Aperçu des mouvements de populations au 31 octobre 2026",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-apercu-des-mouvements-de-populations-au-31-octobre-2026"
-    ],
-    [
-      "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
+      "Akhilesh pitches for ‘Ahir PM’, day after Rahul’s ‘I don’t care’ remark",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms"
+      "https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms"
     ],
     [
-      "It’s official! Bharat Forge-led consortium confirms getting Rs 15k crore AMCA project",
+      "J&amp;K influencer held for fake blasphemy clip",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms"
+      "https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms"
+    ],
+    [
+      "NTA introduces lifetime registration for its exams",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms"
+    ],
+    [
+      "H-1B approvals and denial rates for Amazon, Google, TCS, Infosys, Tesla &amp; 20 others",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/technology/tech-news/approved-h-1b-visa-petitions-and-denial-rates-for-new-hirings-by-amazon-google-tcs-infosys-tesla-and-20-other-companies/articleshow/137041139.cms"
+    ],
+    [
+      "New Jersey woman used mother's $180k to buy home; court upholds order to sell",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms"
+    ],
+    [
+      "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms"
+    ],
+    [
+      "Rahul arrogance destroying INDIA bloc, says BJP",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/rahul-arrogance-destroying-india-bloc-says-bjp/articleshow/137049073.cms"
+    ],
+    [
+      "Dorset builders found 213 coins while extending farmhouse; 200 sell for £61,735",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/uk/a-dorset-homeowner-called-in-builders-to-extend-his-farmhouse-and-they-unearthed-a-pot-containing-213-historical-coins-22-years-later-as-he-prepared-to-move-house-200-of-them-sold-for-61735/articleshow/137039332.cms"
+    ],
+    [
+      "How Himalayan homes in Himachal and Ladakh stay warm without modern heating",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/life-style/people/before-modern-heating-families-in-indias-himalayan-regions-relied-on-clever-home-design-from-two-foot-thick-stone-and-timber-walls-in-himachal-to-sun-facing-rooms-in-ladakh-their-homes-helped-retain-warmth/articleshow/137008721.cms"
+    ],
+    [
+      "Federal judge blocks Mamdani’s plan to protect Uber, Amazon &amp; Instacart drivers",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms"
+    ],
+    [
+      "Psychology: Why some people set phone reminders for even the smallest tasks",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-set-reminders-for-even-small-everyday-tasks-may-be-using-their-phones-as-an-external-memory-system-rather-than-relying-on-their-brains/articleshow/137034248.cms"
+    ],
+    [
+      "Congress under pressure from own managers to snap NCP-SP ties",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/congress-under-pressure-from-own-managers-to-snap-ncp-sp-ties/articleshow/137049310.cms"
     ],
     [
       "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
       0,
       "TOI",
       "https://timesofindia.indiatimes.com/india/india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains-further-loading-suspended/articleshow/137048342.cms"
+    ],
+    [
+      "US doubles EB-1 green card processing time: What it means for Indians",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/us/us-doubles-eb-1-green-card-processing-time-why-indian-professionals-may-face-longer-waits/articleshow/137040768.cms"
+    ],
+    [
+      "NEET-PG merit-based entry on table amid 20k vacancies",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/neet-pg-merit-based-entry-on-table-amid-20k-vacancies/articleshow/137048911.cms"
+    ],
+    [
+      "JEE-M aspirants who opt out by Dec 28 will get 80% fee refund",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/jee-m-aspirants-who-opt-out-by-dec-28-will-get-80-fee-refund/articleshow/137048873.cms"
+    ],
+    [
+      "It’s official! Bharat Forge-led consortium confirms getting Rs 15k crore AMCA project",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms"
     ],
     [
       "'Sickos': Trump's Christmas message targets crime in US cities, illegal immigrants",
@@ -5490,16 +5524,10 @@
       "https://timesofindia.indiatimes.com/city/srinagar/major-fire-engulfs-16-houseboats-residential-sheds-in-srinagars-dal-lake-50-tourists-rescued/articleshow/137044504.cms"
     ],
     [
-      "H-1B approvals and denial rates for Amazon, Google, TCS, Infosys, Tesla &amp; 20 others",
+      "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/technology/tech-news/approved-h-1b-visa-petitions-and-denial-rates-for-new-hirings-by-amazon-google-tcs-infosys-tesla-and-20-other-companies/articleshow/137041139.cms"
-    ],
-    [
-      "Australian shop worker unfairly dismissed, but tribunal refuses compensation",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/australia/an-australian-shop-workers-shifts-fell-from-about-20-hours-a-week-to-three-or-four-and-then-to-none-a-tribunal-has-ruled-that-she-was-unfairly-dismissed-but-refused-to-award-her-a-single-dollar-in-compensation/articleshow/137038639.cms"
+      "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms"
     ],
     [
       "3 husbands, 3 weddings, eye on 4th: UP woman's 'marriage fraud' rocks Bhadohi",
@@ -5508,40 +5536,10 @@
       "https://timesofindia.indiatimes.com/city/varanasi/3-weddings-3-husbands-proposed-fourth-marriage-up-womans-marriage-fraud-rocks-bhadohi/articleshow/137033937.cms"
     ],
     [
-      "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms"
-    ],
-    [
       "US: Indian-origin woman kills brother, shoots sister and father in Kansas",
       0,
       "TOI",
       "https://timesofindia.indiatimes.com/world/us/nri-family-tragedy-21-year-old-indian-origin-woman-neha-thakur-shoots-brother-sister-and-father-in-kansas-apartment-brother-dies/articleshow/137040650.cms"
-    ],
-    [
-      "California teen used AI to flag 1.5m possible new space objects, wins $250k",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/us/meet-matteo-paz-california-teenager-who-used-ai-to-sift-through-200-billion-entries-of-nasa-data-and-flagged-1-5-million-potential-new-space-objects-his-discovery-won-him-a-250000-science-prize-and-took-him-to-mit/articleshow/137008536.cms"
-    ],
-    [
-      "Wisconsin eye doctor's butterfly habitat to become a 230-acre public preserve",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms"
-    ],
-    [
-      "Federal judge blocks Mamdani’s plan to protect Uber, Amazon &amp; Instacart drivers",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms"
-    ],
-    [
-      "Bradley Cooper asked Santa for a baton at 8; years later, he starred in Maestro",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/us/bradley-cooper-was-just-8-when-he-asked-santa-for-a-conductors-baton-after-watching-tom-and-jerry-years-later-the-boy-who-conducted-imaginary-orchestras-brought-legendary-maestro-leonard-bernstein-to-life-on-screen-in-maestro/articleshow/137003015.cms"
     ],
     [
       "Punjab polls: Congress releases first list of 51 candidates",
@@ -5628,12 +5626,6 @@
       "https://timesofindia.indiatimes.com/sports/cricket/news/india-likely-to-tour-bangladesh-bcb-president-hints-at-big-surprises-in-new-ftp/articleshow/137040000.cms"
     ],
     [
-      "US doubles EB-1 green card processing time: What it means for Indians",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/us/us-doubles-eb-1-green-card-processing-time-why-indian-professionals-may-face-longer-waits/articleshow/137040768.cms"
-    ],
-    [
       "Video of gutkha-stained snow in Gulmarg goes viral",
       0,
       "TOI",
@@ -5652,58 +5644,70 @@
       "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/has-been-in-and-out-for-a-long-time-mohammed-siraj-should-get-a-chance-in-last-t20i-against-sri-lanka-says-ajit-agarkar/articleshow/137037740.cms"
     ],
     [
-      "'Are you a sex worker?' Russian woman denied check-in at Ghaziabad hotel, FIR filed",
+      "'They've got one target': Dogs sniffing out toxic toads in tropical north",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/noida/hotel-staffs-are-you-a-sex-worker-question-to-russian-woman-ends-in-court-ordered-fir/articleshow/137026361.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172"
     ],
     [
-      "World Rapid and Blitz: Erigaisi’s time has come; what about Nihal, Praggnanandhaa?",
+      "Melbourne to Hobart yacht race cancelled due to dangerous weather",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642"
     ],
     [
-      "Odisha consumer panel slaps Rs 1.3 lakh liability on Swiggy over Rs 17.58 fee",
+      "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/bhubaneswar/a-rs-17-58-platform-fee-costs-swiggy-over-rs-1-3-lakh-as-odisha-consumer-commission-orders-rs-1-lakh-punitive-damages-rs-20000-compensation-and-rs-10000-legal-costs-over-inadequate-disclosure-of-mandatory-charges/articleshow/137041723.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"
     ],
     [
-      "Lucknow aspiring model found dead on apartment staircase",
+      "ACT's most popular girl's name appeared for the first time this year",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/lucknow/lucknow-aspiring-actor-found-dead-on-apartment-staircase-after-birthday-party-father-suspects-friends-role-in-death/articleshow/137038805.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756"
     ],
     [
-      "Waited 20 years for Gurgaon flat, couple gets Rs 26.96 lakh refund",
+      "What to know about the three-week closure of Brisbane's Story Bridge",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-couple-waited-20-years-for-a-flat-the-consumer-commission-has-ordered-ardee-infrastructure-to-refund-the-rs-26-96-lakh-paid-in-2004-with-18-interest-ruling-that-possession-without-clear-title-or-necessary-approvals-offers-no-real-relief/articleshow/137037701.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736"
     ],
     [
-      "'No one upset with anyone': Akhilesh on rift rumours with Rahul over 'gaddar' row",
+      "Late slip on advertising stickers costs Kings on Christmas Day",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/india/neither-am-i-upset-with-anyone-nor-would-he-be-akhilesh-on-speculation-over-rift-with-rahul-gandhi/articleshow/137038315.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584"
     ],
     [
-      "'Bid to eliminate Hindus': Bangladesh Human Rights Watch chief raises alarm",
+      "The year that showed Peter Malinauskas is no longer invincible",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/south-asia/bid-to-eliminate-hindus-bangladesh-human-rights-watch-chief-raises-alarm-over-attacks-on-minorities/articleshow/137036124.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128"
     ],
     [
-      "India built big in 2026: Mega projects that changed the country's infrastructure game",
+      "Drag queen's circus skills and Australian roots shine on global stage",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/india/india-builds-big-in-2026-mega-projects-that-changed-the-countrys-infrastructure-game/articleshow/137036025.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"
     ],
     [
-      "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+      "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+      0,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544"
+    ],
+    [
+      "Early shoppers trickle into Boxing Day sales after tough retail year",
       0,
       "ABC-AU",
       "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"
+    ],
+    [
+      "New Sydney-made device that will save lives globally tested half a world away",
+      0,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484"
     ],
     [
       "Why Australia's first NBA coach has mixed feelings about getting the gig",
@@ -5754,76 +5758,22 @@
       "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204"
     ],
     [
-      "A day of contrasts: how Australians marked Christmas across the country",
+      "A day of contrasts: How Australians marked Christmas across the country",
       0,
       "ABC-AU",
       "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556"
-    ],
-    [
-      "Electrolux e-commerce sites latest to be hacked by card-skimmers",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
-    ],
-    [
-      "Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642"
-    ],
-    [
-      "Man drowns at Phillip Island in Christmas Day tragedy",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948"
-    ],
-    [
-      "The US is tightening its grip on AI chips. Here's what it means",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"
-    ],
-    [
-      "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618"
-    ],
-    [
-      "Who will reign supreme in our Christmas quiz tournament?",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316"
-    ],
-    [
-      "Pope hopes 'peace of Christmas' will spread around the world",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606"
-    ],
-    [
-      "Five dead in Tasmanian boat accident as two more bodies found",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568"
-    ],
-    [
-      "Doumbe hands Jake Paul another devastating knockout loss",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616"
-    ],
-    [
-      "Cummins and Hazlewood return for Boxing Day Test",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772"
     ],
     [
       "Berlin ice swimmers take traditional Christmas Day dip in 3.5°C lake",
       0,
       "Euronews",
       "https://www.euronews.com/video/2026/12/25/berlin-ice-swimmers-take-traditional-christmas-day-dip-in-35c-lake"
+    ],
+    [
+      "Latest news bulletin | December 25th, 2026 – Evening",
+      0,
+      "Euronews",
+      "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-evening"
     ],
     [
       "King Charles III leads royal family at Sandringham Christmas service",
@@ -5848,12 +5798,6 @@
       0,
       "Euronews",
       "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace"
-    ],
-    [
-      "Latest news bulletin | December 25th, 2026 – Midday",
-      0,
-      "Euronews",
-      "https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-midday"
     ],
     [
       "Ukrainian families honour fallen soldiers in Lviv cemetery on Christmas Eve",
@@ -6024,16 +5968,16 @@
       "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
     ],
     [
-      "Business is booming in the year-round Christmas town",
-      0,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-    ],
-    [
       "12 anonymous executives predict the events that will shake up sports and media in 2027",
       0,
       "CNBC",
       "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+    ],
+    [
+      "Business is booming in the year-round Christmas town",
+      0,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
     ],
     [
       "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -6420,6 +6364,12 @@
       "https://www.dawn.com/news/2053615/secp-names-82-illegal-investment-schemes"
     ],
     [
+      "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’",
+      0,
+      "Japan Times",
+      "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/"
+    ],
+    [
       "Go Oiwa prepares to take reigns of ascendant Japan with strong pedigree of success",
       0,
       "Japan Times",
@@ -6568,12 +6518,6 @@
       0,
       "Japan Times",
       "https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/"
-    ],
-    [
-      "Bethlehem celebrates Christmas with hopes for brighter postwar future",
-      0,
-      "Japan Times",
-      "https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/"
     ],
     [
       "Kazakhstan’s Critical Raw Materials: Kazakh-owned, Chinese-built, but Where is the EU?",
@@ -7308,6 +7252,54 @@
       "https://reason.com/volokh/2026/12/22/our-amicus-brief-in-the-ninth-circuit-h-1b-visa-fee-case/"
     ],
     [
+      "Sahaja downs Shrivalli, makes the semifinals",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/sport/tennis/sahaja-downs-shrivalli-makes-the-semifinals/article71857590.ece"
+    ],
+    [
+      "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+    ],
+    [
+      "After Gukesh's title heartbreak, Indian stars eye redemption at World Rapid and Blitz",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/sport/after-gukeshs-title-heartbreak-indian-stars-eye-redemption-at-world-rapid-and-blitz/article71857448.ece"
+    ],
+    [
+      "Relegation-haunted Man United seek festive cheer",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/sport/football/relegation-haunted-man-united-seek-festive-cheer/article71857449.ece"
+    ],
+    [
+      "India, Nepal committed to taking ties to new heights: Modi",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+    ],
+    [
+      "The equity question in the U.K.’s carbon taxation",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece"
+    ],
+    [
+      "The road ahead for India along the LAC",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece"
+    ],
+    [
+      "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece"
+    ],
+    [
       "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
       0,
       "The Hindu",
@@ -7318,6 +7310,12 @@
       0,
       "The Hindu",
       "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece"
+    ],
+    [
+      "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece"
     ],
     [
       "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
@@ -7348,6 +7346,12 @@
       0,
       "The Hindu",
       "https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece"
+    ],
+    [
+      "Union MoS Rao Inderjit Singh says he is “tired” of being blamed for Gurugram problems",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/national/haryana/union-mos-rao-inderjit-singh-says-he-is-tired-of-being-blamed-for-gurugram-problems/article71856544.ece"
     ],
     [
       "Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan",
@@ -7458,12 +7462,6 @@
       "https://www.thehindu.com/opinion/letters/letters-to-the-editor-december-26-2026/article71857254.ece"
     ],
     [
-      "The equity question in the U.K.’s carbon taxation",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece"
-    ],
-    [
       "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
       0,
       "The Hindu",
@@ -7474,12 +7472,6 @@
       0,
       "The Hindu",
       "https://www.thehindu.com/news/national/ladakh/congress-faces-uphill-task-to-head-ladakh-hill-councils-after-13-nominations-by-l-g/article71856983.ece"
-    ],
-    [
-      "The road ahead for India along the LAC",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece"
     ],
     [
       "Adaptability the key in Shivang’s progress",
@@ -7572,52 +7564,22 @@
       "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece"
     ],
     [
-      "Watch: ‘For now, there is an alliance’: Akhilesh Yadav on SP-Congress ties",
+      "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
       0,
-      "The Hindu",
-      "https://www.thehindu.com/videos/shorts/watch-for-now-there-is-an-alliance-akhilesh-yadav-on-sp-congress-ties/article71857331.ece"
+      "Jerusalem Post",
+      "https://www.jpost.com/middle-east/article-919379"
     ],
     [
-      "Senior advocate alleges ₹50 lakh settlement attempt by Upparpet police personnel; Home Minister orders inquiry",
+      "Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report",
       0,
-      "The Hindu",
-      "https://www.thehindu.com/news/national/karnataka/senior-advocate-alleges-50-lakh-settlement-attempt-by-upparpet-police-personnel-home-minister-orders-inquiry/article71856041.ece"
+      "Jerusalem Post",
+      "https://www.jpost.com/israel-news/article-919374"
     ],
     [
-      "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
+      "Police chief Levi not opposed to spokesperson's removal, will work to find replacement - report",
       0,
-      "The Hindu",
-      "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece"
-    ],
-    [
-      "Who made Hinduism vegetarian? |  Column by Devdutt Pattanaik",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/videos/who-made-hinduism-vegetarian-column-by-devdutt-pattanaik/article71857194.ece"
-    ],
-    [
-      "Watch: Amit Shah announces CRPF Group Centre in Neemuch to be named after Ahom warrior Lachit Borphukan",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/videos/shorts/watch-amit-shah-announces-crpf-group-centre-in-neemuch-to-be-named-after-ahom-warrior-lachit-borphukan/article71857314.ece"
-    ],
-    [
-      "Visakhapatnam Police inspects 142 lodges in special enforcement drive",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-police-inspects-142-lodges-in-special-enforcement-drive/article71856490.ece"
-    ],
-    [
-      "Ebola cases in rebel-held Congo exceed official figures, documents show",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece"
-    ],
-    [
-      "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece"
+      "Jerusalem Post",
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919380"
     ],
     [
       "A safe haven in Central America: Inside Panama City's thriving Jewish community",
@@ -7626,28 +7588,16 @@
       "https://www.jpost.com/diaspora/article-919286"
     ],
     [
-      "Removing the native from the Nativity: How Jesus became a Palestinian political symbol - opinion",
+      "Speed dating with the past to determine our future - opinion",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/opinion/article-919111"
+      "https://www.jpost.com/opinion/article-919256"
     ],
     [
-      "How Jewish songwriters reshaped Christmas in America without celebrating it - opinion",
+      "We're losing the desire to read as TikTok and AI push us into a post-literate age - opinion",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/opinion/article-918871"
-    ],
-    [
-      "Trump and Eisenkot hit it off in Florida - but are they really on the same page?",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919306"
-    ],
-    [
-      "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/defense-news/article-919356"
+      "https://www.jpost.com/opinion/article-919244"
     ],
     [
       "No. 3: Gadi Eisenkot: Israel’s next prime minister?",
@@ -7674,22 +7624,16 @@
       "https://www.jpost.com/influencers-26/50jews-26/article-908123"
     ],
     [
-      "Former Mossad head Barnea shares details of Hezbollah pager operation, criticizes successor",
+      "IDF destroys five Hezbollah tunnel routes deep inside southern Lebanon security zone",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/article-919337"
+      "https://www.jpost.com/israel-news/defense-news/article-919356"
     ],
     [
-      "Matan Kahana is trying to bridge Israel's divides - and repair ties with US Democrats",
+      "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919310"
-    ],
-    [
-      "Eisenkot tells protesters to avoid 'racist riots,' announces NSC-led discussion on violence",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919361"
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
     ],
     [
       "COGAT rescues two Israeli women who entered Bethlehem to see Christmas celebrations",
@@ -7698,22 +7642,106 @@
       "https://www.jpost.com/israel-news/article-919369"
     ],
     [
-      "Silent night for 200,000 Americans as winter weather cuts power, snarls Christmas travel",
+      "How Jewish songwriters reshaped Christmas in America without celebrating it - opinion",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/environment-and-climate-change/article-919370"
+      "https://www.jpost.com/opinion/article-918871"
     ],
     [
-      "Tax Authority begins using AI to review tax returns, identify irregularities",
+      "Removing the native from the Nativity: How Jesus became a Palestinian political symbol - opinion",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/business-and-innovation/banking-and-finance/article-919364"
+      "https://www.jpost.com/opinion/article-919111"
     ],
     [
-      "Haredi MK Porush under pressure from family, Netanyahu as he weighs joining Eisenkot government",
+      "Democracy has spoken - Israel must now learn to live with the answer - opinion",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
+      "https://www.jpost.com/opinion/article-919137"
+    ],
+    [
+      "Is calling for a Jewish majority in Israel really an act of racism? - opinion",
+      0,
+      "Jerusalem Post",
+      "https://www.jpost.com/opinion/article-919238"
+    ],
+    [
+      "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+    ],
+    [
+      "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
+    ],
+    [
+      "Bears star gets carted off after Packers defender pulls leg late, social media erupts: 'Some dirty s—'",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/bears-star-carted-off-packers-defender-pulls-leg-late-social-media-erupts-dirty"
+    ],
+    [
+      "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/boston-celtics-dominate-miami-heat-christmas-day-showdown-eastern-conference-two-best-teams"
+    ],
+    [
+      "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome"
+    ],
+    [
+      "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/bears-give-fans-ultimate-christmas-present-playoff-berth-win-archrival-packers"
+    ],
+    [
+      "Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/entertainment/former-nickelodeon-star-quit-acting-do-drugs-freely-is-there-adult-anywhere"
+    ],
+    [
+      "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/serena-williams-ripped-shreds-social-media-sharing-plans-build-ai-agent"
+    ],
+    [
+      "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/san-antonio-spurs-push-nba-best-record-27-6-christmas-day-win-new-york-knicks"
+    ],
+    [
+      "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/entertainment/ex-rockette-crowned-miss-america-2027-faith-saved-injury-secret-eating-disorder-battle"
+    ],
+    [
+      "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/entertainment/king-charles-iii-urges-forgiveness-christmas-speech-divided-royal-family-spends-holidays"
+    ],
+    [
+      "BetMGM Christmas Day Odds Flash: Get the Best Odds All Day on NFL and NBA + $1500 Bonus With Code FOXNEWS",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-betting/betmgm-christmas-day-odds-flash-get-best-odds-all-day-nfl-nba-1500-bonus-code-foxnews"
+    ],
+    [
+      "Betr Promo Code FOXNEWS Rewards New Users With a 50% Deposit Match up to $100 + a Mystery Free Entry",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-rewards-new-users-50-deposit-match-up-100-mystery-free-entry"
     ],
     [
       "BetMGM Bonus Code FOXNEWS Covers Your Seahawks vs Rams Bet up to $1500 to Celebrate Christmas Day",
@@ -7732,12 +7760,6 @@
       0,
       "FOX News",
       "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-bills-broncos-christmas-day-game"
-    ],
-    [
-      "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Bills / Broncos",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-a-50-deposit-match-up-to-100-a-mystery-free-entry-ahead-of-bills-broncos"
     ],
     [
       "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
@@ -7770,82 +7792,22 @@
       "https://www.foxnews.com/outkick-sports/micah-parsons-hopes-ruin-bears-christmas-shows-dressed-like-grinch"
     ],
     [
-      "West Virginia man arrested after stealing semi-truck in Tennessee and overturning pickup, police say",
+      "West Virginia man arrested after stealing semitruck in Tennessee and flipping pickup, police say",
       0,
       "FOX News",
       "https://www.foxnews.com/us/west-virginia-man-arrested-stealing-semi-truck-tennessee-overturning-pickup-police-say"
-    ],
-    [
-      "‘It’s a Wonderful Life’ star says Jimmy Stewart would be shocked by Hollywood’s ‘loose morals’ today",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/entertainment/wonderful-life-star-says-jimmy-stewart-shocked-hollywoods-loose-morals-today"
-    ],
-    [
-      "Three NFL teams and NFL Players Association wish fans 'happy holidays,' leaving Christmas out of Christmas Day",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-sports/three-nfl-teams-nfl-players-association-wish-fans-happy-holiday-leaving-christmas-out-christmas-day"
-    ],
-    [
-      "Prince William, Kate Middleton 'relieved' as Harry and Meghan spend eighth Christmas apart from royals: expert",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/entertainment/prince-william-kate-middleton-relieved-harry-meghan-spend-eighth-christmas-apart-royals-expert"
-    ],
-    [
-      "James Carville says Marco Rubio has 'more skill than I thought' ahead of 2028 Republican race",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/media/james-carville-says-marco-rubio-more-skill-than-i-thought-ahead-2028-republican-race"
-    ],
-    [
-      "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
-    ],
-    [
-      "Social Security cuts state access after cyberattacks",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks"
-    ],
-    [
-      "Mark Wahlberg hopes ‘non-negotiable’ faith routine rubs off on his four kids",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/entertainment/mark-wahlberg-hopes-non-negotiable-faith-routine-rubs-off-his-four-kids"
-    ],
-    [
-      "Brock Purdy gives 49ers offensive linemen the gift of a fully stocked freezer for Christmas",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick/brock-purdy-gives-49ers-offensive-linemen-gift-fully-stocked-freezer-christmas"
-    ],
-    [
-      "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash on Christmas Day Ahead of Bears vs Packers",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-christmas-day-ahead-bears-vs-packers"
-    ],
-    [
-      "Zach Ertz denied franchise catch record in perhaps final career home game as Eagles fail to throw him a pass",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-sports/zach-ertz-denied-franchise-catch-record-perhaps-final-career-home-game-eagles-fail-throw-pass"
-    ],
-    [
-      "Meet the new generation of Mexico’s criminal underworld",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
     ],
     [
       "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5"
+    ],
+    [
+      "Meet the new generation of Mexico’s criminal underworld",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlA3SmJhTFZ0OHd1QlNMTEloT3hjN2FUWjU1ellpNjd1LUtnMHgtQkRNVVdiM19VUHpyb2ZNa2I3LV9sOXFQOXFwZDVXVkZBX2FTOFNtSFhBOGNpZW5TRm1UeExiRVF2WXNDMGpCMlN5aS1rNkx5Yl9YVkQ4ZFFDOVpUUktSeEo3d0cyR0t3?oc=5"
     ],
     [
       "UN peacekeepers are leaving Lebanon after nearly half a century. What happens next?",
@@ -7857,7 +7819,7 @@
       "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5"
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3M3R3VTVGZvLUdjOVRZOVFxVEpnWFhfa1hTOGFpX0l3enhKdjRJQmdLZGpSWEd0RWpDQkdMX0JILTVacDZvd3lvMmpENmh1emhydEM0U3NCM3lRTmR3R0dnenFDN0s5NGxWNjEzWHRHUjFHUG95aTJhUnF4SzZfUQ?oc=5"
     ],
     [
       "‘What the actual heck?’: US superstores surprise international visitors",
@@ -7884,22 +7846,22 @@
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LNjRmZ3FJRWwxd3c2Z3pVc1hPd1luTEdxaGFMcGtjcXdoWTJIVXBubTRILVZrVnlwUTlzUXNCNWZqTWQwRi1LTWpBUEV6dGdmenBFTkdELXNidUZpUDJwWGFZdU9fMk0?oc=5"
     ],
     [
+      "‘Home Alone 2’ will tug on the heartstrings a little more this year",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDNyaGlkdTEwN1F2S2lyZUFody1QZlM1VzZZd056d1VfNnd2RmRvRnpiTGphYWx1djdWeTNTR0xJdmhweWRDTDJOX2tkNnEwNEs3WmxkNGx5Nm5yc01FeENVNWhoTjBWQ29TZUp4X25TcnJGWUJhUGNhYlBnRVl3ZzJrb3lfTS00ZEFR?oc=5"
+    ],
+    [
       "Japan to boost support for US military bases by 50%",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5"
     ],
     [
-      "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church",
+      "Trump’s holiday favorites: Lee Greenwood, ‘Home Alone 2’ and, curiously, church | CNN Politics",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xY3UzakpGZ2tPc3kyeDItbjNxa3JyWllUczdTbldzYVcwN2dzdXJBcHpRU0xCNmZ2NTIxVm0xWVFVNTNUY0U4YTJuckhwWXUxN0tEU3ZzcXZMWk5sRVhzdTRReDB0aGZjdXl2THF3?oc=5"
-    ],
-    [
-      "How to incorporate more outdoor time into your daily routine — even during winter",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFjTFVSaW1Cak9wc3E0czcwS1dMOHROeXRHV21abTlIUk80SktrQVJDd3Z1QkxSWmxSODNhcWRUcGtLS193aDcybVhZdXdIQVNVT0RHVWJnV0lqMDJycUVWTXhZMFNVUDJQZ1FHYkE3SC1FRWVxdnk4UEdGZHlDUGlmUDVZUkpNb1V6YQ?oc=5"
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE94cWdqRDUwaFRoUlZNbFozd1h2bFlfTk01SkV5TGk1alhSREJhNHlQVWpOQ1hrYTdRNkMyLTNKOG9xM2ZKWml2QlhEcTlFeG5SNGF3S1FXOWJrY3hxWXJEUDloRWoxaWNtcUFFUGpBLUR0elk?oc=5"
     ],
     [
       "The British royal family arrives to attend church service at Sandringham estate Friday morning",
@@ -7908,16 +7870,28 @@
       "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3hERkkzT2R2c0VTbVNsVVJncEl0dHdnckl3MVNMNzIxd3B2U2NtcktGNi14bHVSZ1RLN3NMajB6QVhnbTF3bmZIa05Od2Frc1BscU9IaGxWSTQwMTktSlpTOEFfTXdNMFVOQ0ZnU2VfNWdDNjRkVWQ0QXVRYklCM256ekswSWdTdi1haWhTWGZ3NGJjRXNUOWRCMGxIV05KbkJkX1ktMVFpUlU?oc=5"
     ],
     [
-      "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
+      "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRVRYYldDTjQ5OURKTGkzUmx5dThiYnZydmt3LU1UQVNTUVRYNDFkZnpTTkh0TjdKWjJZcUd5M3BZRUloMGtyQ3V1MXl3WlF1YjN5b21KTlR4Vl82SVJNS0hFWHhnWm5xSEZQQ09zNzVUX19FNi1uWGZQRUowZG8?oc=5"
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE93TnNzcFlDb1M5LWQ1al9yTThGZU92dUFBeDlubGxwemd5Wm1oTktEMUpGeHZhWjV4c004T2tfOFpfYUZUSjVXNi1TZ0VDYWtxV0E1Y3FCVXlsN2dkUEluUmF5bXFkWWdEcXlWQjR3?oc=5"
+    ],
+    [
+      "How to incorporate more outdoor time into your daily routine — even during winter",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVFjTFVSaW1Cak9wc3E0czcwS1dMOHROeXRHV21abTlIUk80SktrQVJDd3Z1QkxSWmxSODNhcWRUcGtLS193aDcybVhZdXdIQVNVT0RHVWJnV0lqMDJycUVWTXhZMFNVUDJQZ1FHYkE3SC1FRWVxdnk4UEdGZHlDUGlmUDVZUkpNb1V6YQ?oc=5"
     ],
     [
       "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sRU50YTNSeEtoZThqWjJNY28yN0JyRVJLLUs1UWVZYmtMYlYtU3pGVXBKRE1vM2pOQ3NsZGhSRzlKYUhuWlJQZWtDWkt1bVlUVTBvQjRNb0JTQnJEcGlHY1l3QmtvNmIzN3hicVNhQzRvRUU?oc=5"
+    ],
+    [
+      "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRVRYYldDTjQ5OURKTGkzUmx5dThiYnZydmt3LU1UQVNTUVRYNDFkZnpTTkh0TjdKWjJZcUd5M3BZRUloMGtyQ3V1MXl3WlF1YjN5b21KTlR4Vl82SVJNS0hFWHhnWm5xSEZQQ09zNzVUX19FNi1uWGZQRUowZG8?oc=5"
     ],
     [
       "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
@@ -7932,16 +7906,22 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUwREFhNVQ4T29reEd4a2V0dkxERDVzcldCSnlLMWtzU2lNVXNINWw4UlcwVlREMXdRbEpLOV85ZHlQamRlSFdJaVhHc3NtWnJQSWdraTVUeXBfVTdEQW5wRlJ2YTd1QWxYSWtQb05ac2wtcFdmeXNRRklNUmJnZ3hINTlqVHZ6LTlGc2VobXEyaHFmXzZVeVNR?oc=5"
     ],
     [
-      "Brief truce provides welcome respite for Ukrainians, despite some breaches",
+      "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2OWktTklMNWhZY2ZrTVdwTERLS2xjR0lLSFhtcHJGendDVjg3eG4yZnpmem5RWlRqbnJwZXlIdTl4d3hvYWlGVVd5TmF5Tm5JMjQzbG8wTWdHcXdRSkNfNHUzSERvOTBDaE5Za1VselFHS0RFUFNGc001VkU?oc=5"
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DenJrTG5qMk5rRC1pU1M5TFB3RjhtbEFPbWUwZ0kzMHJlcW5fOExKaXBlT3p1VllnUE9tSWdjUi1lTm1kM2gwNVFJTTBTLUs0TkN4eWRPVEVxalFGVngwaDE5cHpoY3dvcnpiVnpvLW90SkhMd3c?oc=5"
     ],
     [
       "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5"
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNllGempPZG1NU0pUeHBlM3J1LW5NcEtPa2tLVjFsQjlyZVRYOEU3YTdzaFRLdVVCMGpLTjk4U3RCMF9pMnVoeTRXX3FxbE9xcDZkQXJUVDM5Y1h4TkJmUHVMYnR2Q25nTlVjNURJMkN6TnN5b0d0azNkU2h1eThBWGF2WmU?oc=5"
+    ],
+    [
+      "Brief truce provides welcome respite for Ukrainians, despite some breaches",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2OWktTklMNWhZY2ZrTVdwTERLS2xjR0lLSFhtcHJGendDVjg3eG4yZnpmem5RWlRqbnJwZXlIdTl4d3hvYWlGVVd5TmF5Tm5JMjQzbG8wTWdHcXdRSkNfNHUzSERvOTBDaE5Za1VselFHS0RFUFNGc001VkU?oc=5"
     ],
     [
       "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
@@ -7950,16 +7930,16 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Sy1XSmlaVEhndkl1OEJIcElsTnh2U0FjWnRuVzBIYkNLSE9NTl9ySFotNGt5SnE0WUxKS1lmWmNzWDYtenNVS3ZCbjVxUVYtak1acDJNa0RwOGp6eHlFRkt4MkZwbEFNS3FCa21hbFIwRERpU1hGQ1NB?oc=5"
     ],
     [
-      "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0dlFDM0pHbDAyZjYwNDAyZEJ1ZUJPd1NqNzR6X1h4SEJBTkJnQUthYWlQMkczNWRhV3JHdlZNYUZBN01Sdm80VXNOeDlsbGY4VkMwQUFxNnlVOW1ENjVjX2RFeWFjSXNtTUtJZHR5dU55NDhGV3lLX3dB?oc=5"
-    ],
-    [
       "How traveling by plane will change in 2027",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tSm5tbE9jRmZfRS1fZjBpUzBlTWJleHRrZEE4Q2JfNkdoMC16QlpadWRsZEVyWnRCY2NzMnhTZW0xdzBSc01Kbmc4V3VCWkgwYlJUblA2T1hDMkozVF90aURIN2JJWHRzTy1Da1hhQkZ6QWpRekVnWGNGWQ?oc=5"
+    ],
+    [
+      "RFK Jr.’s calendar offers a glimpse into his first 16 months as health secretary",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0dlFDM0pHbDAyZjYwNDAyZEJ1ZUJPd1NqNzR6X1h4SEJBTkJnQUthYWlQMkczNWRhV3JHdlZNYUZBN01Sdm80VXNOeDlsbGY4VkMwQUFxNnlVOW1ENjVjX2RFeWFjSXNtTUtJZHR5dU55NDhGV3lLX3dB?oc=5"
     ],
     [
       "A new restriction on international athletes is sending shock waves through college sports. Its effects could crush some teams",
@@ -7968,10 +7948,10 @@
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FbURfN3ZvRWxNTVlEdG0xRUdiNkN6aE5VUzFXN2pzNmhwTk90VjNWQkx1QUswRGtjLV96aWZ1OUJTaUpzTmdoQVJWNW9qNTZ0czVuWmFkTEVYZjA1dXoxSUJxZkRwaVUzRHJUWF9nZlFEdlFkbXh6Q3NJc3RZUVE?oc=5"
     ],
     [
-      "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+      "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5"
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ?oc=5"
     ],
     [
       "Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure",
@@ -7980,10 +7960,22 @@
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xOEhWQmNRcHJQRXVfX1BIYm1XOEVFUVlkNUtqbjI1cUw2R1diWXczdU1rc2dwODB2TUJubllNcDUyUlA3cUtoT2ZSVHFKeTVvam4xM19NX0JtNGhycnV0cEtKNzhqVzlHUTlrMVJleDF5Q1N2V3NVSWtYSHM?oc=5"
     ],
     [
-      "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+      "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUx3NDM4Y3dMV2YtZ1RzRUhrZGl1M0FyUlhwNl9PQUYzWlA5aFFZMFU1OUxfRHJGNmp4WEdOdWVpZEgzUkltdEVJTVZSeHlJMXU4Zk1yRTZKQlM4SnhqZENJRXJBV1JjVFNIWExTS1d5N0MxNVQyOVFybC1Pd0w3T05jWQ?oc=5"
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5"
+    ],
+    [
+      "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5"
+    ],
+    [
+      "London’s new live facial recognition cameras blur the lines between security and privacy",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5"
     ],
     [
       "‘Emily in Paris’ is dead. Long live ‘Emily in Paris’",
@@ -7992,16 +7984,10 @@
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IS2hLMXFtblcyQ3FzSnJVNDN2Z2ZRaU5tNmRlZmJHWEF4alg2alVKSmVzQUdEeWh5Y1h5TjJVbWtPLU9wNzlWcklSaG5jUWFPbjd0SjdGazUyVjhXWkNIVXBIWWxzSGNOUkMwVVVtaENRZFJ6M3RZQm50SEw?oc=5"
     ],
     [
-      "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+      "Voyager 1 is sending science data again, thanks to a 45-year-old fix",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5"
-    ],
-    [
-      "London’s new live facial recognition cameras blur the lines between security and privacy",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5"
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE44MTBiM2Z4ei14eGNjdnZVRUVjMW9ldUFxanllZ2VwUmoxWC1rLU44QktBcFFCcFpjN1l6a2FMZTVBSXZ2cVBTUHRFUERsOUNOSmc3WUF1Q1ZodkhTSVM4RkxXTWt4Mmx2Slg2WGZ4WWx4alZBcDlhTF92aGxGUQ?oc=5"
     ],
     [
       "Meet the ‘exclusive senior adviser’ behind Melania Trump’s second-term rebrand",
@@ -8028,16 +8014,16 @@
       "https://news.google.com/rss/articles/CBMieEFVX3lxTE5reGxxdzA0cUhjcFVTREdtR1hlbHhybFlxNVppNXIxMHlQMGd3WXFJMGVDUUZwaEt2aG9MZ2dLX2lCRE94dWx0SFJya3Z5WGRmZkZMNW5tZEluS2VFVHJ0T2h4Y29iLThtend5eVROT3hvR0tjcDJMMg?oc=5"
     ],
     [
-      "Is drinking warm water good for your health? Here’s what experts want you to know",
+      "Cubans face anxious Christmas amid escalating US pressure",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeGk4UE5HQ1hBNEVqaFFoeGJFN2pwRmxEVlFFaFpkeUxvMmwwUEpCX0J2b0hid0NiUWVrTHV0cUVRb19mZFJCZGlLUE9rbXZDYk8wUjV6YnpRSkRTbG00Q1hEbjk2TVFsVDkzREd6UjY5VmtLWGtQRFlmTQ?oc=5"
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUZySWlSY0Nmemt0OVZMUW84R1VrQXQwWXNoaGl5eGhmV2FDQUJXalhoUkN3d1h6NS1RUkRDZVlaN3ZIOUI1WjBVekVCQVVpb2hZNmlmaG5wS29fTlh5bF9yNERjcUdOUWtWVXFoVGxpQmRwM19xdXgyai1hWGh4S2dOMjhwa3RYaDNZalJMMWk3cWRSZmRnQnB5dE5OQTcwWkRtYQ?oc=5"
     ],
     [
-      "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
+      "Trump says he doesn’t know if admin ‘will be able’ to sell Red Cross HQ after deal sparks blowback",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5"
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5"
     ],
     [
       "AI is altering human-made designs — and it’s making people mad",
@@ -8046,16 +8032,16 @@
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5"
     ],
     [
+      "Is drinking warm water good for your health? Here’s what experts want you to know",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DeGk4UE5HQ1hBNEVqaFFoeGJFN2pwRmxEVlFFaFpkeUxvMmwwUEpCX0J2b0hid0NiUWVrTHV0cUVRb19mZFJCZGlLUE9rbXZDYk8wUjV6YnpRSkRTbG00Q1hEbjk2TVFsVDkzREd6UjY5VmtLWGtQRFlmTQ?oc=5"
+    ],
+    [
       "Six Flags failed to notify regulators of severe injuries linked to world-famous roller coaster",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5"
-    ],
-    [
-      "Tracking the winter storm impacting holiday travel across the US",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5"
     ],
     [
       "AI is trying to teach our kids about sex — and it’s terrifying",
@@ -8064,10 +8050,10 @@
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmxNSXF2c1IyV2xzRWg1OVJCRUg2RnpqMkUzZTVLanVQZ1ZKRjhWZFNpd2xVVG5lQkN3a0VKQk4zeWoyQkhxR2dRMnhGQ3VJOGtuRERKUmNUOFFRZkNUUzhsUVVaWmxnWTN6SUZYT01kc0xIby1jVXMwMDV4MUZ4S1BmeVVjT0U?oc=5"
     ],
     [
-      "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
+      "AI can now help you shop for the most difficult person on your list",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMmNEbWdyNzh6RWZZMFBkbVVmRUQ4cnZIeG8ySmhoSTNuRkVJLXRHM25qQTRWMklEMTJrc2NFTHVCaDk0NFMyOThEanZ0RUZUYnpaZUdMT01OUU5uaDJRdUctYzhZMWZoMFJiUGdqNE9MR3dTX0JkUk43M0ZydlpUVVhMQQ?oc=5"
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHlCbFI3S2dnZkF0c215REYtWlc1MElJaDNZYnNBcFVMZDZSc3ZpenNXZ3dUWExEVVU1eDRUaFBzMDA0b2o1Yk9IQ1UzTXN4Q2ljcVhRbWhCQ0lBLWx2V2kydFJFMGJacndnQWoyTGN2WERfbHNpT3JtUF8xemp0VzlBem9DV09xZzlFdXRZVGpDcE1J?oc=5"
     ],
     [
       "US military conducting training near Cuba, Southern Command says",
@@ -8082,16 +8068,10 @@
       "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5"
     ],
     [
-      "‘Looksmaxxing’ streamer known as Clavicular pleads not guilty to rape of 17-year-old",
+      "Tracking the winter storm impacting holiday travel across the US",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRU5ZVUhYckJmZGRqTjctSUsyZjRZS19MRV8yalVOQlB0eWVGczdIN05laDZjdHFnZEFyNVh0eGk5ajBZUzFORUJMYjRMMzlMWGxsaS1aQmMzYTFtX3hFanU3cDQtNXlTVHdZVWJEV21hWFp2SVJ4d1I2OGg5cDNGQQ?oc=5"
-    ],
-    [
-      "Can you trust those viral ChatGPT videos?",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5"
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeW5FSGtMc2Z0emhRZkQ0RkNkMmNya1pad0VUdjFWdWpFSmI4RVliQ0VFeTJFSktKQV9rWjdfQUlKZ0M0WWRrODB3ODBqSllpVEt2RWtQRFhMbEs1TjJIdWZfSnJ5M1YyZ0R4ZEdfNDNDS0tkMGVIT210elFwVjU3VE5aZjM?oc=5"
     ],
     [
       "Trump made it easier for staffers to cash in as lobbyists in second term",
@@ -8100,28 +8080,22 @@
       "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVVQX2V2Rmo3a1ctRXRxSWRXTklVYW5lOXM0SUZsTUV4T19tZzJ4eXZqSXU3aEFHYWtsVHRLYllqdnJZQnhNTHZwaWhSNHBDUnpSUHZadVNLQXlDclExU1h3QW81MkF0S0JnS0laT1NNN1ctZS1pZWdlQk1vT0dZYWhmSHUtaHV3LVJZTA?oc=5"
     ],
     [
-      "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5"
-    ],
-    [
       "These are the places you can’t visit in 2027",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSdmU5cmE5eFdNVERUVnBWR2FTVmw5TkR4M3FRVklucVFXMVRreGpDT1o5RjNONjVDUVh4Z0hEVmE3U0ZKWUo2Q25nbmN3NnhPRVFSS1VkN1A4cVBkNEFERVdXUV82cmthM3c?oc=5"
     ],
     [
-      "FBI workers rush to redact troves of documents headed to Congress",
+      "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rTENvWlhWZEpQVzlXd1hQUWxNa0h5ZENJQkRXdGFyOUdNSHBDSE1WaDdRS0xKMjMyZkZjTl9VcllCNTBUOUp6OGZhRUhqdGgzQVo3b3U1SjJOYUJlX09NLXFnZ2lGOUU1Yk5sUV8zM1RvTWxtTFB3eFVEeHplT0E?oc=5"
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMmNEbWdyNzh6RWZZMFBkbVVmRUQ4cnZIeG8ySmhoSTNuRkVJLXRHM25qQTRWMklEMTJrc2NFTHVCaDk0NFMyOThEanZ0RUZUYnpaZUdMT01OUU5uaDJRdUctYzhZMWZoMFJiUGdqNE9MR3dTX0JkUk43M0ZydlpUVVhMQQ?oc=5"
     ],
     [
-      "US finalizes policy easing curbs on compounding of unapproved peptides",
+      "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RM0ltNFljLVg1eHE2X19ocV9mMGNOWEwzTlFSc3QtbzJweVYxeER4ZEotaWNNV0RaQXRJZFdZbWZCakwzWWZoZV9UZkFVMER6dlYzM3hoTFRrVWdraS1adXlTR2xZVjE2eVBHd0g2U291cmpV?oc=5"
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pN3RydFZvbXljbG8xZlRDT2tUUW1GQzduTWFEbzU0X0NLOFEwWEFPQm1qTjJhWHN1RkRSQy14N2R4V2N2aVM3RnF0am9XVDNFTk5YSXloTFBvcnU2cW44UEduMW5MZmZRQ3VldjctQWNIUVh2TWZ3b2dn?oc=5"
     ],
     [
       "In Puerto Rico’s dry southwest, a $2 billion resort plan fuels a fight over water",
@@ -8130,16 +8104,16 @@
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd3ZkNTYTdGVXFqVXJ2OFlveHVnRjcxUUxkc0czYl9jRGhVa0pKYmpPQ3VJdjZ2eFhlVFlYY3czVFZXVGlrSHhPSzk5VERGWnNCTXFPNlloR25QeWRjMU1qeXEyX01GcjBCTHZDeXdwQktQWi1Yckp3c1JCMGdLLWhHc0hEdw?oc=5"
     ],
     [
-      "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
+      "From comfy flats to stylish sneakers, here are our editors’ 22 most-worn shoes of 2026",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkhHamhOLWJxTDVGVDFLUUdUV19ETWlEYl9oc1pUQ3RnTTZZM1dmRVVTT2c2ZWdXdmhGSEd1OWd3R0pZTzQ2U1dzU014bjlET1RCMjA0VmZtX3pZWnVncDNjamc1OFF5bDBYYjd2aTVhOWE5VWJDYTZlNVplTGpBQlROMHQ?oc=5"
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRCWm5TLXZlOGt6UzRPVGhtS1F2QXhMS05wNF9tOW0xa2p1alpLLTg4c2xSaS1uTUdaNjZnM3JUSkFiWFFjZ2tSUmpVaF9DUjdvMmdSOUJmSGlCeWZGaFVJOVJPem0zeTBzVGR4d1JmTF9jdkZxNjRMYUluMXlZX3NMQko?oc=5"
     ],
     [
-      "Voyager 1 comes back to life thanks to a 45-year-old fix",
+      "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YckdnSFhUNGZsYl9Pam9US0t2V0M3R1gwc0NWNTdlVnBEX2xsdGxVTjRubnJGSC11OE9QX2ZsSXA0LU5UWmpOc3V1WnE1eVl4WUY2Zm9DY3l3blYzSUJvak5kRXZIakFFUDFqNl9tNERKc0FGcE13cA?oc=5"
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HN1BEanM3MnFLRGlsSWRvSXZPRUVYQ3RCVVJMR0c2WHozMHdBSTNNakQwOFI2SzhuSVlMVGRLbzczNy1GVXlCMHRmNi1ieExYVFRPcDRieUxwM1drTE5neTQxdFpNVUNEZklPc3cybEJGdFE4MDI2SWNR?oc=5"
     ],
     [
       "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
@@ -8148,10 +8122,28 @@
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
     ],
     [
-      "Benihana is betting people want its food — without the show",
+      "FBI workers rush to redact troves of documents headed to Congress",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWGZpbnlTUlB0Nk1mdGV2c0swV1lSUUJwX0ZTaklsYnBRTVBWbWtNZGoySTUyYW4xQ0FiSjZDQzFNbHg5S0xWb1hjWjRYMjlmckdKdm5ZbUozS2NDYXdnaDRsMUNOc0Y0TkFnNzRmZUZzdUtPZjFWS2xlQnZ5bVBuU3BUUW0?oc=5"
+    ],
+    [
+      "Benihana is betting people want its food — without the show | CNN Business",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5"
+    ],
+    [
+      "US finalizes policy easing curbs on compounding of unapproved peptides",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RM0ltNFljLVg1eHE2X19ocV9mMGNOWEwzTlFSc3QtbzJweVYxeER4ZEotaWNNV0RaQXRJZFdZbWZCakwzWWZoZV9UZkFVMER6dlYzM3hoTFRrVWdraS1adXlTR2xZVjE2eVBHd0g2U291cmpV?oc=5"
+    ],
+    [
+      "UN names caretaker secretary-general after failing to agree on permanent leader for first time",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXU1cEt1TmlEeGl0Y2NWZnpDLXJyTkJKUVd2bUR2eTVtRDlkQjFoOHI3dzAtTVZWa1EyTXJjY1M3anUtVURPTWN0cGU2Z0o3OHllemY5Z05HR0lEQ1R5TEE4VDIxQ1NSLU44dXI0S1JZam5TeHl5YklTOHdZaG9vMHV4LTd6QWFNdmc?oc=5"
     ],
     [
       "She stopped at a gas station for a slushie. Months later, she adopted the cashier’s baby",
@@ -8160,22 +8152,10 @@
       "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QU24xNXM2bFVEZ284WmtkMjlLNVVvMWNMaDRIb3huLUJ2UU5LbS1IX1BrU25WNVZSamIwV2pacGhYNGU0YjcwMFZ1Z3lEY0RzQTNiLU9Sc3IxR3ZKSE8yRE9xRTdtV1pRVkF6Rms2QQ?oc=5"
     ],
     [
-      "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+      "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMickFVX3lxTE1LVFBjSk9kUHo3MUk3YmRJdGxJMzRpSXQ1Z3M0OUNjY2oyQWU2MldOYklOamVFVjRSY2ZMdzBqdDFsU1RwTjJoTUQ0amJNdnEtTTgtOEF6UTVhS0Q2LUE0NzlMdVNoNEVXejZQWGM5RWhVZw?oc=5"
-    ],
-    [
-      "As Trump considers military intervention, the rocky US-Cuba relationship comes into focus",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc21SQWNPT0xIaEJSYS1kMEJmZDZsQnpmcDNkaG4xa0NkT0JkeXZzSGxCNV9IbDd1WjVUTDYxRFpJdUs1UGEzWlpQYkRJZ2c2SkxuNE95OE1lWnB5Y0E4Z3llaTZSanNkc19SZ3lKV2hsdllaR3JSNDk1QlF0OWo0NGg0T2NCRzc1amVLanpBekNsTjgzeF82Nw?oc=5"
-    ],
-    [
-      "‘Is this even a real company?’: The little-known shippers behind your late packages and mysterious notifications | CNN Business",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5"
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5"
     ],
     [
       "Vance faces boos at divided gathering of young conservatives",
@@ -8184,22 +8164,16 @@
       "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XamExMWFRbGphV2dLcjdidW9ON3A3b21BelIxVWNHVTN4OGFSWG03NDhtWEx6YU1XRE5RTVhDTkMzbnFvZUs4ZnRTWTlLLUhhTlU3MWxJS3lKZjBFZ2RjRDdLa0pocmdfSUxxQXh3SnNoRmlKcVhjN3JtYVBnX2c?oc=5"
     ],
     [
-      "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+      "‘Is this even a real company?’: The little-known shippers behind your late packages",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5"
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5"
     ],
     [
-      "Why this corner of the Indian Ocean is worth protecting",
+      "Meet the Seoul ‘doctor’ saving childhood toys",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnpBZWk1QW9TN05iU3RYNDhvUGN3eGktekZCVXdidFdvVzllWkhuUzNIVXprdndIc2N2bHdndUlBQUFkZkdHQ21FTDd5a0NLY2VXNTRYTmw1RVExMjJPZ2s3TUVUTE84Y2dUdXJrZnBzd1M5UmwtTnZYVVU1Z1RvaFpB?oc=5"
-    ],
-    [
-      "Palestinians celebrate Christmas in Bethlehem",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGRqLUYwRUJfcHp3Y0JqYUxmZE8zVUp4QXBiRm9RRzZwQ1BVWGpDV3Vic1phNlVmaTR2SW1rekR4N1FfUWpyeUg1dzlCY2JmcVFPZ0VleUdDUTdPUFFaeVFaaXlLVVRyVnVoM2VOWWVhR1hKUGxUZll0MEpFNTVmZk5aLTlLM2ZvUmkzZ3hNYzZ4Mlphc3FwRGNqeE4?oc=5"
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmNjcEFGeHFfMmFxX2w5cFV2aGl2TjdncUNrUEREWVNHdVdXbkxGZDRWc2pjaG5CZTlUSlVvQUlDZktabjlOT2tCa05pdGJFNlRmb0pmcjIxeDh1eGgteWR2ZkVQQ1VGdEJYOTZoVmFuU0ZqSUlZVXBPVUgxTTJYVUZXbFhGdTJDay1TUnJ4UWhuNjhYVk1jWGdpOVdLMVE?oc=5"
     ],
     [
       "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
@@ -8208,10 +8182,40 @@
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TeUkwZ29WeFVPMXBjajlSdVdMcDc1R2wySmxqeGI2aWRZcURxR3dLWVdGZjRSTUFrZnNyNUVxS1JxMTdWc2RnbVlwcmd6cVZKU2tvM0RXUUd0alR2UVB3dnFLRzhVMVdOcWctdTVJX1AtOW96dW9HM3ZTRQ?oc=5"
     ],
     [
-      "Kyiv opera plays on after drone kills its bassist",
+      "Can you trust those viral ChatGPT videos?",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFRiSnNSOW1NR094clEzUHV1MDFCT1dJTHFaZ1lhd1FVdVBVWWxPWGg2ZEhaZmMwUDRaUGo5dXVCY2dCWkp1aUh2SGhCeUZScWF1c00tVjd6VWdHcVBvdFZaX3RTZUl5ZVI0SlpLel90Y3dyU1VlQ0F6SFY1czJSNnY1azQwMWR2UlA5VjhoOVFrNTdtZm1CX01RUTlfZThk?oc=5"
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zMVJPTWNmaE1NcG1NU0hhRjk1WkNidUx4VlRWTzYtNVRlZENPblNYRnlrVzFKc0RZMWpnWExkMHJ1bTZQWV9udmxJLVd2dkV3LThUbWFsUXVtYkdPdkhUZDQ3V2tMamxtYmdoR3JyWmxtMHM4TjVsV3RSRQ?oc=5"
+    ],
+    [
+      "As Trump considers military intervention, the rocky US-Cuba relationship comes into focus",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc21SQWNPT0xIaEJSYS1kMEJmZDZsQnpmcDNkaG4xa0NkT0JkeXZzSGxCNV9IbDd1WjVUTDYxRFpJdUs1UGEzWlpQYkRJZ2c2SkxuNE95OE1lWnB5Y0E4Z3llaTZSanNkc19SZ3lKV2hsdllaR3JSNDk1QlF0OWo0NGg0T2NCRzc1amVLanpBekNsTjgzeF82Nw?oc=5"
+    ],
+    [
+      "Palestinians celebrate Christmas in Bethlehem",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGRqLUYwRUJfcHp3Y0JqYUxmZE8zVUp4QXBiRm9RRzZwQ1BVWGpDV3Vic1phNlVmaTR2SW1rekR4N1FfUWpyeUg1dzlCY2JmcVFPZ0VleUdDUTdPUFFaeVFaaXlLVVRyVnVoM2VOWWVhR1hKUGxUZll0MEpFNTVmZk5aLTlLM2ZvUmkzZ3hNYzZ4Mlphc3FwRGNqeE4?oc=5"
+    ],
+    [
+      "Why this corner of the Indian Ocean is worth protecting",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnpBZWk1QW9TN05iU3RYNDhvUGN3eGktekZCVXdidFdvVzllWkhuUzNIVXprdndIc2N2bHdndUlBQUFkZkdHQ21FTDd5a0NLY2VXNTRYTmw1RVExMjJPZ2s3TUVUTE84Y2dUdXJrZnBzd1M5UmwtTnZYVVU1Z1RvaFpB?oc=5"
+    ],
+    [
+      "Trump, in heated call with AG Blanche and others, demanded answers for flailing probes into his foes",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnFxekZ6TGdhZUdtOE1rZnFadGktbGdMTmk5Rk5JbWFMc1dvR2gyeTFZcFdxRVdXUWZfSkNzN3lXQkxfaEkwZjlndkloMWU0NDR6WHdMOWJfTFZ1WXBDcGx3N243cWxLT3B6N1k0T3FoSzlmMjBGU2pVZWZSQnE2ajFRUGtRSnJWY1Rta1h3?oc=5"
+    ],
+    [
+      "Ohio governor urges reforms after review finds there were 13 reports alleging abuse of 16 siblings",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE1LVFBjSk9kUHo3MUk3YmRJdGxJMzRpSXQ1Z3M0OUNjY2oyQWU2MldOYklOamVFVjRSY2ZMdzBqdDFsU1RwTjJoTUQ0amJNdnEtTTgtOEF6UTVhS0Q2LUE0NzlMdVNoNEVXejZQWGM5RWhVZw?oc=5"
     ],
     [
       "How a ‘Corinthian virus’ came to Washington in Trump’s second term",
@@ -8220,16 +8224,16 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDQzN014NXpsS293RW9DSEFZclhnY2p2UFFjak5WYlI3Z1FETGdfSVdSemlxM2xIelVWU2hQSGZCX1hsU2FLMjNpN0o2blJHZnZWcFgwYjJyZndkMDFKWFZ2d2VrdVByS3JoX0ZrUHJyRDJkS1ozOWhIVlRkOWhGY2dVdjhyZGxURC15cFdKZkYyUQ?oc=5"
     ],
     [
-      "Few words, same agenda: How Eisenkot fared during his first meeting with Trump",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQankxdF9pd3F1OGNkU0ZiQjkzd1RkSHBaWUgwSlJfOFlNUklBVi1DUkJWckk4TDdoQUVUOGtHQ255NGpwNW9rNXlsTGZJcmljbDhqdHhpMjZlU25UcUFJZWJNcGdRdXFGWEZFU3NCUGdlVktTWWRlc0dacm9adDBBRFdQSlFNbGUzZk5LclVpclc?oc=5"
-    ],
-    [
       "MAGA’s sharpest legal tool is now in Democratic hands",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3dWMWR4NHEtb1VQNUdnTXYyZnZ6Mm9ta1ZWcGp2emxxWTl2bUxXejViUG5iX0Q5STJaNjhUSUQyaEFaNi1XNXRqMFVHRWp5U05TTm5fOEp4YnRjSEY5MTZ1MkptM0ppMm1nX016Y1JmMDl1MkVwUVIwSUo5d056UTVqSjM?oc=5"
+    ],
+    [
+      "Exclusive: One-on-one with Magic Johnson on giving back, Lakers, politics and more",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnlRZDZySVZXRnM3cGJSU3VYYUhwX0tQWWpkWnR1aHB3d2hxVVFoQlBVN3d0b2p4RGotNmJHbkFWd1VPVnZyU0pjaTk2ZDk4ajRZZnVWdURoa09nWTcxbzV4U0wzOXd5SDFucGhjLTlLSGR3V1F5R1BPZkROYjhMWEdKdjE?oc=5"
     ],
     [
       "Where UGA’s football uniforms end up after game day",
@@ -8238,10 +8242,10 @@
       "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWWlqZmpWaEVYeHJtcnRZdUdlbEk4OG9ieGZNdnRtR3plR05wTko2aFpKUUc3N1JtSHlqN2xELXVyY0p3LXVPaXltbkt3bkRpSnU5ek1MLXZjVy1PY2VRUmdRT2RqR09LU2k3cmhOb0dIdUJzY2x6N05VRHpVdHBnWF9B?oc=5"
     ],
     [
-      "Exclusive: One-on-one with Magic Johnson on giving back, Lakers, politics and more",
+      "What we know about alleged spy Alice Huang’s husband & the “brains” behind plot",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnlRZDZySVZXRnM3cGJSU3VYYUhwX0tQWWpkWnR1aHB3d2hxVVFoQlBVN3d0b2p4RGotNmJHbkFWd1VPVnZyU0pjaTk2ZDk4ajRZZnVWdURoa09nWTcxbzV4U0wzOXd5SDFucGhjLTlLSGR3V1F5R1BPZkROYjhMWEdKdjE?oc=5"
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTVyWG04WHI1dzdpdzZTaDhHd1diSUxiaE9aQXl4ZE51ckZDWEkwVzVMVUJla1huZENHQVBFblpKbVVXVXI0cUU5UWlVYmNCSVh6cHZfdFpzZ0JaRnl0VmFpTmdMdTE5RzVpck1yTWVDMDBteWlYMkx4TzQwZkVGbkM0T1RrRXRBMVV5cVhvdXpmRFFjZzhqVjcyU2UxWWFyanlj?oc=5"
     ],
     [
       "Legal questions surround sale of Red Cross HQ to Trump’s library foundation",
@@ -8254,18 +8258,6 @@
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVA1c1VIRGdqZi1iR0J0VDlabGVsakNIMnhKaDRjbFI5RDItTFk1emktSHBKenIxY3JSRWVHQVJ2dUpLWkQ4Slh1OXNleEhJWmF0MHFjY3I1SHVWSzJDWHBkaVhyWnZwU3JnSDh5VmRqakswb2hnVmxoY2ZmTEd6WkUyMzN2cDVzalFqZ2dwWkQ?oc=5"
-    ],
-    [
-      "Greece gets ready for its ‘Emily in Paris’ moment",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVUozZVZxeGl0cUJEeWtSRzMtYjRCb1VBSTdnZ1NLZ1NidUttOHVYbl9QSHNISndWOWx3ZlhZcWdaWEtRZUZkMjVWMmNNeWJyU0luTm9iUDRTeEc2SnV2OC0tNGNFZk5tN2tvRW9uV2VVY0l4S0o5YnR3WnBuX1k?oc=5"
-    ],
-    [
-      "What we know about alleged spy Alice Huang’s husband & the “brains” behind plot",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTVyWG04WHI1dzdpdzZTaDhHd1diSUxiaE9aQXl4ZE51ckZDWEkwVzVMVUJla1huZENHQVBFblpKbVVXVXI0cUU5UWlVYmNCSVh6cHZfdFpzZ0JaRnl0VmFpTmdMdTE5RzVpck1yTWVDMDBteWlYMkx4TzQwZkVGbkM0T1RrRXRBMVV5cVhvdXpmRFFjZzhqVjcyU2UxWWFyanlj?oc=5"
     ]
   ],
   "kev_history": [
@@ -11384,6 +11376,22 @@
   ],
   "gdelt_history": [
     {
+      "date": "2025-12-27",
+      "value": 10.884
+    },
+    {
+      "date": "2025-12-28",
+      "value": 12.484
+    },
+    {
+      "date": "2025-12-29",
+      "value": 11.256
+    },
+    {
+      "date": "2025-12-30",
+      "value": 10.286
+    },
+    {
       "date": "2025-12-31",
       "value": 9.475
     },
@@ -13539,7 +13547,7 @@
     },
     {
       "date": "2026-12-25",
-      "value": 5.7,
+      "value": 5.8,
       "markets": 8
     }
   ],
@@ -13745,6 +13753,12 @@
       "count": 0,
       "closest_ld": 22.8,
       "closest_name": "(2019 YZ3)"
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "closest_ld": 75.6,
+      "closest_name": "(2009 DT10)"
     }
   ],
   "fire_history": [
@@ -13815,8 +13829,8 @@
     },
     {
       "date": "2026-12-25",
-      "fires": 209,
-      "acres": 366209
+      "fires": 207,
+      "acres": 356548
     }
   ],
   "oil_history": [
@@ -16277,11 +16291,6 @@
   ],
   "curve_history": [
     {
-      "date": "2025-11-20",
-      "value": 0.55,
-      "inv": -0.55
-    },
-    {
       "date": "2025-11-21",
       "value": 0.55,
       "inv": -0.55
@@ -17686,7 +17695,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 180
+      "count": 160
     }
   ],
   "volcano_history": [
@@ -17763,11 +17772,11 @@
     "seconds": 85,
     "year": 2026
   },
-  "headline_score": 7.4,
-  "world_score": 26.4,
+  "headline_score": 7.3,
+  "world_score": 25.8,
   "blend": {
-    "headline": 7.4,
-    "world": 26.4,
+    "headline": 7.3,
+    "world": 25.8,
     "world_weight": 0.3,
     "indicators": 18,
     "parts": {
@@ -17776,7 +17785,7 @@
       "GDELT": 17.7,
       "quakes": 0.0,
       "GDACS": 0.0,
-      "odds": 5.7,
+      "odds": 5.8,
       "Kp": 37.0,
       "asteroids": 0.0,
       "wildfires": 4.5,
@@ -17786,7 +17795,7 @@
       "food": 50.0,
       "claims": 0.3,
       "yield_curve": 20.7,
-      "floods": 90.0,
+      "floods": 80.0,
       "volcanoes": 16.0,
       "temperature": 82.0
     }
