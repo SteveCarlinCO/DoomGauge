@@ -2749,45 +2749,43 @@
   },
   {
     "date": "2026-12-26",
-    "score": 14.3,
-    "verdict": "Mostly survivable.",
+    "score": 15.1,
+    "verdict": "Getting spicy.",
     "sources": {
       "NPR": 10.0,
       "BBC": 10.7,
-      "Al Jazeera": 24.0,
+      "Al Jazeera": 20.0,
       "CBS": 10.0,
-      "PBS": 20.0,
+      "PBS": 25.0,
       "ABC": 8.0,
-      "NBC": 12.0,
+      "NBC": 20.0,
       "Sky": 20.0,
       "DW": 9.4,
-      "France24": 20.8,
-      "Guardian": 17.8,
-      "The Hill": 3.0,
-      "ZeroHedge": 20.0,
-      "ReliefWeb": 0.0,
-      "TOI": 16.3,
-      "ABC-AU": 16.0,
+      "France24": 16.7,
+      "Guardian": 15.6,
+      "The Hill": 5.0,
+      "ZeroHedge": 32.0,
+      "TOI": 19.1,
+      "ABC-AU": 4.0,
       "Euronews": 12.0,
       "CNBC": 3.3,
       "ProPublica": 0.0,
       "Dawn": 10.7,
-      "Japan Times": 16.7,
+      "Japan Times": 20.0,
       "The Diplomat": 9.4,
       "Reason": 2.1,
-      "The Hindu": 8.3,
-      "Jerusalem Post": 19.2,
-      "FOX News": 8.0,
-      "CNN": 8.0,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 24.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 36.1,
-      "Disaster": 9.3,
+      "War": 41.2,
+      "Disaster": 7.2,
+      "Crime": 7.2,
       "Economy": 6.2,
-      "Crime": 6.2,
-      "Health": 5.2,
-      "Politics": 3.1
+      "Health": 3.1,
+      "Politics": 1.0
     },
     "top_keywords": [
       "killed",
@@ -2806,22 +2804,22 @@
         "source": "Dawn"
       },
       {
-        "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
-        "score": 46,
-        "source": "ABC-AU"
-      },
-      {
         "title": "2 women killed, 24 injured, including Indians, as missile debris hits Riyadh homes",
         "score": 45,
         "source": "TOI"
       },
       {
-        "title": "2 women killed in Saudi capital by debris from intercepted missile",
-        "score": 45,
-        "source": "The Hindu"
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "score": 44,
+        "source": "BBC"
+      },
+      {
+        "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+        "score": 44,
+        "source": "The Hill"
       }
     ],
-    "headline_score": 9.4,
-    "world_score": 25.9
+    "headline_score": 10.3,
+    "world_score": 26.4
   }
 ]
