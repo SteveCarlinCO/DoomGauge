@@ -2823,5 +2823,82 @@
     ],
     "headline_score": 9.4,
     "world_score": 24.9
+  },
+  {
+    "date": "2026-12-27",
+    "score": 14.0,
+    "verdict": "Mostly survivable.",
+    "sources": {
+      "NPR": 20.0,
+      "BBC": 18.5,
+      "Al Jazeera": 8.0,
+      "CBS": 13.3,
+      "PBS": 25.0,
+      "ABC": 12.0,
+      "NBC": 12.0,
+      "Sky": 20.0,
+      "DW": 10.6,
+      "France24": 25.0,
+      "Guardian": 20.0,
+      "The Hill": 6.0,
+      "ZeroHedge": 28.0,
+      "ReliefWeb": 0.0,
+      "TOI": 14.9,
+      "ABC-AU": 4.0,
+      "Euronews": 10.0,
+      "CNBC": 3.3,
+      "ProPublica": 0.0,
+      "Dawn": 17.2,
+      "Japan Times": 3.3,
+      "The Diplomat": 9.4,
+      "Reason": 2.1,
+      "The Hindu": 6.7,
+      "Jerusalem Post": 19.2,
+      "FOX News": 16.0,
+      "CNN": 8.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 31.7,
+      "Economy": 10.6,
+      "Crime": 8.7,
+      "Disaster": 5.8,
+      "Health": 2.9,
+      "Politics": 1.9
+    },
+    "top_keywords": [
+      "killed",
+      "war",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+        "score": 69,
+        "source": "The Hill"
+      },
+      {
+        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "score": 45,
+        "source": "BBC"
+      },
+      {
+        "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+        "score": 44,
+        "source": "The Hill"
+      },
+      {
+        "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+        "score": 42,
+        "source": "ABC"
+      },
+      {
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
+      }
+    ],
+    "headline_score": 10.0,
+    "world_score": 23.4
   }
 ]
