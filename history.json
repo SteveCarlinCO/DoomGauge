@@ -2749,77 +2749,79 @@
   },
   {
     "date": "2026-12-26",
-    "score": 15.1,
-    "verdict": "Getting spicy.",
+    "score": 14.0,
+    "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 10.7,
-      "Al Jazeera": 20.0,
+      "BBC": 13.3,
+      "Al Jazeera": 16.0,
       "CBS": 10.0,
       "PBS": 25.0,
-      "ABC": 8.0,
-      "NBC": 20.0,
-      "Sky": 20.0,
-      "DW": 9.4,
+      "ABC": 12.0,
+      "NBC": 16.0,
+      "Sky": 30.0,
+      "DW": 9.8,
       "France24": 16.7,
-      "Guardian": 15.6,
-      "The Hill": 5.0,
-      "ZeroHedge": 32.0,
-      "TOI": 19.1,
+      "Guardian": 17.8,
+      "The Hill": 6.0,
+      "ZeroHedge": 36.0,
+      "ReliefWeb": 0.0,
+      "TOI": 8.5,
       "ABC-AU": 4.0,
-      "Euronews": 12.0,
+      "Euronews": 10.0,
       "CNBC": 3.3,
       "ProPublica": 0.0,
-      "Dawn": 10.7,
-      "Japan Times": 20.0,
+      "Dawn": 6.9,
+      "Japan Times": 10.0,
       "The Diplomat": 9.4,
       "Reason": 2.1,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 15.4,
-      "FOX News": 24.0,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 11.5,
+      "FOX News": 20.0,
+      "CNN": 6.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 41.2,
-      "Disaster": 7.2,
-      "Crime": 7.2,
-      "Economy": 6.2,
+      "War": 38.8,
+      "Economy": 10.2,
+      "Crime": 7.1,
+      "Disaster": 5.1,
       "Health": 3.1,
       "Politics": 1.0
     },
     "top_keywords": [
       "killed",
       "war",
-      "missile"
+      "death"
     ],
     "top": [
+      {
+        "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+        "score": 69,
+        "source": "The Hill"
+      },
+      {
+        "title": "Hezbollah military commander killed in Israeli airstrike near Beirut",
+        "score": 49,
+        "source": "Sky"
+      },
       {
         "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
         "score": 49,
         "source": "Euronews"
       },
       {
-        "title": "World rallies behind Pakistan after deadly KP bombing",
-        "score": 47,
-        "source": "Dawn"
+        "title": "Israel releases footage of deadly airstrike in southern Syria",
+        "score": 46,
+        "source": "Al Jazeera"
       },
       {
-        "title": "2 women killed, 24 injured, including Indians, as missile debris hits Riyadh homes",
+        "title": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
         "score": 45,
-        "source": "TOI"
-      },
-      {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "score": 44,
-        "source": "BBC"
-      },
-      {
-        "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-        "score": 44,
-        "source": "The Hill"
+        "source": "Dawn"
       }
     ],
-    "headline_score": 10.3,
-    "world_score": 26.4
+    "headline_score": 9.4,
+    "world_score": 24.9
   }
 ]
