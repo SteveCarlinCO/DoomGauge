@@ -2826,45 +2826,43 @@
   },
   {
     "date": "2026-12-27",
-    "score": 13.9,
+    "score": 14.9,
     "verdict": "Mostly survivable.",
     "sources": {
       "NPR": 20.0,
-      "BBC": 17.2,
-      "Al Jazeera": 16.0,
-      "CBS": 3.3,
-      "PBS": 30.0,
-      "ABC": 8.0,
-      "NBC": 16.0,
+      "BBC": 21.2,
+      "Al Jazeera": 24.0,
+      "CBS": 6.7,
+      "PBS": 25.0,
+      "ABC": 4.0,
+      "NBC": 12.0,
       "Sky": 20.0,
       "DW": 11.4,
-      "France24": 29.2,
-      "Guardian": 20.0,
-      "The Hill": 6.0,
-      "ZeroHedge": 8.0,
-      "ReliefWeb": 0.0,
-      "TOI": 10.4,
-      "ABC-AU": 4.0,
-      "Euronews": 14.0,
+      "France24": 25.0,
+      "Guardian": 22.2,
+      "The Hill": 8.0,
+      "ZeroHedge": 4.0,
+      "TOI": 8.5,
+      "ABC-AU": 16.0,
+      "Euronews": 12.0,
       "CNBC": 6.7,
       "ProPublica": 0.0,
       "Dawn": 17.2,
-      "Japan Times": 3.3,
+      "Japan Times": 0.0,
       "The Diplomat": 9.4,
       "Reason": 2.1,
       "The Hindu": 8.3,
-      "Jerusalem Post": 19.2,
+      "Jerusalem Post": 26.9,
       "FOX News": 4.0,
-      "CNN": 10.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 29.6,
-      "Economy": 11.2,
-      "Disaster": 7.1,
-      "Crime": 5.1,
+      "War": 32.0,
+      "Economy": 9.3,
+      "Disaster": 5.2,
+      "Crime": 5.2,
       "Politics": 3.1,
-      "Health": 3.1
+      "Health": 2.1
     },
     "top_keywords": [
       "killed",
@@ -2876,6 +2874,11 @@
         "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
         "score": 69,
         "source": "The Hill"
+      },
+      {
+        "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+        "score": 49,
+        "source": "Guardian"
       },
       {
         "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
@@ -2891,14 +2894,9 @@
         "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
         "score": 45,
         "source": "BBC"
-      },
-      {
-        "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-        "score": 44,
-        "source": "The Hill"
       }
     ],
-    "headline_score": 9.6,
-    "world_score": 23.9
+    "headline_score": 10.6,
+    "world_score": 24.9
   }
 ]
