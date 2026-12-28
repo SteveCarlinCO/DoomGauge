@@ -2826,54 +2826,61 @@
   },
   {
     "date": "2026-12-27",
-    "score": 14.9,
-    "verdict": "Mostly survivable.",
+    "score": 15.9,
+    "verdict": "Getting spicy.",
     "sources": {
       "NPR": 20.0,
-      "BBC": 21.2,
-      "Al Jazeera": 24.0,
+      "BBC": 9.7,
+      "Al Jazeera": 16.0,
       "CBS": 6.7,
       "PBS": 25.0,
-      "ABC": 4.0,
+      "ABC": 8.0,
       "NBC": 12.0,
-      "Sky": 20.0,
-      "DW": 11.4,
-      "France24": 25.0,
-      "Guardian": 22.2,
+      "Sky": 40.0,
+      "DW": 10.7,
+      "France24": 20.8,
+      "Guardian": 24.4,
       "The Hill": 8.0,
-      "ZeroHedge": 4.0,
-      "TOI": 8.5,
-      "ABC-AU": 16.0,
+      "ZeroHedge": 16.0,
+      "ReliefWeb": 0.0,
+      "TOI": 15.9,
+      "ABC-AU": 24.0,
       "Euronews": 12.0,
-      "CNBC": 6.7,
+      "CNBC": 10.0,
       "ProPublica": 0.0,
-      "Dawn": 17.2,
-      "Japan Times": 0.0,
+      "Dawn": 19.2,
+      "Japan Times": 10.0,
       "The Diplomat": 9.4,
       "Reason": 2.1,
-      "The Hindu": 8.3,
-      "Jerusalem Post": 26.9,
-      "FOX News": 4.0,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 23.1,
+      "FOX News": 12.0,
+      "CNN": 12.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 32.0,
-      "Economy": 9.3,
-      "Disaster": 5.2,
-      "Crime": 5.2,
-      "Politics": 3.1,
-      "Health": 2.1
+      "War": 34.5,
+      "Crime": 11.8,
+      "Disaster": 5.9,
+      "Economy": 5.9,
+      "Health": 2.5,
+      "Politics": 1.7
     },
     "top_keywords": [
       "killed",
       "war",
-      "death"
+      "missile"
     ],
     "top": [
       {
         "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
         "score": 69,
         "source": "The Hill"
+      },
+      {
+        "title": "Trump targets Cuba over drones, missiles as invasion fears grow",
+        "score": 51,
+        "source": "TOI"
       },
       {
         "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
@@ -2886,17 +2893,12 @@
         "source": "Euronews"
       },
       {
-        "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-        "score": 47,
-        "source": "Al Jazeera"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
         "score": 45,
-        "source": "BBC"
+        "source": "CNN"
       }
     ],
-    "headline_score": 10.6,
-    "world_score": 24.9
+    "headline_score": 11.9,
+    "world_score": 25.4
   }
 ]
