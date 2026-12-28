@@ -2900,5 +2900,83 @@
     ],
     "headline_score": 11.9,
     "world_score": 25.4
+  },
+  {
+    "date": "2026-12-28",
+    "score": 16.0,
+    "verdict": "Getting spicy.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 3.1,
+      "Al Jazeera": 20.0,
+      "CBS": 26.7,
+      "PBS": 25.0,
+      "ABC": 0.0,
+      "NBC": 12.0,
+      "Sky": 40.0,
+      "DW": 9.8,
+      "France24": 16.7,
+      "Guardian": 11.1,
+      "The Hill": 10.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 15.0,
+      "TOI": 14.6,
+      "ABC-AU": 8.0,
+      "Vox": 0.0,
+      "Euronews": 14.0,
+      "CNBC": 6.7,
+      "ProPublica": 0.0,
+      "Dawn": 21.4,
+      "Japan Times": 10.0,
+      "The Diplomat": 9.4,
+      "Reason": 4.2,
+      "The Hindu": 8.3,
+      "Jerusalem Post": 15.4,
+      "FOX News": 16.0,
+      "CNN": 15.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 34.4,
+      "Disaster": 8.2,
+      "Crime": 4.9,
+      "Economy": 4.1,
+      "Health": 1.6,
+      "Politics": 0.8
+    },
+    "top_keywords": [
+      "killed",
+      "war",
+      "missile"
+    ],
+    "top": [
+      {
+        "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+        "score": 69,
+        "source": "The Hill"
+      },
+      {
+        "title": "3 terrorists killed in intelligence-based operation in KP's Hangu: state media",
+        "score": 53,
+        "source": "Dawn"
+      },
+      {
+        "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+        "score": 49,
+        "source": "Euronews"
+      },
+      {
+        "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+        "score": 44,
+        "source": "CBS"
+      },
+      {
+        "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+        "score": 44,
+        "source": "The Hill"
+      }
+    ],
+    "headline_score": 11.8,
+    "world_score": 25.9
   }
 ]
