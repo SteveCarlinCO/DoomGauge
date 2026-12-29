@@ -2982,68 +2982,58 @@
   },
   {
     "date": "2026-12-29",
-    "score": 16.0,
+    "score": 15.7,
     "verdict": "Getting spicy.",
     "sources": {
-      "NPR": 20.0,
-      "BBC": 16.7,
-      "Al Jazeera": 24.0,
-      "CBS": 20.0,
+      "NPR": 10.0,
+      "BBC": 17.1,
+      "Al Jazeera": 8.0,
+      "CBS": 10.0,
       "PBS": 10.0,
-      "ABC": 4.0,
-      "NBC": 16.0,
+      "ABC": 0.0,
+      "NBC": 0.0,
       "Sky": 50.0,
-      "DW": 9.2,
+      "DW": 9.0,
       "France24": 20.8,
-      "Guardian": 26.7,
+      "Guardian": 15.6,
       "The Hill": 12.0,
-      "ZeroHedge": 32.0,
+      "ZeroHedge": 8.0,
       "ReliefWeb": 5.0,
-      "TOI": 8.7,
-      "ABC-AU": 20.0,
+      "TOI": 8.3,
+      "ABC-AU": 12.0,
       "Slate": 4.0,
-      "Vox": 10.0,
+      "Vox": 0.0,
       "Euronews": 20.0,
-      "CNBC": 3.3,
+      "CNBC": 6.7,
       "ProPublica": 0.0,
-      "Dawn": 7.7,
+      "Dawn": 0.0,
       "Japan Times": 3.3,
-      "The Diplomat": 9.4,
-      "Reason": 4.2,
-      "The Hindu": 5.0,
-      "Jerusalem Post": 11.5,
-      "FOX News": 12.0,
-      "CNN": 13.0,
+      "The Diplomat": 8.3,
+      "Reason": 2.1,
+      "The Hindu": 6.7,
+      "Jerusalem Post": 19.2,
+      "FOX News": 4.0,
+      "CNN": 15.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 38.3,
-      "Economy": 7.0,
-      "Crime": 7.0,
-      "Disaster": 4.7,
-      "Health": 1.6,
-      "Politics": 0.8
+      "War": 34.6,
+      "Disaster": 6.5,
+      "Crime": 6.5,
+      "Economy": 2.8,
+      "Health": 2.8,
+      "Politics": 0.9
     },
     "top_keywords": [
       "war",
       "killed",
-      "missile"
+      "strike"
     ],
     "top": [
       {
-        "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
-        "score": 69,
-        "source": "The Hill"
-      },
-      {
-        "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\" led to attack",
-        "score": 58,
-        "source": "CBS"
-      },
-      {
-        "title": "One person killed and others injured in California Sikh temple shooting",
-        "score": 49,
-        "source": "Guardian"
+        "title": "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+        "score": 52,
+        "source": "The Hindu"
       },
       {
         "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
@@ -3051,12 +3041,22 @@
         "source": "Euronews"
       },
       {
+        "title": "Finland boosts air defences after shooting down Russian missile",
+        "score": 44,
+        "source": "Al Jazeera"
+      },
+      {
         "title": "Cuban president says US attacks constitute attempted ‘genocide’",
         "score": 44,
         "source": "The Hill"
+      },
+      {
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
       }
     ],
-    "headline_score": 11.9,
-    "world_score": 25.5
+    "headline_score": 9.8,
+    "world_score": 29.6
   }
 ]
