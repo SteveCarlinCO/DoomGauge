@@ -3061,66 +3061,58 @@
   },
   {
     "date": "2026-12-30",
-    "score": 15.4,
+    "score": 16.2,
     "verdict": "Getting spicy.",
     "sources": {
       "NPR": 0.0,
-      "BBC": 16.7,
-      "Al Jazeera": 12.0,
+      "BBC": 0.0,
+      "Al Jazeera": 16.0,
       "CBS": 16.7,
-      "PBS": 10.0,
-      "ABC": 0.0,
-      "NBC": 20.0,
-      "Sky": 50.0,
+      "PBS": 15.0,
+      "ABC": 12.0,
+      "NBC": 8.0,
+      "Sky": 40.0,
       "DW": 8.3,
-      "France24": 16.7,
-      "Guardian": 15.6,
-      "The Hill": 9.0,
-      "ZeroHedge": 24.0,
-      "TOI": 2.2,
+      "France24": 20.8,
+      "Guardian": 17.8,
+      "The Hill": 10.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 10.0,
+      "TOI": 2.1,
       "ABC-AU": 4.0,
-      "Vox": 10.0,
-      "Euronews": 20.0,
+      "Slate": 4.0,
+      "Vox": 0.0,
+      "Euronews": 22.0,
       "CNBC": 0.0,
       "ProPublica": 0.0,
-      "Dawn": 19.2,
+      "Dawn": 18.5,
       "Japan Times": 10.0,
-      "The Diplomat": 8.3,
-      "Reason": 2.1,
-      "The Hindu": 1.7,
-      "Jerusalem Post": 11.5,
-      "FOX News": 16.0,
-      "CNN": 16.0,
+      "The Diplomat": 7.3,
+      "Reason": 6.2,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 7.7,
+      "FOX News": 4.0,
+      "CNN": 10.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 33.6,
-      "Crime": 7.5,
-      "Disaster": 6.5,
-      "Economy": 6.5,
-      "Health": 3.7,
-      "Politics": 0.9
+      "War": 36.3,
+      "Disaster": 5.9,
+      "Economy": 5.9,
+      "Crime": 4.9,
+      "Politics": 2.0,
+      "Health": 1.0
     },
     "top_keywords": [
       "war",
-      "killed",
-      "missile"
+      "death",
+      "killed"
     ],
     "top": [
       {
-        "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
-        "score": 50,
-        "source": "NBC"
-      },
-      {
-        "title": "Cuban president says US attacks constitute attempted ‘genocide’",
-        "score": 44,
-        "source": "The Hill"
-      },
-      {
-        "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
+        "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
         "score": 42,
-        "source": "CBS"
+        "source": "Dawn"
       },
       {
         "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
@@ -3128,12 +3120,22 @@
         "source": "The Diplomat"
       },
       {
-        "title": "Resident investigated after eight killed in German building collapse",
+        "title": "Leverkusen building collapse: crews clear debris after eight killed",
         "score": 41,
-        "source": "BBC"
+        "source": "Euronews"
+      },
+      {
+        "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
+        "score": 41,
+        "source": "CNN"
+      },
+      {
+        "title": "Tillis: Trump’s ‘wars of choice’ a ‘recipe for another disaster’ in 2028 election",
+        "score": 40,
+        "source": "The Hill"
       }
     ],
-    "headline_score": 10.3,
-    "world_score": 27.3
+    "headline_score": 9.3,
+    "world_score": 32.3
   }
 ]
