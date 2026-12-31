@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T23:44:56.700045+00:00",
-  "fetched_at": "2026-12-30 16:44 MST",
+  "generated_at": "2026-12-31T01:05:59.613160+00:00",
+  "fetched_at": "2026-12-30 18:05 MST",
   "date": "2026-12-30",
-  "score": 16.2,
+  "score": 16.8,
   "stale": false,
   "verdict": "Getting spicy.",
-  "delta": 0.0,
+  "delta": 0.6,
   "delta_date": "2026-12-29",
   "sources": [
     {
@@ -17,32 +17,32 @@
     {
       "name": "BBC",
       "score": 0.0,
-      "count": 35,
+      "count": 40,
       "doom": 0
     },
     {
       "name": "Al Jazeera",
-      "score": 16.0,
+      "score": 24.0,
       "count": 25,
-      "doom": 4
+      "doom": 6
     },
     {
       "name": "CBS",
-      "score": 16.7,
+      "score": 20.0,
       "count": 30,
-      "doom": 5
+      "doom": 6
     },
     {
       "name": "PBS",
-      "score": 15.0,
+      "score": 5.0,
       "count": 20,
-      "doom": 3
+      "doom": 1
     },
     {
       "name": "ABC",
-      "score": 12.0,
+      "score": 16.0,
       "count": 25,
-      "doom": 3
+      "doom": 4
     },
     {
       "name": "NBC",
@@ -58,8 +58,8 @@
     },
     {
       "name": "DW",
-      "score": 8.3,
-      "count": 120,
+      "score": 8.5,
+      "count": 117,
       "doom": 10
     },
     {
@@ -70,9 +70,9 @@
     },
     {
       "name": "Guardian",
-      "score": 17.8,
+      "score": 15.6,
       "count": 45,
-      "doom": 8
+      "doom": 7
     },
     {
       "name": "The Hill",
@@ -100,9 +100,9 @@
     },
     {
       "name": "ABC-AU",
-      "score": 4.0,
+      "score": 12.0,
       "count": 25,
-      "doom": 1
+      "doom": 3
     },
     {
       "name": "Slate",
@@ -166,21 +166,21 @@
     },
     {
       "name": "Jerusalem Post",
-      "score": 7.7,
+      "score": 15.4,
       "count": 26,
-      "doom": 2
+      "doom": 4
     },
     {
       "name": "FOX News",
-      "score": 4.0,
+      "score": 12.0,
       "count": 25,
-      "doom": 1
+      "doom": 3
     },
     {
       "name": "CNN",
-      "score": 10.0,
+      "score": 9.0,
       "count": 100,
-      "doom": 10
+      "doom": 9
     },
     {
       "name": "MSNBC",
@@ -198,33 +198,33 @@
   "topics": [
     {
       "name": "War",
-      "count": 37,
-      "share": 36.3
+      "count": 43,
+      "share": 39.8
+    },
+    {
+      "name": "Economy",
+      "count": 8,
+      "share": 7.4
     },
     {
       "name": "Disaster",
       "count": 6,
-      "share": 5.9
-    },
-    {
-      "name": "Economy",
-      "count": 6,
-      "share": 5.9
+      "share": 5.6
     },
     {
       "name": "Crime",
       "count": 5,
-      "share": 4.9
+      "share": 4.6
     },
     {
       "name": "Politics",
       "count": 2,
-      "share": 2.0
+      "share": 1.9
     },
     {
       "name": "Health",
       "count": 1,
-      "share": 1.0
+      "share": 0.9
     }
   ],
   "headlines": [
@@ -356,26 +356,28 @@
       ]
     },
     {
-      "title": "Resident suspected of causing deliberate blast in fatal building collapse",
-      "score": 34,
-      "source": "Sky",
-      "link": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
-      "topics": [],
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "score": 35,
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "topics": [
+        "War"
+      ],
       "hits": [
         {
-          "keyword": "fatal",
-          "weight": 18
+          "keyword": "killed",
+          "weight": 25
         },
         {
-          "keyword": "collapse",
-          "weight": 16
+          "keyword": "strike",
+          "weight": 10
         }
       ]
     }
   ],
   "top_contributor": {
     "name": "Euronews",
-    "share": 10.4
+    "share": 9.8
   },
   "streak_days": 0,
   "feed_health": [
@@ -432,7 +434,7 @@
       "name": "BBC",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "ok": true,
-      "headlines": 35,
+      "headlines": 40,
       "error": null,
       "sample": [
         {
@@ -451,6 +453,11 @@
           "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
         },
         {
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "score": 6,
+          "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
           "score": 0,
           "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
@@ -466,14 +473,9 @@
           "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+          "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
           "score": 0,
-          "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "score": 0,
-          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -490,9 +492,24 @@
           "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
         },
         {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "score": 35,
+          "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+        },
+        {
           "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
           "score": 24,
           "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+        },
+        {
+          "title": "Why does Gadarif matter in Sudan’s war?",
+          "score": 22,
+          "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+        },
+        {
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "score": 22,
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
         },
         {
           "title": "In Lebanon’s capital, one crisis bleeds into the next",
@@ -500,29 +517,14 @@
           "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss"
         },
         {
-          "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-          "score": 16,
-          "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "score": 14,
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
         },
         {
           "title": "How are Cubans reacting to the US attack on Havana?",
           "score": 14,
           "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
-        },
-        {
-          "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-          "score": 14,
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
-        },
-        {
-          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-          "score": 12,
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
-        },
-        {
-          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-          "score": 12,
-          "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
         }
       ]
     },
@@ -534,7 +536,7 @@
       "error": null,
       "sample": [
         {
-          "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+          "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
           "score": 32,
           "link": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
         },
@@ -549,29 +551,29 @@
           "link": "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
         },
         {
+          "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+          "score": 22,
+          "link": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
+        },
+        {
+          "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+          "score": 22,
+          "link": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/"
+        },
+        {
           "title": "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange",
           "score": 22,
           "link": "https://www.cbsnews.com/video/where-the-russia-ukraine-war-stands-as-trump-holds-call-with-putin-amid-prisoner-exchange/"
         },
         {
-          "title": "American detained by Israel, suspected of being member of terror group",
-          "score": 20,
-          "link": "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/"
+          "title": "NSA urges some companies to upgrade encryption due to AI attacks",
+          "score": 14,
+          "link": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
         },
         {
-          "title": "Democrats skeptical of idea Cuba posed imminent threat to U.S.",
-          "score": 12,
-          "link": "https://www.cbsnews.com/video/democrats-slam-idea-cuba-posed-imminent-threat-to-us/"
-        },
-        {
-          "title": "Trump says Cuba strikes hit main drone \"development and storage\"",
+          "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
           "score": 10,
-          "link": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/"
-        },
-        {
-          "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
-          "score": 10,
-          "link": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+          "link": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
         }
       ]
     },
@@ -583,44 +585,44 @@
       "error": null,
       "sample": [
         {
-          "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-          "score": 30,
-          "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument"
-        },
-        {
           "title": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
           "score": 16,
           "link": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
         },
         {
-          "title": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
-          "score": 16,
-          "link": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba"
+          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+          "score": 10,
+          "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
         },
         {
-          "title": "Squinting into 2027 through the frames of those New Year's Eve glasses",
-          "score": 0,
-          "link": "https://www.pbs.org/newshour/nation/squinting-into-2027-through-the-frames-of-those-new-years-eve-glasses"
+          "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "score": 10,
+          "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
         },
         {
-          "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-          "score": 0,
-          "link": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers"
+          "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+          "score": 10,
+          "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes"
         },
         {
-          "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+          "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
           "score": 0,
-          "link": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain"
+          "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
         },
         {
-          "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+          "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
           "score": 0,
-          "link": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas"
+          "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
         },
         {
-          "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+          "title": "What makes this week's storms in California so powerful and dangerous",
           "score": 0,
-          "link": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
+          "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous"
+        },
+        {
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "score": 0,
+          "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
         }
       ]
     },
@@ -637,6 +639,11 @@
           "link": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
         },
         {
+          "title": "Trump’s Cuba strike threatens to stretch an already strained US military even thinner",
+          "score": 22,
+          "link": "https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667"
+        },
+        {
           "title": "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
           "score": 16,
           "link": "https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082"
@@ -647,19 +654,14 @@
           "link": "https://abcnews.com/video/139267646/"
         },
         {
-          "title": "WATCH:  Astronauts perform emergency spacewalk",
-          "score": 14,
-          "link": "https://abcnews.com/video/139200860/"
-        },
-        {
-          "title": "WATCH:  Was the US military strike on Cuba constitutional?",
-          "score": 10,
-          "link": "https://abcnews.com/video/139244454/"
-        },
-        {
           "title": "WATCH:  Celebrations in Little Havana, Florida after U.S. strikes in Cuba",
           "score": 4,
           "link": "https://abcnews.com/video/139217117/"
+        },
+        {
+          "title": "Rose Parade postponed as California faces storms bringing life-threatening flooding",
+          "score": 0,
+          "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
         },
         {
           "title": "LIVE:  ABC News Live",
@@ -667,9 +669,9 @@
           "link": "https://abcnews.com/video/41463246/"
         },
         {
-          "title": "California braces for torrential rain, life-threatening flooding and mountain snow",
+          "title": "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
           "score": 0,
-          "link": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+          "link": "https://abcnews.com/video/139268164/"
         }
       ]
     },
@@ -691,19 +693,24 @@
           "link": "https://www.nbcnews.com/news/us-news/new-york-lawmaker-presses-nypd-revisit-club-deaths-rcna617123"
         },
         {
+          "title": "Powerful storm brings catastrophic floods & snow",
+          "score": 12,
+          "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712"
+        },
+        {
           "title": "Cubans in U.S. fear third-country deportations now that Cuba is not accepting migrant flights",
           "score": 6,
           "link": "https://www.nbcnews.com/news/us-news/cubans-us-fear-third-country-deportations-now-cuba-not-accepting-migra-rcna617051"
         },
         {
-          "title": "Millions Across U.S. Brace for Historic Winter Storms",
+          "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
           "score": 0,
-          "link": "https://www.today.com/video/millions-across-u-s-brace-for-historic-winter-storms-276096069547"
+          "link": "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559"
         },
         {
-          "title": "Meta's AI chief apologizes for using slur to describe humans",
+          "title": "Meta’s A.I. chief apologizes after alarming remarks",
           "score": 0,
-          "link": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788"
+          "link": "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938"
         },
         {
           "title": "Air Force veteran wages new battle for healthcare coverage",
@@ -714,11 +721,6 @@
           "title": "Your ‘mystery virus’ probably isn’t a mystery after all",
           "score": 0,
           "link": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
-        },
-        {
-          "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
-          "score": 0,
-          "link": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650"
         }
       ]
     },
@@ -775,7 +777,7 @@
       "name": "DW",
       "url": "https://rss.dw.com/rdf/rss-en-all",
       "ok": true,
-      "headlines": 120,
+      "headlines": 117,
       "error": null,
       "sample": [
         {
@@ -882,11 +884,6 @@
           "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         },
         {
-          "title": "Trump designates site of Tulsa race massacre as a national monument",
-          "score": 30,
-          "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
-        },
-        {
           "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
           "score": 25,
           "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
@@ -915,6 +912,11 @@
           "title": "China hopes boosting childcare will address looming demographic crisis",
           "score": 16,
           "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+        },
+        {
+          "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+          "score": 14,
+          "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
         }
       ]
     },
@@ -1010,9 +1012,9 @@
           "link": "https://www.zerohedge.com/personal-finance/homeowners-fear-losing-their-homes-hoa-fee-explodes-158-2500-month"
         },
         {
-          "title": "Putin Criminalizes Off-The-Books Crypto Mining As Tens Of Thousands Dodge The Tax Man",
+          "title": "\"Monster Loans Will Get Everyone Paid\": Ex-TV Anchor Behind $65 Million COVID Fraud Loses Her Appeal",
           "score": 0,
-          "link": "https://www.zerohedge.com/crypto/putin-criminalizes-books-crypto-mining-tens-thousands-dodge-tax-man"
+          "link": "https://www.zerohedge.com/covid-19/monster-loans-will-get-everyone-paid-ex-tv-anchor-behind-65-million-covid-fraud-loses-her"
         }
       ]
     },
@@ -1034,9 +1036,9 @@
           "link": "https://reliefweb.int/report/nicaragua/looming-hurricane-season-raises-displacement-risk"
         },
         {
-          "title": "Situation Report: Environmental Emergency – Los Bronces Mine, Chile - N°3",
+          "title": "Chile: Environmental Emergency - Los Bronces Mine | Situation Report N°3 (30 December 2026)",
           "score": 14,
-          "link": "https://reliefweb.int/report/chile/situation-report-environmental-emergency-los-bronces-mine-chile-ndeg3"
+          "link": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-situation-report-ndeg3-30-december-2026"
         },
         {
           "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
@@ -1044,24 +1046,24 @@
           "link": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-52-date-21-27-dec-2026"
         },
         {
+          "title": "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
+          "score": 0,
+          "link": "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026"
+        },
+        {
+          "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
+          "score": 0,
+          "link": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares"
+        },
+        {
+          "title": "Mexico: Protection Monitoring (July – September 2026)",
+          "score": 0,
+          "link": "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026"
+        },
+        {
           "title": "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
           "score": 0,
           "link": "https://reliefweb.int/report/world/le-hcr-appelle-agir-malgre-la-baisse-des-arrivees-par-la-mer-les-deces-augmentent-sur-certaines-routes-hcr"
-        },
-        {
-          "title": "World: Global Weather Hazards Summary, December 31, 2026 - January 06, 2027",
-          "score": 0,
-          "link": "https://reliefweb.int/report/world/global-weather-hazards-summary-december-31-2026-january-06-2027"
-        },
-        {
-          "title": "Paraguay: Latin America & The Caribbean - Situation Update: El Niño (as of 28 December 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/paraguay/latin-america-caribbean-situation-update-el-nino-28-december-2026"
-        },
-        {
-          "title": "Paraguay: Latinoamérica y El Caribe - Actualización de Situación: El Niño (al 28 de diciembre 2026)",
-          "score": 0,
-          "link": "https://reliefweb.int/report/paraguay/latinoamerica-y-el-caribe-actualizacion-de-situacion-el-nino-al-28-de-diciembre-2026"
         }
       ]
     },
@@ -1088,24 +1090,24 @@
           "link": "https://timesofindia.indiatimes.com/india/hormuz-drone-attack-indian-sailor-in-icu-in-oman-family-appeals-to-pm-modi/articleshow/137176412.cms"
         },
         {
+          "title": "Trump considers fresh military strikes on Iran, Pentagon has options ready: Report",
+          "score": 10,
+          "link": "https://timesofindia.indiatimes.com/world/us/trump-considers-fresh-military-strikes-on-iran-pentagon-has-options-ready-report/articleshow/137185336.cms"
+        },
+        {
+          "title": "Cyberattacks threaten financial stability, PSBs least prepared: RBI flags AI risks",
+          "score": 5,
+          "link": "https://timesofindia.indiatimes.com/business/india-business/gaps-in-public-sector-banks-cyber-resilience-rbi/articleshow/137184806.cms"
+        },
+        {
           "title": "Why buyers are having second thoughts about Chinese weapons",
           "score": 5,
           "link": "https://timesofindia.indiatimes.com/defence/international/chinese-weapons-often-a-last-resort-for-buyers-but-at-what-cost/articleshow/137165997.cms"
         },
         {
-          "title": "Arunachal claim, Tibet dam, Pak support ‘undercut’ China’s India outreach: Report",
-          "score": 0,
-          "link": "https://timesofindia.indiatimes.com/india/arunachal-claim-tibet-dam-pak-support-undercut-chinas-india-outreach-pentagon-report/articleshow/137178060.cms"
-        },
-        {
           "title": "Centre constitutes delimitation commission; CEC to serve as ex officio member",
           "score": 0,
           "link": "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms"
-        },
-        {
-          "title": "After 'stranding' IRGC members in Phuket, US eyes next target in pressure campaign",
-          "score": 0,
-          "link": "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms"
         },
         {
           "title": "SP scales up its offer from 26 to 45 seats, Congress not amused",
@@ -1130,14 +1132,19 @@
       "error": null,
       "sample": [
         {
+          "title": "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
+          "score": 25,
+          "link": "https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824"
+        },
+        {
+          "title": "Stolen SUV crashes into NSW home with mother and children inside",
+          "score": 16,
+          "link": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944"
+        },
+        {
           "title": "Beware lethal danger of Tasmanian poppy, new campaign warns",
           "score": 16,
           "link": "https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262"
-        },
-        {
-          "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
-          "score": 14,
-          "link": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578"
         },
         {
           "title": "Cubans in Australia experiencing anger and hope over US strikes",
@@ -1145,29 +1152,24 @@
           "link": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392"
         },
         {
-          "title": "Man dies after being pulled from water at Merimbula beach",
-          "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940"
-        },
-        {
-          "title": "Unpacking the social media food trends of 2026",
-          "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230"
-        },
-        {
-          "title": "Bomb squad and detection dogs to search Adelaide parklands",
-          "score": 0,
+          "title": "Bomb squad search parklands following vet arrest",
+          "score": 8,
           "link": "https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820"
         },
         {
-          "title": "Consumers urged to check credit scores after Equifax breach",
+          "title": "Youths post video on social media of allegedly stolen car being rolled",
           "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+          "link": "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994"
         },
         {
-          "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
+          "title": "How an internal meeting about Gucci's 'tough time' made things much worse",
           "score": 0,
-          "link": "https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860"
+          "link": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082"
+        },
+        {
+          "title": "Surf lifesaving exchange a three-decade friendship built on saving lives",
+          "score": 0,
+          "link": "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048"
         }
       ]
     },
@@ -1339,19 +1341,24 @@
           "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
         },
         {
-          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-          "score": 10,
-          "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-        },
-        {
           "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
           "score": 10,
           "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
         },
         {
+          "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "score": 10,
+          "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
           "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
           "score": 10,
           "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+        },
+        {
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "score": 5,
+          "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
         },
         {
           "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -1367,11 +1374,6 @@
           "title": "Google says the Gemini hack was material. It hasn’t said why",
           "score": 0,
           "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
-        },
-        {
-          "title": "Prediction market traders are split on rate outlook for 2027",
-          "score": 0,
-          "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
         }
       ]
     },
@@ -1509,24 +1511,24 @@
           "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/"
         },
         {
-          "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+          "title": "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
           "score": 10,
-          "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/"
+          "link": "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/"
+        },
+        {
+          "title": "China set to start with measured retaliation over U.S. chip curbs",
+          "score": 0,
+          "link": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/"
+        },
+        {
+          "title": "Arsenal rallies past Fulham to move six points clear atop Premier League",
+          "score": 0,
+          "link": "https://www.japantimes.co.jp/sports/2026/12/31/soccer/arsenal-fulham-premier-league-lead/"
         },
         {
           "title": "Manager leads recovery efforts in quake-hit Wakura Onsen",
           "score": 0,
           "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/ishikawa-quake-manager-recovery-efforts/"
-        },
-        {
-          "title": "Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal",
-          "score": 0,
-          "link": "https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/"
-        },
-        {
-          "title": "Japan’s new foreign worker program may face language training crunch",
-          "score": 0,
-          "link": "https://www.japantimes.co.jp/news/2026/12/30/japan/japanese-language-training-capacity/"
         }
       ]
     },
@@ -1636,14 +1638,14 @@
       "error": null,
       "sample": [
         {
-          "title": "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
-          "score": 34,
-          "link": "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece"
-        },
-        {
           "title": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
           "score": 25,
           "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece"
+        },
+        {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’",
+          "score": 24,
+          "link": "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
         },
         {
           "title": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
@@ -1685,9 +1687,19 @@
       "error": null,
       "sample": [
         {
+          "title": "Body of 22-year-old Israeli woman killed in ATV accident in Georgia released",
+          "score": 25,
+          "link": "https://www.jpost.com/israel-news/article-919880"
+        },
+        {
           "title": "IDF prepares contingency plan for Iranian chemical weapons threat, no immediate danger - report",
           "score": 23,
           "link": "https://www.jpost.com/israel-news/article-919865"
+        },
+        {
+          "title": "US Air Force officer discharged as conscientious objector after opposing war in Iran - report",
+          "score": 22,
+          "link": "https://www.jpost.com/american-politics/article-919805"
         },
         {
           "title": "No. 1: Jared Kushner and Ivanka Trump: Remembering who brought the hostages home",
@@ -1700,29 +1712,19 @@
           "link": "https://www.jpost.com/israel-news/article-919813"
         },
         {
+          "title": "Trump invokes constitutional authority in letter to Congress on Cuba strikes",
+          "score": 10,
+          "link": "https://www.jpost.com/international/article-919879"
+        },
+        {
           "title": "Ra'am's Abbas warns of action over exclusion from gov't, as Likud alleges hidden deals",
           "score": 10,
           "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919870"
         },
         {
-          "title": "Agriculture Minister Stern resigns as MK, ex-NSC member to take his place",
-          "score": 6,
-          "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919866"
-        },
-        {
           "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
           "score": 0,
           "link": "https://www.jpost.com/israel-news/defense-news/article-919873"
-        },
-        {
-          "title": "Police bribes, desecrated Jewish graves: The controversies surrounding Krakow's new Jewish leader",
-          "score": 0,
-          "link": "https://www.jpost.com/diaspora/article-919874"
-        },
-        {
-          "title": "High Court urges use of Counter-Terrorism Law to combat Jewish terrorism in West Bank",
-          "score": 0,
-          "link": "https://www.jpost.com/israel-news/article-919877"
         }
       ]
     },
@@ -1734,9 +1736,19 @@
       "error": null,
       "sample": [
         {
-          "title": "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
-          "score": 24,
-          "link": "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
+          "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter'; staffers get 'death threats' over JK Rowling backlash",
+          "score": 32,
+          "link": "https://www.foxnews.com/media/nyc-lgbtq-bar-apologizes-airing-harry-potter-staff-death-threats-jk-rowling-backlash"
+        },
+        {
+          "title": "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
+          "score": 20,
+          "link": "https://www.foxnews.com/media/democrats-heading-conflict-fetterman-foreign-relations-committee-cnn-analyst-warns"
+        },
+        {
+          "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+          "score": 16,
+          "link": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force"
         },
         {
           "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
@@ -1754,24 +1766,14 @@
           "link": "https://www.foxnews.com/outkick-sports/malik-beasley-facing-jail-time-rigging-nba-performances-hit-new-seven-figure-lawsuit"
         },
         {
-          "title": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
+          "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
           "score": 0,
-          "link": "https://www.foxnews.com/outkick-sports/shedeur-sanders-scolds-reporters-asking-browns-teammate-tough-questions-struggles-easy-one"
+          "link": "https://www.foxnews.com/outkick-sports/jets-quarterback-geno-smith-calls-out-patriots-defender-hit-knocked-him-out-game"
         },
         {
-          "title": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
+          "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
           "score": 0,
-          "link": "https://www.foxnews.com/media/detroit-reparations-official-cites-wealth-gap-slavery-cause-cash-checks-black-americans"
-        },
-        {
-          "title": "Bucky Irving implores followers to 'quit all the rumors,' gives new commitment to Buccaneers",
-          "score": 0,
-          "link": "https://www.foxnews.com/outkick-sports/bucky-irving-implores-followers-quit-rumors-gives-new-commitment-buccaneers"
-        },
-        {
-          "title": "From ‘unequivocally’ untouchable to suspended without pay: Lightning pull the plug on Nikita Kucherov",
-          "score": 0,
-          "link": "https://www.foxnews.com/outkick-sports/unequivocally-untouchable-suspended-without-pay-lightning-pull-plug-nikita-kucherov"
+          "link": "https://www.foxnews.com/outkick-sports/bijan-robinson-commits-week-17-comeback-despite-falcons-out-playoff-contention-ready-go"
         }
       ]
     },
@@ -1820,7 +1822,7 @@
         {
           "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
           "score": 20,
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDRTSXZVMmQxNEVmdUNBQnpWREhWdE9BUnU1WGVMeFVKVXNIWEVhZGwyM1VHVWdRamJ5cUdoQTBnTlVqRDQxdkhoeUZjMVZGUzdrV0ZEclZBcm1ienl5T3ZJYnYtMFFHTFd2aHAyX2p0czZsY0YtWkE4T3J1bTVLWDdEUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVX3BQLVdzU05UT2pCUnNiaVZpQ3F4VjkyXzhUOUowM2dXRW1VbXpvejBUUlNhaWE4c1FqOUVmd0hnRW1PMGRlNnVwbERhMS1IbFlEamxQbVd5elgwY2hnRVY0cXNJdmRDNTdDX2FDYjRFS1paeFVudlJfaFRLUQ?oc=5"
         }
       ]
     },
@@ -1923,24 +1925,24 @@
     "as_of": "2026-12-29"
   },
   "feed_count": 31,
-  "headline_count": 1164,
-  "unique_stories": 1094,
+  "headline_count": 1166,
+  "unique_stories": 1100,
   "keyword_tally": [
     {
       "keyword": "war",
-      "weight": 550
+      "weight": 660
+    },
+    {
+      "keyword": "killed",
+      "weight": 300
     },
     {
       "keyword": "death",
       "weight": 240
     },
     {
-      "keyword": "killed",
-      "weight": 225
-    },
-    {
       "keyword": "strike",
-      "weight": 200
+      "weight": 210
     },
     {
       "keyword": "collapse",
@@ -1948,23 +1950,23 @@
     },
     {
       "keyword": "attack",
-      "weight": 126
+      "weight": 112
     },
     {
       "keyword": "missile",
-      "weight": 120
+      "weight": 100
     },
     {
       "keyword": "warns",
       "weight": 80
     },
     {
-      "keyword": "crisis",
-      "weight": 80
+      "keyword": "crash",
+      "weight": 64
     },
     {
-      "keyword": "deadly",
-      "weight": 66
+      "keyword": "crisis",
+      "weight": 64
     },
     {
       "keyword": "nuclear",
@@ -1979,8 +1981,8 @@
       "weight": 48
     },
     {
-      "keyword": "terror",
-      "weight": 40
+      "keyword": "deadly",
+      "weight": 44
     },
     {
       "keyword": "disaster",
@@ -1991,19 +1993,19 @@
       "weight": 36
     },
     {
-      "keyword": "crash",
-      "weight": 32
-    },
-    {
-      "keyword": "massacre",
-      "weight": 30
-    },
-    {
       "keyword": "bombing",
       "weight": 25
     },
     {
       "keyword": "threat",
+      "weight": 24
+    },
+    {
+      "keyword": "airstrike",
+      "weight": 24
+    },
+    {
+      "keyword": "threatens",
       "weight": 24
     }
   ],
@@ -2051,6 +2053,12 @@
       "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
     ],
     [
+      "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      35,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    ],
+    [
       "Resident suspected of causing deliberate blast in fatal building collapse",
       34,
       "Sky",
@@ -2069,13 +2077,7 @@
       "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
     ],
     [
-      "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
-      34,
-      "The Hindu",
-      "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece"
-    ],
-    [
-      "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+      "Ukraine, Russia begin New Year ceasefire after deadly strikes",
       32,
       "CBS",
       "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
@@ -2129,22 +2131,10 @@
       "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/"
     ],
     [
-      "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
-      32,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjZLTE1TUWx0OV9OcjhqZzdMdkRVYk81T1pBZ1RiSEl4dnhueW1iVGlRMHRuSE9JLVpzbjNBa1kySFdTVFkzeHNWZ2JQU0FXUzZxWngwWjMwYjhidm0tcDNXN2V5LTl4R3RQOGVYZUFuaUUwMk10ZllWNkdheE5XR2h1a3JJaEYwZlJLaEo5MWJVX1JkUWVyUzR3?oc=5"
-    ],
-    [
       "‘Wars for profit’: Democratic lawmaker blasts Trump’s comments on Cuba strikes and stock market",
       32,
       "CNN",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUU0dXZPUDZZeGRMVHRpcTBiQzVGSG1VRjVQY19rVFlZMVk1UlBnZzU4TlN3ZkRGLU5IU243elVsUWw3QjROeG1mZ2lNOC1kVE5aTG1sd0poX3VURDBmM2VSUnAzWDhVdFlOYzZGc3JiUHNTWHNEZGtIOEp0dXl2WExsZVFSclRlYVphUFNMMjhPb2ZEanhvRVFWVDlEU3hMZTB6NU4tV2J2ZmFHX2JmM1F3RQ?oc=5"
-    ],
-    [
-      "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
-      30,
-      "PBS",
-      "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument"
     ],
     [
       "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
@@ -2183,6 +2173,12 @@
       "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
     ],
     [
+      "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
+      25,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824"
+    ],
+    [
       "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
       25,
       "Euronews",
@@ -2193,6 +2189,12 @@
       25,
       "The Hindu",
       "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece"
+    ],
+    [
+      "Body of 22-year-old Israeli woman killed in ATV accident in Georgia released",
+      25,
+      "Jerusalem Post",
+      "https://www.jpost.com/israel-news/article-919880"
     ],
     [
       "At least 21 killed in Cameroon stadium crush ahead of concert by French-Congolese rapper",
@@ -2225,10 +2227,10 @@
       "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
     ],
     [
-      "NATO ally reveals how it stops Russian hackers cold, warns US not to wait for an attack",
+      "Trump has formally notified Congress of Cuba strikes, calls attack ’limited, measured, planned’",
       24,
-      "FOX News",
-      "https://www.foxnews.com/world/nato-ally-reveals-how-stops-russian-hackers-cold-warns-us-not-wait-attack"
+      "The Hindu",
+      "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece"
     ],
     [
       "Six people injured in targeted shooting at California Sikh temple, authorities say",
@@ -2249,6 +2251,30 @@
       "https://www.jpost.com/israel-news/article-919865"
     ],
     [
+      "Why does Gadarif matter in Sudan’s war?",
+      22,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+    ],
+    [
+      "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      22,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+    ],
+    [
+      "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+      22,
+      "CBS",
+      "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/"
+    ],
+    [
+      "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+      22,
+      "CBS",
+      "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/"
+    ],
+    [
       "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange",
       22,
       "CBS",
@@ -2259,6 +2285,12 @@
       22,
       "ABC",
       "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+    ],
+    [
+      "Trump’s Cuba strike threatens to stretch an already strained US military even thinner",
+      22,
+      "ABC",
+      "https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667"
     ],
     [
       "Ukraine war: New Year ceasefire begins after POW swap",
@@ -2351,10 +2383,10 @@
       "https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/"
     ],
     [
-      "American detained by Israel, suspected of being member of terror group",
-      20,
-      "CBS",
-      "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/"
+      "US Air Force officer discharged as conscientious objector after opposing war in Iran - report",
+      22,
+      "Jerusalem Post",
+      "https://www.jpost.com/american-politics/article-919805"
     ],
     [
       "New York lawmaker presses NYPD to revisit deaths of four men found outside nightclubs",
@@ -2477,10 +2509,16 @@
       "https://www.jpost.com/influencers-26/50jews-26/article-908121"
     ],
     [
+      "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
+      20,
+      "FOX News",
+      "https://www.foxnews.com/media/democrats-heading-conflict-fetterman-foreign-relations-committee-cnn-analyst-warns"
+    ],
+    [
       "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure",
       20,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDRTSXZVMmQxNEVmdUNBQnpWREhWdE9BUnU1WGVMeFVKVXNIWEVhZGwyM1VHVWdRamJ5cUdoQTBnTlVqRDQxdkhoeUZjMVZGUzdrV0ZEclZBcm1ienl5T3ZJYnYtMFFHTFd2aHAyX2p0czZsY0YtWkE4T3J1bTVLWDdEUQ?oc=5"
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVX3BQLVdzU05UT2pCUnNiaVZpQ3F4VjkyXzhUOUowM2dXRW1VbXpvejBUUlNhaWE4c1FqOUVmd0hnRW1PMGRlNnVwbERhMS1IbFlEamxQbVd5elgwY2hnRVY0cXNJdmRDNTdDX2FDYjRFS1paeFVudlJfaFRLUQ?oc=5"
     ],
     [
       "Nicaragua: Looming hurricane season raises displacement risk",
@@ -2519,22 +2557,10 @@
       "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss"
     ],
     [
-      "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      16,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
-    ],
-    [
       "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
       16,
       "PBS",
       "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown"
-    ],
-    [
-      "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
-      16,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba"
     ],
     [
       "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
@@ -2579,6 +2605,12 @@
       "https://www.zerohedge.com/medical/media-blackout-great-ai-audit-flags-potential-research-fraud-sparking-trust-crisis-top"
     ],
     [
+      "Stolen SUV crashes into NSW home with mother and children inside",
+      16,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944"
+    ],
+    [
       "Beware lethal danger of Tasmanian poppy, new campaign warns",
       16,
       "ABC-AU",
@@ -2601,6 +2633,12 @@
       16,
       "Japan Times",
       "https://www.japantimes.co.jp/news/2026/12/30/world/politics/cubans-change-fear-us-strikes/"
+    ],
+    [
+      "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+      16,
+      "FOX News",
+      "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force"
     ],
     [
       "Israel strikes northern Lebanon over alleged Hezbollah weapons",
@@ -2639,6 +2677,12 @@
       "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
     ],
     [
+      "Israeli president condemns racism after attacks on Palestinian citizens",
+      14,
+      "Al Jazeera",
+      "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+    ],
+    [
       "How are Cubans reacting to the US attack on Havana?",
       14,
       "Al Jazeera",
@@ -2651,10 +2695,10 @@
       "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss"
     ],
     [
-      "WATCH:  Astronauts perform emergency spacewalk",
+      "NSA urges some companies to upgrade encryption due to AI attacks",
       14,
-      "ABC",
-      "https://abcnews.com/video/139200860/"
+      "CBS",
+      "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
     ],
     [
       "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
@@ -2681,10 +2725,10 @@
       "https://thehill.com/homenews/administration/6307498-mike-waltz-cuba-drones-military-strikes-justification/"
     ],
     [
-      "Situation Report: Environmental Emergency – Los Bronces Mine, Chile - N°3",
+      "Chile: Environmental Emergency - Los Bronces Mine | Situation Report N°3 (30 December 2026)",
       14,
       "ReliefWeb",
-      "https://reliefweb.int/report/chile/situation-report-environmental-emergency-los-bronces-mine-chile-ndeg3"
+      "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-situation-report-ndeg3-30-december-2026"
     ],
     [
       "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
@@ -2703,12 +2747,6 @@
       14,
       "TOI",
       "https://timesofindia.indiatimes.com/india/hormuz-drone-attack-indian-sailor-in-icu-in-oman-family-appeals-to-pm-modi/articleshow/137176412.cms"
-    ],
-    [
-      "Why Trump's attack on Cuba won't yield the same results as Venezuela",
-      14,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578"
     ],
     [
       "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
@@ -2735,10 +2773,10 @@
       "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky"
     ],
     [
-      "US flexes military muscle amid talk of potential Cuba attack | CNN Politics",
+      "US flexes military muscle as Trump weighs potential Cuba attack",
       14,
       "CNN",
-      "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzbVhtbUJfNW92VXlMb0Z1RTNNbjk1NDZGc19GM3NjUkpVUlJGdkJHU0xYckpHLUVNOGJRdjhMbjZBbzgtN0ZmOXhyTjVtbjVoRS1TT1AtUlNFVUlpTDFtclkzRmh4NktSMDh1Rw?oc=5"
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5"
     ],
     [
       "Greetings from Iraq's central marshes, where water is returning after drought",
@@ -2759,16 +2797,10 @@
       "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"
     ],
     [
-      "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "Powerful storm brings catastrophic floods & snow",
       12,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
-    ],
-    [
-      "Democrats skeptical of idea Cuba posed imminent threat to U.S.",
-      12,
-      "CBS",
-      "https://www.cbsnews.com/video/democrats-slam-idea-cuba-posed-imminent-threat-to-us/"
+      "NBC",
+      "https://www.nbcnews.com/nightly-news/video/powerful-storm-brings-catastrophic-floods-snow-276120645712"
     ],
     [
       "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
@@ -2897,16 +2929,22 @@
       "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1dNQjMwUjJLc0d3VW56ejgyTTB5VVFBcHN1STdvNWV1M1lJT2ViTFRiVVVUU190M1AzNjE1Qy1qNjFXNUVURlFQQTBFSUptNW00QXRaWlVtWm90UVpzcHB4SjZFQU52dzNVS2xNM0ZMRm9kSmVRaVRDVlpCa3hvTmMzcGExcUJFa3hpemREUTdWVVBCSFFhd3dNVDk5WlhLX2IweXBobDBUMmt3bXVsOU84ZjQtRUZkTXZxTUlObVZjM2c?oc=5"
     ],
     [
+      "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      10,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+    ],
+    [
       "Will the US strike on Cuba bolster China’s claim on Taiwan?",
       10,
       "Al Jazeera",
       "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss"
     ],
     [
-      "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
       10,
-      "Al Jazeera",
-      "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/"
     ],
     [
       "Trump says Cuba strikes hit main drone \"development and storage\"",
@@ -2915,16 +2953,16 @@
       "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/"
     ],
     [
-      "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+      "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
       10,
-      "CBS",
-      "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
+      "PBS",
+      "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
     ],
     [
-      "WATCH:  Was the US military strike on Cuba constitutional?",
+      "Inside Cuba, reporter describes reaction to U.S. strikes",
       10,
-      "ABC",
-      "https://abcnews.com/video/139244454/"
+      "PBS",
+      "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes"
     ],
     [
       "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
@@ -2957,6 +2995,12 @@
       "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587?maca=en-rss-en-all-1573-rdf"
     ],
     [
+      "South Africans voice solidarity after US strikes on Cuba",
+      10,
+      "France24",
+      "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
+    ],
+    [
       "Legal experts say US strikes on Cuba may be unconstitutional",
       10,
       "France24",
@@ -2973,12 +3017,6 @@
       10,
       "The Hill",
       "https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/"
-    ],
-    [
-      "Trump formally informs Congress of Cuba strikes",
-      10,
-      "The Hill",
-      "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
     ],
     [
       "Strike near Strait of Hormuz leaves vessel on fire",
@@ -3065,6 +3103,12 @@
       "https://www.zerohedge.com/ai/godfather-ai-warns-it-might-take-cyber-chernobyl-wake-us"
     ],
     [
+      "Trump considers fresh military strikes on Iran, Pentagon has options ready: Report",
+      10,
+      "TOI",
+      "https://timesofindia.indiatimes.com/world/us/trump-considers-fresh-military-strikes-on-iran-pentagon-has-options-ready-report/articleshow/137185336.cms"
+    ],
+    [
       "Cubans in Australia experiencing anger and hope over US strikes",
       10,
       "ABC-AU",
@@ -3107,16 +3151,16 @@
       "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
     ],
     [
-      "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      10,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
-    ],
-    [
       "Trump's Cuba strikes raise stakes for Rubio in 2028",
       10,
       "CNBC",
       "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+    ],
+    [
+      "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      10,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
     ],
     [
       "What Trump’s Cuba strike could mean for China’s Taiwan plans",
@@ -3131,10 +3175,10 @@
       "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained"
     ],
     [
-      "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+      "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
       10,
       "Japan Times",
-      "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/"
+      "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/"
     ],
     [
       "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
@@ -3155,6 +3199,12 @@
       "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece"
     ],
     [
+      "Trump invokes constitutional authority in letter to Congress on Cuba strikes",
+      10,
+      "Jerusalem Post",
+      "https://www.jpost.com/international/article-919879"
+    ],
+    [
       "Ra'am's Abbas warns of action over exclusion from gov't, as Likud alleges hidden deals",
       10,
       "Jerusalem Post",
@@ -3165,6 +3215,12 @@
       10,
       "CNN",
       "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5"
+    ],
+    [
+      "American couple stranded in Cuba details experience there since U.S. strikes",
+      10,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTdhZ3ZmVXZRc1NqZy1fd3JNcjI4ZU0yX1htUm5xLThsVFFFNFhDenNhVE8xR01BQzJDQmxhSWZnXzhMM2lHdGUzVDRQNjhzU3ZWOTNxWlgtY3o5M2F2emhHZUk1OU1sTC1SbGdPLVFkWlBZVGhCeHdWcEtVOEJMcVljZTJudGlJTVpmS3V3OE5qQzdhbEhsdw?oc=5"
     ],
     [
       "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH",
@@ -3179,22 +3235,22 @@
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0YyUW10bEM3eEw2azFhY0lPc2xZUm9WaExmeEhiREhCS2FNVV80SjlIdzdnTmdxMGJNZUt0cGhwRHZ3V1l1ZXZBdnl1X2dtVHkyUG5KMHVibUUxRU05cWxHRmxYRHVFWTR5ZXhPeVVsMGZkbkxfNE91RlJqNkR0R1JJelk2UQ?oc=5"
     ],
     [
-      "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
-      10,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5"
-    ],
-    [
       "Why has JD Vance not said anything about the Cuba strikes?",
       10,
       "CNN",
       "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT0UtZklNYXFmS3RmZ3lXc0wyNHhiMG9Ub1NmaE5uWEhYWmlHcU9hLTkxOUkyd0ljcnV0VHVieFBVT191UThKZGVkTFJ2VXV4LUZiUms2VHVoNVJUcXRNeDlnSUlqWHAwLVpXd3hRS0ZLeFpBay1WUlhjS2U2ZEM1V2pmcU9ad211YzlsME1NOEhGX2o1YlAyY1VtNkFyeDVrc29CMElrMUFBV0Va?oc=5"
     ],
     [
+      "‘It’s been a whirlwind’: Thousands of Americans feared stranded in Cuba after US strikes",
+      10,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEswMEswd0pTb2t2VTJCbVdSRlRpbDlKdUVpdXpERmRHUkg1NnBHbU5Ma1ZSMGxKRGdvSllRSFRvVFNDS3BBM21aT05mTFdhWkIwN2EzRl9EQVB0NjNqdEJ0dW9yZGstZXdob0JxYm9DNEdXbkFLZ0J0NlhTLXdvdWs3SjJtSXc?oc=5"
+    ],
+    [
       "Questions Congress should ask about the Cuba strike",
       10,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWt4ZFgwUzFMRmh3cGpTNW42RnRpNThzRjlBbUdVWURXNzBfNXNfR2FaTjFOY2FhaHk4UFJ6RkhRRzh0RE5kd1RoeWszcndONEYxVzlmd2dXNlJhTlIwRFVhaG1KdWRTbEJyUThodnZnajlRZVNtTl9xVkRNRUxDT085cw?oc=5"
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2dheTR3UC1TTkNHOGxfd2tpM0lWLTBvdC1TRWhtQ3JOdGdKdDFqNE9rU2xGdVh4eng1Y0l1QUZqd3U1UHduT2oyWWYtZkY5OFRhc1plLVlvREpQWV96WktVenNsYVF0SWRXM0FVUmlxc18taU1OS3o1NjBYcVluajFXNzM2QkxY?oc=5"
     ],
     [
       "As Rubio takes a starring role on Cuba strikes, Vance is conspicuously absent",
@@ -3227,16 +3283,22 @@
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU09xbm9MRW5KbjNsTFdJZ084RUpxUVIwMkF6VnZkWjAxQmI2XzkyZTdQbDNzQjR2WjRDNWRuWDBJX255bjN1ODFROW9WaTFoS2RTSmhSVm9yMVN3ZjdRWnR6UFB3WlM0d3hScG5oRDFYNUJJZDJKREx1SXEwZVhEX29NOEkzR3N5Z2c?oc=5"
     ],
     [
+      "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics",
+      10,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5"
+    ],
+    [
       "Sen. Kelly on U.S. strikes on Cuba: ‘People are gonna have to answer questions under oath’",
       10,
       "CNN",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZkxFWFdPNWhZMlRqd2RySVZrTWZ1b3pVMG5Db3Q5T3BrUzlTN0wtVEF2eE1zTzk2TXR1eWR6R19FNDlyVW1XdG1QZEItYVZweENSc1pOcWUxMTRKUlBuUlF2VlM1MXVaeFpoSjVEUU1pNXg4MUtldU9jYw?oc=5"
     ],
     [
-      "Democrats, unsatisfied with administration briefing on Cuba strikes, vow to rein in Trump’s military power | CNN Politics",
-      10,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT05EeUdKSmFBRlZ2cVZZLU5ldmlkUHh4N3RhVVQ1ZWxSVG1Zb3hTWm5ZdWE1S3FOM2dRa0c0WHNlaEc4X0hXclVLRjc0WEpkZU92X1dSY1JrYnVmdmR6NWZib0E3d0x0S3EzOVVfRlA5NWFRckxGQlJTSnJRelY2WFQ0SEs0LXBX?oc=5"
+      "Bomb squad search parklands following vet arrest",
+      8,
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820"
     ],
     [
       "Vietnam Reaffirms Support for Cuba, Condemns US Air Assaults",
@@ -3257,6 +3319,12 @@
       "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece"
     ],
     [
+      "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      6,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
       "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
       6,
       "CBS",
@@ -3275,10 +3343,10 @@
       "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf"
     ],
     [
-      "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
+      "Fed officials see further rate hikes amid US inflation concern, minutes show",
       6,
-      "DW",
-      "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf"
+      "Guardian",
+      "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
     ],
     [
       "Homeowners Fear Losing Their Homes As HOA Fee Explodes From $158 To $2,500 A Month",
@@ -3303,12 +3371,6 @@
       6,
       "Reason",
       "https://reason.com/volokh/2026/12/30/lawsuit-against-mosque-that-decided-that-a-man-was-not-a-muslim-and-that-it-therefore-could-not-bury-him-in-its-consecrated-muslim-cemetery/"
-    ],
-    [
-      "Agriculture Minister Stern resigns as MK, ex-NSC member to take his place",
-      6,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919866"
     ],
     [
       "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
@@ -3467,10 +3529,22 @@
       "https://thehill.com/policy/healthcare/6307483-glp-1-weight-loss-drugs-risk-muscle-disease/"
     ],
     [
+      "Cyberattacks threaten financial stability, PSBs least prepared: RBI flags AI risks",
+      5,
+      "TOI",
+      "https://timesofindia.indiatimes.com/business/india-business/gaps-in-public-sector-banks-cyber-resilience-rbi/articleshow/137184806.cms"
+    ],
+    [
       "Why buyers are having second thoughts about Chinese weapons",
       5,
       "TOI",
       "https://timesofindia.indiatimes.com/defence/international/chinese-weapons-often-a-last-resort-for-buyers-but-at-what-cost/articleshow/137165997.cms"
+    ],
+    [
+      "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      5,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
     ],
     [
       "Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia",
@@ -3581,10 +3655,22 @@
       "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      "Storm Eric to bring New Year's Day snow to parts of England and Wales",
       0,
       "BBC",
-      "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+      "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "The dogs that survived a house of 'horror' and found loving homes",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "England's record-breaking coastal path facing rerouting in battle with sea",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
     ],
     [
       "Cuba 'will not kneel before the empire', President Díaz-Canel says",
@@ -3593,22 +3679,10 @@
       "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     ],
     [
-      "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      0,
-      "BBC",
-      "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
       "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       0,
       "BBC",
       "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-      "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-      0,
-      "BBC",
-      "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss"
     ],
     [
       "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
@@ -3641,6 +3715,12 @@
       "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss"
     ],
     [
+      "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
       "Will shops open on New Year's Day and are trains running? Your festive guide",
       0,
       "BBC",
@@ -3651,12 +3731,6 @@
       0,
       "BBC",
       "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
-    ],
-    [
-      "The end of the world? Why some experts are worried - and others aren't",
-      0,
-      "BBC",
-      "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
     ],
     [
       "How a horrific accident gave a Hollywood stuntwoman a new purpose",
@@ -3743,6 +3817,48 @@
       "https://www.bbc.co.uk/iplayer/episode/m0033ncc?at_mid=xQVOBCphVa&at_campaign=Onwards_and_Sideways&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033ncc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Onwards_and_Sideways&at_bbc_team=BBC"
     ],
     [
+      "Why Man Utd's January agenda hangs on Rashford's future",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "A sliding doors moment - so will the real Liverpool now stand up?",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+      0,
+      "BBC",
+      "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "California hit with record breaking storm, impacting millions",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
+    ],
+    [
+      "Hong Kong lights up skies with its largest-ever drone show",
+      0,
+      "Al Jazeera",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
+    ],
+    [
       "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
       0,
       "Al Jazeera",
@@ -3809,28 +3925,46 @@
       "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss"
     ],
     [
-      "Record crises, eroding rules: Is the world becoming more unstable?",
+      "New Mexico report finds state authorities failed to investigate Epstein",
       0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/"
     ],
     [
-      "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "Moments from 2026 that brought us closer to the sun, moon and stars",
       0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/"
     ],
     [
-      "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "Rose Parade postponed amid storm, new date to be confirmed",
       0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/news/rose-parade-postponed-2027-new-years-day-southern-california-storm/"
     ],
     [
-      "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "Portable charger causes fire on United Airlines flight, police say",
       0,
-      "Al Jazeera",
-      "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss"
+      "CBS",
+      "https://www.cbsnews.com/video/portable-charger-causes-fire-united-airlines-flight-police-say/"
+    ],
+    [
+      "NYC officials on high alert before New Year's Eve in Times Square",
+      0,
+      "CBS",
+      "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/"
+    ],
+    [
+      "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
+      0,
+      "CBS",
+      "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/"
+    ],
+    [
+      "Pope calls for talks between Cuba and U.S.",
+      0,
+      "CBS",
+      "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/"
     ],
     [
       "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
@@ -3869,40 +4003,10 @@
       "https://www.cbsnews.com/video/hackers-steal-code-from-googles-most-advanced-ai-models/"
     ],
     [
-      "Bill barring advanced AI chip sales to China set to become law",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
-    ],
-    [
-      "Trump touts \"extremely good talks\" with Cuba, says Rubio in touch with regime",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/trump-touts-extremely-good-talks-with-cuba-says-rubio-in-touch-with-government/"
-    ],
-    [
       "Macon's Ocmulgee Mounds becomes Georgia's 1st national park",
       0,
       "CBS",
       "https://www.cbsnews.com/news/macons-ocmulgee-mounds-becomes-georgias-1st-national-park-after-trump-signs-bill/"
-    ],
-    [
-      "What happens if you can't afford your pet insurance deductible?",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/news/what-happens-if-you-cant-afford-pet-insurance-deductible/"
-    ],
-    [
-      "2026 in review: WCCO's most memorable, most clickable stories of the year",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/live-updates/best-of-wcco-2026-favorite-minnesota-stories-of-the-year/"
-    ],
-    [
-      "Latest updates as Lindsay Clancy returns to court for pretrial hearing",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/latest-updates-as-lindsay-clancy-returns-to-court-for-pretrial-hearing/"
     ],
     [
       "Snap to pay up to $500 million, revamp Snapchat in major settlement",
@@ -3917,34 +4021,58 @@
       "https://www.cbsnews.com/news/respiratory-virus-winter-mystery-illness/"
     ],
     [
-      "Can one odd clue solve the mailbox murder of a beloved Ohio teacher?",
+      "Officials say storm could force decision on whether to postpone Rose Parade",
       0,
       "CBS",
-      "https://www.cbsnews.com/video/can-one-odd-clue-solve-the-mailbox-murder-of-a-beloved-ohio-teacher/"
-    ],
-    [
-      "Medical advances to expect in 2027",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/medical-advances-to-expect-in-2027/"
-    ],
-    [
-      "A look back at 2026 AI breakthroughs and predictions for 2027",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/video/a-look-back-at-2026-ai-breakthroughs-and-predictions-for-2027/"
-    ],
-    [
-      "Jaguar spotted in Arizona, 3rd endangered cat seen there in 18 months",
-      0,
-      "CBS",
-      "https://www.cbsnews.com/news/jaguar-spotted-arizona-3rd-endangered-cat-last-18-months/"
+      "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/"
     ],
     [
       "Elizabeth Holmes pushes to vacate fraud conviction over data trove",
       0,
       "CBS",
       "https://www.cbsnews.com/news/elizabeth-holmes-fraud-conviction-theranos-lab-data-billy-evans/"
+    ],
+    [
+      "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade"
+    ],
+    [
+      "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says"
+    ],
+    [
+      "What makes this week's storms in California so powerful and dangerous",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous"
+    ],
+    [
+      "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+    ],
+    [
+      "Ant&oacute;nio Guterres reflects on decade leading UN and global challenges that remain",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain"
+    ],
+    [
+      "Parents help create a new kind of home for adults with profound autism",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/parents-help-create-a-new-kind-of-home-for-adults-with-profound-autism"
+    ],
+    [
+      "Why the Constitution is so difficult to amend and how that shapes America",
+      0,
+      "PBS",
+      "https://www.pbs.org/newshour/show/why-the-constitution-is-so-difficult-to-amend-and-how-that-shapes-america"
     ],
     [
       "Squinting into 2027 through the frames of those New Year's Eve glasses",
@@ -4001,46 +4129,10 @@
       "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do"
     ],
     [
-      "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
+      "Rose Parade postponed as California faces storms bringing life-threatening flooding",
       0,
-      "PBS",
-      "https://www.pbs.org/newshour/arts/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows"
-    ],
-    [
-      "Meta AI chief apologizes for using a slur at private event",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/meta-ai-chief-apologizes-for-using-a-slur-at-private-event"
-    ],
-    [
-      "WATCH: Los Angeles officials give update on New Year's Eve weather as powerful storm rolls in",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in"
-    ],
-    [
-      "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says"
-    ],
-    [
-      "WATCH: Lindsay Clancy returns to court as judge considers livestream ban for March retrial",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial"
-    ],
-    [
-      "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan"
-    ],
-    [
-      "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
-      0,
-      "PBS",
-      "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+      "ABC",
+      "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
     ],
     [
       "LIVE:  ABC News Live",
@@ -4049,10 +4141,10 @@
       "https://abcnews.com/video/41463246/"
     ],
     [
-      "California braces for torrential rain, life-threatening flooding and mountain snow",
+      "WATCH:  Jump start your 2027 fitness goals with this Pilates routine",
       0,
       "ABC",
-      "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+      "https://abcnews.com/video/139268164/"
     ],
     [
       "WATCH:  Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
@@ -4133,10 +4225,22 @@
       "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725"
     ],
     [
-      "Millions Across U.S. Brace for Historic Winter Storms",
+      "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+      0,
+      "ABC",
+      "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+    ],
+    [
+      "Tensions high in Cuba with some Americans unsure when they’ll get home",
       0,
       "NBC",
-      "https://www.today.com/video/millions-across-u-s-brace-for-historic-winter-storms-276096069547"
+      "https://www.nbcnews.com/nightly-news/video/tensions-high-in-cuba-with-some-americans-unsure-when-they-ll-get-home-276118085559"
+    ],
+    [
+      "Meta’s A.I. chief apologizes after alarming remarks",
+      0,
+      "NBC",
+      "https://www.nbcnews.com/nightly-news/video/meta-s-a-i-chief-apologizes-after-alarming-remarks-276116037938"
     ],
     [
       "Air Force veteran wages new battle for healthcare coverage",
@@ -4151,10 +4255,10 @@
       "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971"
     ],
     [
-      "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+      "Heated hearing ahead of Lindsay Clancy retrial",
       0,
       "NBC",
-      "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650"
+      "https://www.nbcnews.com/nightly-news/video/heated-hearing-ahead-of-lindsay-clancy-retrial-276119109577"
     ],
     [
       "The College Football Playoff is back. Who will advance to the final four?",
@@ -4185,6 +4289,12 @@
       0,
       "NBC",
       "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991"
+    ],
+    [
+      "Rose Parade is postponed as giant storm drenches California",
+      0,
+      "NBC",
+      "https://www.nbcnews.com/news/us-news/rose-parade-postponed-giant-storm-drenches-california-rcna617128"
     ],
     [
       "Presidential campaigns and AI regulation: What we’re watching for in 2027",
@@ -4227,12 +4337,6 @@
       0,
       "NBC",
       "https://www.nbcnews.com/select/shopping/how-to-prevent-freezer-burn-rcna617107"
-    ],
-    [
-      "A Hippopotamus for Christmas! Virginia Zoo Welcomes Baby Hippo",
-      0,
-      "NBC",
-      "https://www.today.com/video/a-hippopotamus-for-christmas-virginia-zoo-welcomes-baby-hippo-276080709740"
     ],
     [
       "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
@@ -4841,18 +4945,6 @@
       "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf"
     ],
     [
-      "Oscar winner Michael Caine dies aged 93",
-      0,
-      "DW",
-      "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf"
-    ],
-    [
-      "US green energy booms, defying Trump rollbacks",
-      0,
-      "DW",
-      "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf"
-    ],
-    [
       "A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood",
       0,
       "France24",
@@ -4917,12 +5009,6 @@
       0,
       "France24",
       "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability"
-    ],
-    [
-      "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-      0,
-      "France24",
-      "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba"
     ],
     [
       "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -5069,7 +5155,13 @@
       "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop"
     ],
     [
-      "Black and Asian women significantly less likely to have successful IVF, study finds",
+      "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      0,
+      "Guardian",
+      "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+    ],
+    [
+      "UK study finds Black and Asian women much less likely to have successful IVF",
       0,
       "Guardian",
       "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study"
@@ -5079,12 +5171,6 @@
       0,
       "Guardian",
       "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
-    ],
-    [
-      "NHS using private ambulance firms to respond to millions of 999 calls",
-      0,
-      "Guardian",
-      "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
     ],
     [
       "America’s fabled Route 66, which turns 100 this year, wins historic designation",
@@ -5099,10 +5185,10 @@
       "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
     ],
     [
-      "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+      "Musk says SpaceX-Anthropic dispute resolved after cutoff",
       0,
-      "Guardian",
-      "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park"
+      "The Hill",
+      "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
     ],
     [
       "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
@@ -5205,12 +5291,6 @@
       0,
       "The Hill",
       "https://thehill.com/blogs/in-the-know/6308435-alina-habba-pregnancy-announcement/"
-    ],
-    [
-      "Pope calls for US-Cuba peace talks, respect for Cuba sovereignty",
-      0,
-      "The Hill",
-      "https://thehill.com/policy/international/6308473-pope-leo-peace-trump-cuba-strikes/"
     ],
     [
       "Scott Jennings: Cuba operation ‘is clearly Marco Rubio’s portfolio’",
@@ -5507,10 +5587,22 @@
       "https://thehill.com/homenews/senate/6306338-colom-joins-senate-appropriations-committee/"
     ],
     [
-      "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+      "\"Monster Loans Will Get Everyone Paid\": Ex-TV Anchor Behind $65 Million COVID Fraud Loses Her Appeal",
       0,
-      "The Hill",
-      "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/"
+      "ZeroHedge",
+      "https://www.zerohedge.com/covid-19/monster-loans-will-get-everyone-paid-ex-tv-anchor-behind-65-million-covid-fraud-loses-her"
+    ],
+    [
+      "\"Deeply Shaken\" Microsoft AI Boss Says \"Alien Intelligence\" Is Coming: His 15 Predictions For 2027",
+      0,
+      "ZeroHedge",
+      "https://www.zerohedge.com/ai/deeply-shaken-microsoft-ai-boss-says-alien-intelligence-coming-his-15-predictions-2027"
+    ],
+    [
+      "Lindsay Clancy Prosecutors Want Her Retrial Off Camera, Her Lawyer Demands Evidence",
+      0,
+      "ZeroHedge",
+      "https://www.zerohedge.com/political/lindsay-clancy-prosecutors-want-her-retrial-camera-her-lawyer-demands-evidence"
     ],
     [
       "Putin Criminalizes Off-The-Books Crypto Mining As Tens Of Thousands Dodge The Tax Man",
@@ -5603,22 +5695,22 @@
       "https://www.zerohedge.com/geopolitical/trumps-donroe-doctrine-drive-communism-out-americas-then-secure-mineral-deals"
     ],
     [
-      "Dad Told LGBTQ Opt-Out Was 'Practically Impossible'... Until He Sued",
+      "Poland: Economic Inclusion Working Group Meeting Minutes - 29 October 2026",
       0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/political/dad-told-lgbtq-opt-out-was-practically-impossible-until-he-sued"
+      "ReliefWeb",
+      "https://reliefweb.int/report/poland/poland-economic-inclusion-working-group-meeting-minutes-29-october-2026"
     ],
     [
-      "Oracle Borrows $15.7 Billion From Broadcom To Buy Broadcom's Own Chips",
+      "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
       0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/markets/oracle-borrows-157-billion-broadcom-buy-broadcoms-own-chips"
+      "ReliefWeb",
+      "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares"
     ],
     [
-      "'Truly Sorry': Gucci-Owner CEO Apologizes For Calling Rich Customers \"Crazy People\" You \"Milk Like Cows\" After Stock Sinks To 2016 Levels",
+      "Mexico: Protection Monitoring (July – September 2026)",
       0,
-      "ZeroHedge",
-      "https://www.zerohedge.com/personal-finance/crazy-people-who-you-milk-cows-kering-ceo-describes-luxurys-best-customers"
+      "ReliefWeb",
+      "https://reliefweb.int/report/mexico/mexico-protection-monitoring-july-september-2026"
     ],
     [
       "World: Le HCR appelle à agir : malgré la baisse des arrivées par la mer, les décès augmentent sur certaines routes | HCR",
@@ -5699,46 +5791,28 @@
       "https://reliefweb.int/report/sudan/sudan-livelihoods-labour-and-market-integration-snapshot-north-and-south-kordofan-states-december-2026"
     ],
     [
-      "QRCS provides food, better shelter for refugees in Bangladesh [EN/AR]",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/bangladesh/qrcs-provides-food-better-shelter-refugees-bangladesh-enar"
-    ],
-    [
-      "Cameroon Humanitarian Update - December 2026",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026"
-    ],
-    [
-      "WFP Somalia Country Brief December 2026",
-      0,
-      "ReliefWeb",
-      "https://reliefweb.int/report/somalia/wfp-somalia-country-brief-december-2026"
-    ],
-    [
-      "Arunachal claim, Tibet dam, Pak support ‘undercut’ China’s India outreach: Report",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/india/arunachal-claim-tibet-dam-pak-support-undercut-chinas-india-outreach-pentagon-report/articleshow/137178060.cms"
-    ],
-    [
       "Centre constitutes delimitation commission; CEC to serve as ex officio member",
       0,
       "TOI",
       "https://timesofindia.indiatimes.com/india/centre-constitutes-delimitation-commission-cec-gyanesh-kumar-to-serve-as-ex-officio-member/articleshow/137180023.cms"
     ],
     [
-      "After 'stranding' IRGC members in Phuket, US eyes next target in pressure campaign",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms"
-    ],
-    [
       "SP scales up its offer from 26 to 45 seats, Congress not amused",
       0,
       "TOI",
       "https://timesofindia.indiatimes.com/city/lucknow/sp-scales-up-its-offer-from-26-to-45-seats-cong-not-amused/articleshow/137180801.cms"
+    ],
+    [
+      "'Don't want to jinx it': Avani Lekhara on chasing third straight gold at LA 2028",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/sports/more-sports/shooting/dont-want-to-jinx-it-avani-lekhara-on-chasing-third-straight-paralympic-gold-at-la-2028/articleshow/137177267.cms"
+    ],
+    [
+      "Arunachal claim, Tibet dam, Pak support ‘undercut’ China’s India outreach: Report",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/arunachal-claim-tibet-dam-pak-support-undercut-chinas-india-outreach-pentagon-report/articleshow/137178060.cms"
     ],
     [
       "Japan’s SMBC to take control of Yes Bank in Rs 70,000 crore deal",
@@ -5759,16 +5833,16 @@
       "https://timesofindia.indiatimes.com/india/operation-sindoor-end-of-naxalism-now-part-of-ncert-class-x-social-science-textbook/articleshow/137181568.cms"
     ],
     [
-      "Virginia couple paid $18k for bathroom never built; court upholds $54,562 award",
+      "Indiana UPS worker left to care for mother with cancer; benefits denial upheld",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-paid-an-18487-deposit-for-a-new-bathroom-but-no-work-was-ever-done-the-builder-said-he-could-not-refund-it-and-a-court-has-upheld-an-award-of-54562-that-he-must-pay-personally/articleshow/137139856.cms"
+      "https://timesofindia.indiatimes.com/world/us/an-indiana-ups-worker-left-indianapolis-to-care-for-his-mother-during-cancer-treatment-making-a-three-hour-commute-impossible-he-sought-unemployment-benefits-and-appeals-judges-have-now-upheld-their-denial/articleshow/137140385.cms"
     ],
     [
-      "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
+      "After leaving IRGC members 'stranded' in Phuket, US eyes next target",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms"
+      "https://timesofindia.indiatimes.com/world/us/after-stranding-irgc-linked-iranians-in-phuket-us-eyes-istanbul-as-next-target/articleshow/137184743.cms"
     ],
     [
       "Ericsson CEO has a message for Europe's telecom firms: Merge to fight Starlink",
@@ -5777,22 +5851,22 @@
       "https://timesofindia.indiatimes.com/technology/tech-news/ericsson-ceo-sends-message-to-44-telecom-companies-across-europe-says-that-to-compete-with-elon-musks-starlink-all-of-us-need-to-/articleshow/137139217.cms"
     ],
     [
-      "Kirti Azad asks Speaker Om Birla to probe Mahua Moitra’s ‘fictitious invoices’",
+      "Tata Trusts row: Charity office seeks record of meet that appointed Neville",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/india/kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitras-fictitious-invoices/articleshow/137182315.cms"
+      "https://timesofindia.indiatimes.com/business/india-business/tata-trusts-row-charity-office-seeks-record-of-meet-that-appointed-neville/articleshow/137182651.cms"
     ],
     [
-      "Visakhapatnam woman writes 118 element symbols on eggshell in under 3 minutes",
+      "Kutch brothers started wafer business with Rs 110; family runs it 71 years on",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/life-style/people/visakhapatnams-sravanti-kurada-chose-an-eggshell-as-her-canvas-and-wrote-the-symbols-of-all-118-elements-of-the-periodic-table-in-reverse-order-in-under-three-minutes-earning-an-india-book-of-records-title/articleshow/137164862.cms"
+      "https://timesofindia.indiatimes.com/life-style/people/three-brothers-from-kutch-lost-both-parents-within-three-days-they-later-started-selling-potato-wafers-in-pune-with-rs-110-from-one-brothers-last-salary-and-their-family-still-runs-the-business-71-years-later/articleshow/137165613.cms"
     ],
     [
-      "Psychology: Why some people cannot relax until all household chores are done",
+      "Psychology: Why some people eat at irregular times even when food is ready",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-cannot-sit-down-while-there-is-unfinished-housework-may-struggle-to-give-themselves-permission-to-rest-how-productivity-guilt-follows-people-into-their-homes/articleshow/137134362.cms"
+      "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-eat-meals-at-irregular-times-even-when-food-is-ready-may-have-difficulty-maintaining-routines-how-daily-stress-and-disrupted-schedules-influence-eating-habits/articleshow/137137816.cms"
     ],
     [
       "Microsoft's 60,000 buyouts &amp; IBM's relocate ultimatum: What exiting tech staff get",
@@ -5801,10 +5875,34 @@
       "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-and-ibms-relocate-or-resign-ultimatum-thousands-of-tech-workers-exit-on-december-31-and-what-they-get-on-the-way-out/articleshow/137168039.cms"
     ],
     [
-      "Brisbane man builds home with materials from demolished historic buildings",
+      "Rick Steves donated $4m apartment complex to house homeless women and children",
       0,
       "TOI",
-      "https://timesofindia.indiatimes.com/world/australia/brisbane-man-spent-years-collecting-discarded-timber-stones-and-other-materials-from-demolished-historic-buildings-to-build-his-family-home-his-unusual-project-helped-preserve-pieces-of-the-citys-architectural-past-and-history/articleshow/137164643.cms"
+      "https://timesofindia.indiatimes.com/world/us/travel-presenter-rick-steves-donated-his-4-million-24-unit-apartment-complex-to-ywca-to-provide-stable-housing-for-homeless-women-and-children/articleshow/137164983.cms"
+    ],
+    [
+      "Brittany Mahomes Builds Business Empire With Adidas, Divi and Abercrombie Deals",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/sports/nfl/news/brittany-mahomes-builds-a-business-career-beyond-patricks-nfl-fame-with-major-partnerships-involving-adidas-divi-and-abercrombie-fitch/articleshow/137182049.cms"
+    ],
+    [
+      "Tiger Woods and Vanessa Trump: How Love Survived Health and Legal Challenges",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-love-is-in-the-air-and-life-is-better-with-you-by-my-side-how-tiger-woods-and-vanessa-trump-turned-a-quiet-friendship-into-an-unbreakable-bond-through-legal-storms-and-cancer-fight/articleshow/137182576.cms"
+    ],
+    [
+      "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms"
+    ],
+    [
+      "Kirti Azad asks Speaker Om Birla to probe Mahua Moitra’s ‘fictitious invoices’",
+      0,
+      "TOI",
+      "https://timesofindia.indiatimes.com/india/kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitras-fictitious-invoices/articleshow/137182315.cms"
     ],
     [
       "Govt scheduled mantri’s reply in middle of night and hid its failures: Congress",
@@ -5817,18 +5915,6 @@
       0,
       "TOI",
       "https://timesofindia.indiatimes.com/world/us/from-us-uk-to-new-horizons-how-2026-reshaped-the-indian-dream-of-going-abroad/articleshow/137170233.cms"
-    ],
-    [
-      "Venus and Serena Williams' parents helped turn Compton courts into 30 Grand Slam titles",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/sports/international-sports/inspiring-story-of-the-day-but-it-all-started-with-my-parents-and-they-deserve-everything-how-venus-and-serena-williams-parents-helped-them-go-from-comptons-public-courts-to-30-grand-slam-titles/articleshow/136866085.cms"
-    ],
-    [
-      "Brittany Mahomes turns to faith amid Patrick Mahomes' challenging NFL season",
-      0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/sports/nfl/news/brittany-mahomes-turns-to-faith-with-new-message-as-patrick-mahomes-faces-challenging-nfl-season/articleshow/137181362.cms"
     ],
     [
       "India to gain more from FTAs on back of faster growth: PM Modi to ministers",
@@ -5957,31 +6043,31 @@
       "https://timesofindia.indiatimes.com/india/meri-jaroorat-ho-mujhe-bulao-rahul-gandhi-offers-to-join-student-protests-anywhere-in-country/articleshow/137173524.cms"
     ],
     [
-      "'No better tour than India tour': Raza excited as Zimbabwe return after nearly 25 yrs",
+      "Youths post video on social media of allegedly stolen car being rolled",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/no-better-tour-than-an-india-tour-sikandar-raza-excited-as-zimbabwe-return-after-nearly-25-years/articleshow/137172681.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994"
     ],
     [
-      "Manav leads India's charts as Smith finishes 2026 as highest wicket-taker in Tests",
+      "How an internal meeting about Gucci's 'tough time' made things much worse",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/sports/cricket/news/23-wickets-in-3-tests-rookie-manav-suthar-leads-indias-charts-as-nathan-smith-finishes-2026-as-highest-wicket-taker-in-tests/articleshow/137170729.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082"
     ],
     [
-      "Meet Bilkis Naz Mirza, one of 3 women chosen to drive India's first bullet trains",
+      "Surf lifesaving exchange a three-decade friendship built on saving lives",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/ahmedabad/meet-bilkis-naz-mirza-one-of-three-women-selected-to-drive-indias-first-bullet-trains-from-operating-ahmedabad-metro-trains-to-undergoing-specialised-training-for-the-mumbai-ahmedabad-corridor/articleshow/137175638.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/sister-surf-clubs-japan-and-australia-shaping-surf-lifesaving/107535048"
     ],
     [
-      "RTI reply reveals appointment of Tamil Nadu CM Vijay’s two special advisers, sparks a controversy",
+      "Man refused bail over alleged hit-and-run murder in Hunter Valley",
       0,
-      "TOI",
-      "https://timesofindia.indiatimes.com/city/chennai/rti-reply-reveals-appointment-of-tamil-nadu-cm-vijays-two-special-advisers/articleshow/137175392.cms"
+      "ABC-AU",
+      "https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020"
     ],
     [
-      "Man dies after being pulled from water at Merimbula beach",
+      "Man dies after being pulled from water at Merimbula",
       0,
       "ABC-AU",
       "https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940"
@@ -5991,12 +6077,6 @@
       0,
       "ABC-AU",
       "https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230"
-    ],
-    [
-      "Bomb squad and detection dogs to search Adelaide parklands",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/bomb-response-unit-and-detection-dogs-search-sa-parklands/107546820"
     ],
     [
       "Consumers urged to check credit scores after Equifax breach",
@@ -6083,36 +6163,6 @@
       "https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310"
     ],
     [
-      "Iran's winter of rolling shutdowns leaves many with 'no hope'",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884"
-    ],
-    [
-      "To sack or not to sack? United and the 'Josh Fraser effect'",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/adelaide-united-and-the-sacking-of-airton-andrioli/107544708"
-    ],
-    [
-      "Judge rejects push to stop Lindsay Clancy jurors watching TV",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666"
-    ],
-    [
-      "The Aboriginal fleet at the heart of Sydney's NYE celebrations",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/tribal-warrior-smoking-ceremony-first-event-sydney-new-years-eve/107533184"
-    ],
-    [
-      "The photographs that captured Australia in 2026",
-      0,
-      "ABC-AU",
-      "https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098"
-    ],
-    [
       "Millions of Americans Stay In on New Year’s Eve. They Shouldn’t.",
       0,
       "Slate",
@@ -6155,16 +6205,16 @@
       "https://slate.com/advice/2026/12/friendship-advice-good-friend-bad-boyfriend.html?via=rss"
     ],
     [
-      "I Confronted My Daughter About the Many Men She Keeps Introducing to the Family. Then She Revealed Her Cruel Scheme.",
-      0,
-      "Slate",
-      "https://slate.com/advice/2026/12/parent-advice-daughter-dating-siblings.html?via=rss"
-    ],
-    [
       "Slate SoundBites for December 30, 2026",
       0,
       "Slate",
       "https://slate.com/life/2026/12/slate-soundbites-for-december-30-2026.html?via=rss"
+    ],
+    [
+      "I Confronted My Daughter About the Many Men She Keeps Introducing to the Family. Then She Revealed Her Cruel Scheme.",
+      0,
+      "Slate",
+      "https://slate.com/advice/2026/12/parent-advice-daughter-dating-siblings.html?via=rss"
     ],
     [
       "My Niece Would Be Better Off Living With Me. Her Parents Won’t Listen to Reason.",
@@ -6243,12 +6293,6 @@
       0,
       "Slate",
       "https://slate.com/news-and-politics/2026/12/supreme-court-news-tierra-walker-death-sam-alito.html?via=rss"
-    ],
-    [
-      "I Don’t Mind That My Middle-Aged Stepson Just Moved In With Us. But We’re All Ignoring the Elephant in the Room.",
-      0,
-      "Slate",
-      "https://slate.com/advice/2026/12/family-advice-stepson-moving-in.html?via=rss"
     ],
     [
       "26 weird and incredible things we learned in 2026",
@@ -6461,6 +6505,18 @@
       "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
     ],
     [
+      "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      0,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+    ],
+    [
+      "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      0,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+    ],
+    [
       "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
       0,
       "CNBC",
@@ -6471,6 +6527,12 @@
       0,
       "CNBC",
       "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
+    ],
+    [
+      "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      0,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
     ],
     [
       "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
@@ -6491,16 +6553,16 @@
       "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html"
     ],
     [
+      "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      0,
+      "CNBC",
+      "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    ],
+    [
       "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
       0,
       "CNBC",
       "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
-    ],
-    [
-      "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      0,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
     ],
     [
       "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
@@ -6521,22 +6583,10 @@
       "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html"
     ],
     [
-      "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      0,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-    ],
-    [
       "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
       0,
       "CNBC",
       "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
-    ],
-    [
-      "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      0,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
     ],
     [
       "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
@@ -6561,12 +6611,6 @@
       0,
       "CNBC",
       "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
-    ],
-    [
-      "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-      0,
-      "CNBC",
-      "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
     ],
     [
       "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
@@ -6803,6 +6847,18 @@
       "https://www.dawn.com/news/2054698/harsh-cold-drives-wildlife-into-populated-areas-in-hazara"
     ],
     [
+      "China set to start with measured retaliation over U.S. chip curbs",
+      0,
+      "Japan Times",
+      "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/"
+    ],
+    [
+      "Arsenal rallies past Fulham to move six points clear atop Premier League",
+      0,
+      "Japan Times",
+      "https://www.japantimes.co.jp/sports/2026/12/31/soccer/arsenal-fulham-premier-league-lead/"
+    ],
+    [
       "Manager leads recovery efforts in quake-hit Wakura Onsen",
       0,
       "Japan Times",
@@ -6939,18 +6995,6 @@
       0,
       "Japan Times",
       "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/"
-    ],
-    [
-      "Sam Altman is adding prepper amenities to his house. Should we be worried?",
-      0,
-      "Japan Times",
-      "https://www.japantimes.co.jp/business/2026/12/30/tech/sam-altman-prepper-house/"
-    ],
-    [
-      "Bangladesh lashes out at India over ex-leader’s return bid",
-      0,
-      "Japan Times",
-      "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/"
     ],
     [
       "Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027",
@@ -7667,6 +7711,12 @@
       "https://reason.com/video/2026/12/28/2027-are-we-doomed/"
     ],
     [
+      "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026, UN refugee agency says",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/news/international/nearly-90-people-a-week-died-or-went-missing-from-dangerous-sea-crossingsin-2026-un-refugee-agencysays/article71874185.ece"
+    ],
+    [
       "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
       0,
       "The Hindu",
@@ -7731,6 +7781,18 @@
       0,
       "The Hindu",
       "https://www.thehindu.com/news/national/west-bengal/royal-bengal-tiger-spotted-in-jangalmahal-region-movement-captured-by-camera-trap/article71872768.ece"
+    ],
+    [
+      "Fifty years ago | Union govt. takes over Caltex",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/archives/from-the-hindu-archives-december-31-1976-union-government-takes-over-caltex/article71872578.ece"
+    ],
+    [
+      "A hundred years ago | Rugby wireless station: Commission’s tribute to engineers",
+      0,
+      "The Hindu",
+      "https://www.thehindu.com/archives/from-the-hindu-archives-december-31-1926-rugby-wireless-station-commission-tribute-to-engineers/article71872591.ece"
     ],
     [
       "Bihar Cabinet gives nod for Licchavi University in Vaishali",
@@ -7931,24 +7993,6 @@
       "https://www.thehindu.com/news/cities/Visakhapatnam/gvmc-charts-civic-amenities-overhaul-in-2026-performance-report/article71872697.ece"
     ],
     [
-      "Profiteering over miners’ lives",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/opinion/profiteering-over-miners-lives/article71872664.ece"
-    ],
-    [
-      "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece"
-    ],
-    [
-      "Unidentified persons attempt to steal 230 kg of silver in Dharmapuri",
-      0,
-      "The Hindu",
-      "https://www.thehindu.com/news/cities/Coimbatore/unidentified-persons-attempt-to-steal-230-kg-of-silver-in-dharmapuri/article71873051.ece"
-    ],
-    [
       "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
       0,
       "Jerusalem Post",
@@ -7961,16 +8005,16 @@
       "https://www.jpost.com/diaspora/article-919874"
     ],
     [
+      "IRGC-linked Tasnim shares AI-generated video of Trump assassination as revenge for Soleimani",
+      0,
+      "Jerusalem Post",
+      "https://www.jpost.com/middle-east/iran-news/article-919882"
+    ],
+    [
       "High Court urges use of Counter-Terrorism Law to combat Jewish terrorism in West Bank",
       0,
       "Jerusalem Post",
       "https://www.jpost.com/israel-news/article-919877"
-    ],
-    [
-      "Israel critic Abdul El-Sayed dealt setback as Schumer leaves him off Senate foreign committee",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/american-politics/article-919864"
     ],
     [
       "Israel detains Palestinian-American Hatem Mohtaseb on suspicion of being member of PFLP - report",
@@ -7979,10 +8023,10 @@
       "https://www.jpost.com/israel-news/article-919875"
     ],
     [
-      "Lapid orders return of Israel's ambassador to UAE Yossi Shelley over 'serious trust issue'",
+      "Israel critic Abdul El-Sayed dealt setback as Schumer leaves him off Senate foreign committee",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/article-919828"
+      "https://www.jpost.com/american-politics/article-919864"
     ],
     [
       "Netanyahu accuses Eisenkot, Liberman of lying through formation of non-Jewish majority government",
@@ -7995,18 +8039,6 @@
       0,
       "Jerusalem Post",
       "https://www.jpost.com/international/article-919854"
-    ],
-    [
-      "Palestinian-led campaign to dismantle Christian Zionism gains ground in Western churches",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/international/article-919721"
-    ],
-    [
-      "Palestinian Christian leaders seek EU intervention to stop planned West Bank settlements",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/middle-east/article-919846"
     ],
     [
       "In the age of AI, what makes us human? BGU makes the case for the humanities",
@@ -8039,28 +8071,28 @@
       "https://www.jpost.com/influencers-26/50jews-26/article-908123"
     ],
     [
+      "Lapid orders return of Israel's ambassador to UAE Yossi Shelley over 'serious trust issue'",
+      0,
+      "Jerusalem Post",
+      "https://www.jpost.com/israel-news/article-919828"
+    ],
+    [
       "'All of Palestine, from the river to the sea': Old post costs Israeli gov't adviser his job",
       0,
       "Jerusalem Post",
       "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919770"
     ],
     [
-      "WATCH: Eisenkot to present new national security concept to government within 140 days",
+      "Palestinian-led campaign to dismantle Christian Zionism gains ground in Western churches",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/defense-news/article-919859"
+      "https://www.jpost.com/international/article-919721"
     ],
     [
-      "NYPD officer slashed in neck, four others wounded by man wielding razor blade in Manhattan",
+      "Palestinian Christian leaders seek EU intervention to stop planned West Bank settlements",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/international/article-919851"
-    ],
-    [
-      "Eisenkot’s Shin Bet visit: A lesson in statesmanship - analysis",
-      0,
-      "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863"
+      "https://www.jpost.com/middle-east/article-919846"
     ],
     [
       "Texas comptroller directs the state to stop purchasing Israel Bonds",
@@ -8069,10 +8101,40 @@
       "https://www.jpost.com/diaspora/antisemitism/article-919858"
     ],
     [
-      "MK Feiglin submits bill requiring Israel's prime minister to be Jewish, as defined by Law of Return",
+      "Eisenkot’s Shin Bet visit: A lesson in statesmanship - analysis",
       0,
       "Jerusalem Post",
-      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919850"
+      "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863"
+    ],
+    [
+      "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/jets-quarterback-geno-smith-calls-out-patriots-defender-hit-knocked-him-out-game"
+    ],
+    [
+      "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/bijan-robinson-commits-week-17-comeback-despite-falcons-out-playoff-contention-ready-go"
+    ],
+    [
+      "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy"
+    ],
+    [
+      "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/outkick-sports/oregon-qb-dylan-raiola-expected-enter-transfer-portal-yet-inform-ducks-coaches-decision"
+    ],
+    [
+      "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+      0,
+      "FOX News",
+      "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
     ],
     [
       "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
@@ -8159,42 +8221,6 @@
       "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians"
     ],
     [
-      "Betr promo code FOXNEWS: 50% deposit match up to $100 + a Mystery Free Entry for Miami vs Utah, Fiesta Bowl",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-50-deposit-match-up-100-mystery-free-entry-miami-vs-utah-fiesta-bowl"
-    ],
-    [
-      "Colorado volleyball player pulled from school after trans athlete saga as judge blocks girls sports measure",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-sports/colorado-volleyball-player-pulled-school-losing-season-judge-blocks-girls-sports-measure"
-    ],
-    [
-      "Wildlife biologist Wes Larson debunks the most common bear safety myths before your next hike",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-sports/wildlife-biologist-wes-larson-debunks-common-bear-safety-myths-next-hike"
-    ],
-    [
-      "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 in FanCash for Celtics vs Bulls, 76ers vs Suns",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-celtics-vs-bulls-76ers-vs-suns"
-    ],
-    [
-      "Sports media's biggest winners in 2026, from Pat McAfee to rising stars",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-sports/sports-media-biggest-winners-2026-pat-mcafee-rising-stars"
-    ],
-    [
-      "BetMGM bonus code FOXNEWS covers your first NBA bet up to $1500 on Celtics vs Bulls, 76ers vs Suns",
-      0,
-      "FOX News",
-      "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-1500-celtics-vs-bulls-76ers-vs-suns"
-    ],
-    [
       "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
       0,
       "CNN",
@@ -8225,16 +8251,16 @@
       "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qS1FnQkJObHpoSWQ2VDgzeUdfTjJMaklrZTE3ZHc5Mmd4OVo3THdXR0lLVDBiYzRZTm1WUzhNeXF3Zl9rc0VMaWU3VExUSG9TaUl5UFlhelIwWWZfSGVsdlRXVUZXMGM?oc=5"
     ],
     [
-      "12 architecture projects set to shape the world in 2027",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iU2RXRkRPaVJVc2dadUo1Z0RxUWJXaWRjcUxXOEVTUXk0Yzc2OEVXYUdJS0pJYlZQMndkOWZ1M0lVSmwxNWRZa1lMWVVKcFlCbkxsOGxCMGlSUHVmZW5lSFJzSlZtdS0yOFF4bVV6dFZaX1JhYkZj?oc=5"
-    ],
-    [
       "Why does Trump keep calling Taiwan part of China?",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbTZvME9yRmRTaXdXa3JtYnU0clZFM2NxNTZvY1F2N25PQTY5Y3ZvbDNTeVVBSDN2TkhtenFpdE1rNkFaMXJKcWpqYzBKQ0h1VHZZSlJJRnp0VHFNYW5KY3gyMmVUbUE2LVVjS0Z0NE5tSW9hYTdJUTd1UWpRWVd6dHNaYXZ6WmVYaHh1VWNCWQ?oc=5"
+    ],
+    [
+      "12 architecture projects set to shape the world in 2027",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iU2RXRkRPaVJVc2dadUo1Z0RxUWJXaWRjcUxXOEVTUXk0Yzc2OEVXYUdJS0pJYlZQMndkOWZ1M0lVSmwxNWRZa1lMWVVKcFlCbkxsOGxCMGlSUHVmZW5lSFJzSlZtdS0yOFF4bVV6dFZaX1JhYkZj?oc=5"
     ],
     [
       "The hidden reasons Americans aren’t having fun anymore",
@@ -8267,28 +8293,16 @@
       "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWV0tiUmdvZ2dCbHUyTTZkdlJ4WU5VM3dGazJZVU1MUDhZWmV5M2VUdjdLMy1TODVRT1VQakhyS2NJRlpVbUIzMVBEdmM5eTVHV0NSNjQxN01va2pOdm9VSFZGbWZORkVmZlRkeWZXOW5PNG1IYU9QS0Zn?oc=5"
     ],
     [
-      "The best places to visit in 2027",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03Zm9DdEF4dHhxdUhkX1lZZnJIcDNMTjJobFRVdWJLcGNVeFV4enFPaV80VWhMb3pVUjlRS2xyaXR0Z0dGRkswR2pDbHg1M3lneF9xZWlWczJvd1NGSmZxTlBB?oc=5"
-    ],
-    [
       "US-born 11-year-old boy enthroned as new Mongolian spiritual leader",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejJXSzR6YXpkVWZGTnQzS1A2cGh2QjE3cnlQNnQydzFtTlFzX3d1ZEJSWWQ0NEpBVzhEZ2lIVTB6ak0wbkYwZ2dFNDJwcTZFRnR5Y1lUX2VVVHgwLUFZLU1Ya1VYZDhvMl9pVFR0VTNQcjVQUnNKVDVXR281S0tkeVI3WnJ3TmEwU2VDY1cwZzdDbmw2?oc=5"
     ],
     [
-      "New dementia study shows women’s resilience to brain aging could be delaying diagnosis",
+      "The best places to visit in 2027",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5"
-    ],
-    [
-      "Passenger sustains burn injury after electronic charging device catches fire on United flight, forcing it to abort takeoff",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4UGk4QUJFb1BidUFiSXltOTlFY2p0emNkN1A4LTJjZjZMdVk0WklYbFBlaUo0UUxYMUM1Yk1XcEhTZkJlSjhYN1oyNHFYRnFCRGcxbnlqSk9GbWs2LVcyUVNSNXdTeXNFVmNub1Y2Z0VNYW1td2EwZXNn?oc=5"
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03Zm9DdEF4dHhxdUhkX1lZZnJIcDNMTjJobFRVdWJLcGNVeFV4enFPaV80VWhMb3pVUjlRS2xyaXR0Z0dGRkswR2pDbHg1M3lneF9xZWlWczJvd1NGSmZxTlBB?oc=5"
     ],
     [
       "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
@@ -8297,16 +8311,34 @@
       "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5"
     ],
     [
+      "New dementia study shows women’s resilience to brain aging could be delaying diagnosis",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT21ZU1JrWWZaeG91eTZYanlDUEtqUVJZWnhiNkhNMzYzT0xqNURzbnRLQXZ2N2lXU19vRnhERDlYcXBGb1ViamRJSTZkZGJsS0NNRTNDZFFndmZPVlphV3pSdUFZSWUwdTA1Q0lsa0czcGJBUFAwVjZjQ0c4RlkwV0ttV1F5VG1Dd3Uw?oc=5"
+    ],
+    [
       "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LekxvWl83bDM4YXM0OEhqOVk5c3huSURnMmJVU2ZUSWRrWlJYWUhXS0tCTlBkMlFxUXc0OUFlYnhvM2E0MjlxQ3dqWDhJUEw1WDdBSUVPTW9nSjk0dmYyZUVHd3Zla28tXzRuWFZDaVVfd0U?oc=5"
     ],
     [
+      "Passenger sustains burn injury after electronic charging device catches fire on United flight, forcing it to abort takeoff",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4UGk4QUJFb1BidUFiSXltOTlFY2p0emNkN1A4LTJjZjZMdVk0WklYbFBlaUo0UUxYMUM1Yk1XcEhTZkJlSjhYN1oyNHFYRnFCRGcxbnlqSk9GbWs2LVcyUVNSNXdTeXNFVmNub1Y2Z0VNYW1td2EwZXNn?oc=5"
+    ],
+    [
       "Trump’s shifting rhetoric on Taiwan rattles Taipei",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHNxUUlNRXZOYUdtakJpak5MR0dYYWxObnBMYnB6NE1iRU5IODEtVzF5SkxFNjdzZEZieFFRN1B4NmpJaGZZMkpUM3MtSy14M1FiWE56ZnppTk5UMlY1ZXR1UFRSeG0tRTJnVVo2X1RuT0R4bk5VRFduQ1E4ZDhfSjlOVWtURmJoY21wVW50YTZjZEZGUWVEdQ?oc=5"
+    ],
+    [
+      "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5"
     ],
     [
       "In 2026, women rewrote the rules of endurance running",
@@ -8319,6 +8351,12 @@
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeDFRRDh3bl9CM3FSTGFvY0ktTFE2eXJvSkQtamJvRTFibDdaWFZRX0Z5dG1kZkNRbnZVZHNlS21JZlU0b0dFTXFDTVJmczdpdFRqbzcyQzcwazl6QUs4ekcwT2NLbHdmNmU5Qi1JMnZzMDNPd01rTE5fSkd2dmtSSUVlb0lpc1VJU1E?oc=5"
+    ],
+    [
+      "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2NGV3S0I2ckktcXpTWWdGME5vMkJpc2YzcVJsaUR1QkZYUkpUc3AwTmtIZERJWEZHMk0teFVDeV9yVU5aMndPYWJIcmMwX0RNdUtpRzN5NTlCMU5JcmE4OVlJYXBTRnlxMm5CTkdmQ0o3ZS0xOUE?oc=5"
     ],
     [
       "Their county signed an NDA. Then a giant data center rose next door",
@@ -8336,7 +8374,7 @@
       "Blockbuster NBA trade involves Anthony Davis and Draymond Green, according to reports",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajhhUzYyMUE2RzJHVW5PVmNaMGFFZ3VGVWdvYy1fTFA3TUhFRWRJMm9MQzZMTEkyRFI0YS1ybGNCbXpHaFVyYW9RcTE0V2VQdm1nSzN3ekZnajB2RE5Ka0VxMkZDUkdlNnRpU05YYjdzcktnanVsTXJ0T1M3ZU5kdQ?oc=5"
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxObEw5SFdBckxYZFJoZjBmTTNmUnl5SGgzdGdYekl3ZGhteHRwcjhRN1lGanF5Y1l5eWtxYlRabTFuMnk5Q2VNc2xhXzhlS0FnTW5sdGFFRllaX1Y1UUpIczlvQWFiNHhkdVdyQTk3Yms4b2JodWFKU245TlFDaUVnZkZXX2R6UQ?oc=5"
     ],
     [
       "Meet Max, the new Chow Chow puppy gifted to Pope Leo",
@@ -8381,22 +8419,16 @@
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yU1QzSmdBTG1lR0lHZG92c2I2aGFUUDNOOE1RcW5XeVRMQXdvbFR4MGxqM3BDeVhDaFBqc3IyeXVOZDhPTjhQVGFzODRGTkozUXNxa2g0NE5Pcmg2RmRkS1BuTHpaOUxWWjJYT1k2bWxqamRvbUFyUmdnTEtQQQ?oc=5"
     ],
     [
-      "There’s a path for the popular vote to decide the 2028 presidential election. It won’t be easy",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDFxZXZ3YUI3SlR1Nmx2UjRBUzVZZThXY0thMi1yTmhjdVBDS1QzSWJaT1BZV2Z6YXQ4S2owQ19OMzIyN2I2OFA1TjBIWEkzVzhTeTVfcTAtRV9keDhNUzFYYVZjMnEwX2RnbEwtaUUwa0FLd3Y0a1F1TXBHdWdaTDA4TlFxdTZfaUlQYw?oc=5"
-    ],
-    [
-      "Cuban government orders US diplomats to leave embassy in Havana",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5"
-    ],
-    [
       "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UQWJEUkJfY2l5dG9LT0FNZG9OZ1V6ZEswMHV2UlkxV3Z4NEFtTGlOZ1BtQlh2YU9uUXE3SVEyZ2lreUhMOEtRem5mTGY4X2JMUl9fMmRUX1VUcmx6bExBbmZCSkJOTHRYWUZQcm0tTlR1Vk0?oc=5"
+    ],
+    [
+      "There’s a path for the popular vote to decide the 2028 presidential election. It won’t be easy",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDFxZXZ3YUI3SlR1Nmx2UjRBUzVZZThXY0thMi1yTmhjdVBDS1QzSWJaT1BZV2Z6YXQ4S2owQ19OMzIyN2I2OFA1TjBIWEkzVzhTeTVfcTAtRV9keDhNUzFYYVZjMnEwX2RnbEwtaUUwa0FLd3Y0a1F1TXBHdWdaTDA4TlFxdTZfaUlQYw?oc=5"
     ],
     [
       "Cuba breaks diplomatic ties with US, will expel diplomats, suspend repatriation flights",
@@ -8435,10 +8467,10 @@
       "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uaUNuQnBZa3oxN3M5OEh4UGhmeUNHTURoQnFqRkhOSDk1bDdoSENQM2tobmMzTkFCOTRHbHFvVmM1WlJndnlqNHk4VVEtdnVHODBneGQzYS1pa3VGdVZxMWFabnItQzJGRXBFZmt5TkcwUWs?oc=5"
     ],
     [
-      "How viruses can easily spread from the bathroom to other areas of your home",
+      "Travelers sleeping at airport, uncertain when they can fly out of Cuba",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ia2VFU3EyVDZqc0dHV3oyVk9aVzRrclVSNGxSNzhTb2w3RmtBTFFRTzFIb1pzTHhrcm9CUWwzNFY3eVRFTXA0cmFuTDBOa3NrXzVObVJyT2JxdUhOdGQ3S3BHeW95TVFtbDVFTzIxTEJoTWcyZ05OaXJrS2JXc00?oc=5"
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3hzdGJDNWhScEJNdHhUSWZRdF82dk9UZE9TSjZyUzVKSW02SUR3UlpfYUw4XzVPbldWb0pGR1dmRXMwMWl2dVVsejh0U1ZMazQ3NmU5aW5xVVI2ZnBFYzVSaGdEMDVDelVEQndkLUczb0JVOFp4ZHVzTnlrdmF1bDN3S0xYdVFlZ1htc1FtWHk1VV9iY2hxd0NyXzhKLUJvOWdBY2lTRF9lVW1mZ0tHTFlPTG93bnozOEE?oc=5"
     ],
     [
       "Who runs Cuba? Inside the island’s power structure",
@@ -8447,16 +8479,10 @@
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLWxnNXRSSElhMkdZaUNRa0RwRHhYNDBtM2E4d2x0R2x3ZjNNcFhXY2tUeE1KbmZlNDBrZk00UmlwSzhMNEJHZGE4VHNxRnNRUFFZR3JlVFNBMERPWERBOU5XNHBnYTdvek80MWdqc1N6V2VSckcwMGZaZmxkQTh1VmZPUUNjQQ?oc=5"
     ],
     [
-      "From Taylor Swift’s wedding to saying goodbye to Stephen Colbert’s “Late Show”: The top entertainment stories of 2026",
+      "How viruses can easily spread from the bathroom to other areas of your home",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTE01TTdkaHN5ZnZSMkdBQ2dtZjBxYjI2VWZEbU1iLUxvM05fdFlmOXdidm1WMTJ4SV84RTZNYmF6LVNDT2dfbGMweV8zQmw1ZFl6d2ZuU09JRkFGZHRNVklPbkFlb2ZYb21qUFMzdUVRWklMMFE?oc=5"
-    ],
-    [
-      "Utah’s coolest sports owner is ready for his Winter Classic and Olympics spotlight",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhNjB2TVFYTWVIWmtfbk5oQ3ZIZkJfTjJDSkF3M0J6R0lYNjdlVzVmRVV6OFJOc0I2WGZMOFY4c0Q0cFhEZEJtME5mcFhlZmNnTXp5cFFOMTlpWDVRVENlTmZpSF9zQXdrdjNreFV3YzF0MEk?oc=5"
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ia2VFU3EyVDZqc0dHV3oyVk9aVzRrclVSNGxSNzhTb2w3RmtBTFFRTzFIb1pzTHhrcm9CUWwzNFY3eVRFTXA0cmFuTDBOa3NrXzVObVJyT2JxdUhOdGQ3S3BHeW95TVFtbDVFTzIxTEJoTWcyZ05OaXJrS2JXc00?oc=5"
     ],
     [
       "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79",
@@ -8465,16 +8491,22 @@
       "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5"
     ],
     [
+      "Two years after Assad’s fall, Syrians’ optimism is fading",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2?oc=5"
+    ],
+    [
       "Trump’s own explanations deepen confusion over Cuba next steps",
       0,
       "CNN",
       "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2psOE5WaWJUdHZ3X3h3TG5od2JDVXo1ZldRUmhNV0oyUWhfSUtIUEVURV8wU1BZXzJOeGJnTmY1RklGWVNhWFRqeDVNcHVhRGhoNTY5eEZhUUxDeHRxQUxrWEdRa1dqdkFEV0ltdWZ5d2JuQy1iamlGb0N1cDNwcDNiZw?oc=5"
     ],
     [
-      "Two years after Assad’s fall, Syrians’ optimism is fading",
+      "From Taylor Swift’s wedding to saying goodbye to Stephen Colbert’s “Late Show”: The top entertainment stories of 2026",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmFWUFExeEc5cDdaUnozNEREakpjb0lyQzA2bkVYb0xuNGljN3JaalJpWHVGVUxIaVo4cjlpaFVPS1hBakh5R3MxTTBMTlIwTDZGZlFkZjZaenhUM09QUUZCT0E4d1psVVhtWV84TW1UZ2I5bWg3Z2FyX19UM3NBRk40QlU5eUc2?oc=5"
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE01TTdkaHN5ZnZSMkdBQ2dtZjBxYjI2VWZEbU1iLUxvM05fdFlmOXdidm1WMTJ4SV84RTZNYmF6LVNDT2dfbGMweV8zQmw1ZFl6d2ZuU09JRkFGZHRNVklPbkFlb2ZYb21qUFMzdUVRWklMMFE?oc=5"
     ],
     [
       "1946 versus 2026… three presidents and a very different country",
@@ -8483,10 +8515,10 @@
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmpvVUVTUmNoSlBfVG1INXdRNnVsZGVIZzVtN1VIRWotR2VaU3dicWJIZV9DLXFnNVlMZmk0cjFKNnpJa1hiaTZ1aGxPYjFBSE5EM2JaUEJOb3lmejV2QlJ2WFVhS3paMUlISUx6Zkh3MVBXMDY2QzlEMV9hNi1VM3F0SkxFYTBZMm1HdG9ROA?oc=5"
     ],
     [
-      "What California should expect as El Niño arrives in full force",
+      "Japan’s yakuza are dying out. What replaces them could be far scarier",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQi1sb3RLbkl6QkRwOW9XODM1S1BuTzFkem9YeDF2N1FPZmE1MXdSWmFUU0lTLVl5eU0xRTRqXzNPMk1zcWd6UHpJU3VBN1UwdlZFSUxyNHRTWFc1MlhPN2NIMk1ja3ItakNQLWdMc2NfQ3FKY2gwc096V1hFcnZVLUIzQllzU0pXUUtONjQxSHdBdGV0cHB5c2RJVzZyQks3b1ZqZGVGYTExSmlKaFlQUWZ3MlI?oc=5"
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2MwcmV6cW5laVdXNzNGeDE1Z1lueDJrWTN2SjdIR2dyV0p1RUdFVkpVemtXTjdZRFRjMFFadzh1emtESHh3Um9jQlVoa1RfZE9ZUFFQS0lxcy1hcUZjS21FX3lYUWhwWWoxNE1yU21zN3BlLUlpemRLN0cxN3BRT1V3?oc=5"
     ],
     [
       "Is Kim Jong Un’s daughter shredding the slopes with gear that’s sanctioned?",
@@ -8495,22 +8527,16 @@
       "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3dnUVBZUlpUU2RQSVU1dGdzTTdsODk1VG9TSzYtRnc2UUFBSnNMYkh2el9Ta1RlaTlxTWpXa0dSbXRtcmQ1ekllb2lXYmE5LVlvM2xrd3BROVNvUVBUdnN1SGNQbVc3QWxraEZ6c0RvUWZoT09meUJYZ1JIdm0zb0hEblAtcTEwLUlMTTYzcDFqamdXdzVVXzhiVDF1MkxHcXZjZXBNNFBqWjVjT29wajBjYWdPUzlSOUtXRFkxNE1LVWhl?oc=5"
     ],
     [
-      "Japan’s yakuza are dying out. What replaces them could be far scarier",
+      "What California should expect as El Niño arrives in full force",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2MwcmV6cW5laVdXNzNGeDE1Z1lueDJrWTN2SjdIR2dyV0p1RUdFVkpVemtXTjdZRFRjMFFadzh1emtESHh3Um9jQlVoa1RfZE9ZUFFQS0lxcy1hcUZjS21FX3lYUWhwWWoxNE1yU21zN3BlLUlpemRLN0cxN3BRT1V3?oc=5"
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQi1sb3RLbkl6QkRwOW9XODM1S1BuTzFkem9YeDF2N1FPZmE1MXdSWmFUU0lTLVl5eU0xRTRqXzNPMk1zcWd6UHpJU3VBN1UwdlZFSUxyNHRTWFc1MlhPN2NIMk1ja3ItakNQLWdMc2NfQ3FKY2gwc096V1hFcnZVLUIzQllzU0pXUUtONjQxSHdBdGV0cHB5c2RJVzZyQks3b1ZqZGVGYTExSmlKaFlQUWZ3MlI?oc=5"
     ],
     [
-      "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+      "Utah’s coolest sports owner is ready for his Winter Classic and Olympics spotlight",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5"
-    ],
-    [
-      "Sanders says Trump’s action is ‘dangerous’ and gives ‘green light’ to others",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVdhOENvM1hqOFBmRGlremlaVS1WZHhNc1NyVjhpekJRMmg1eXhMUkV2SGpYb0lRb0M0WldZeTJ3ZHQ1SnFJVFM3R1JsWHlhdGhPR21za2Z6RnYzbWVCMkp5M0pxZm5qUzFKeWtDMWJEdkhWSGlVMnVHQ0FsX1FzdV9hcHA0aHNwalgtNzZOT1VKN3JXdEN1UzR1TjBIVlo0alR4ZzJjZFY1cF96R1p5dlctcENrSkU?oc=5"
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhNjB2TVFYTWVIWmtfbk5oQ3ZIZkJfTjJDSkF3M0J6R0lYNjdlVzVmRVV6OFJOc0I2WGZMOFY4c0Q0cFhEZEJtME5mcFhlZmNnTXp5cFFOMTlpWDVRVENlTmZpSF9zQXdrdjNreFV3YzF0MEk?oc=5"
     ],
     [
       "Gov. Whitmer says she wants to meet the men who plotted to kidnap her",
@@ -8519,10 +8545,10 @@
       "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHB0a2wxV2EzelY4Uk1pNFYzemtIN1dRVlJXLXVxdi1hbHVyWnRUaFJWdEgwMWx4UldzRUxnVWJZY2hwSjBQMjh6X0JnRWRoRE1iNUdaMUlEZVZhVlpXNzRTVi0zcHBiaEpLbHhYalhmTUZPX0pNc2tsS3l4RTEwd0JoamJNQXFQRm5Iak40ODlFVHhpNlFBM2JfVnhKSzFGbHlXZWltLWxqdWZCdnlTRUM1SVhlNTVBSjNF?oc=5"
     ],
     [
-      "Should you get dental insurance? A dentist explains why coverage may not save you from a hefty bill",
+      "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmhQT000bVM5WWFuaDVRNjU0T2U3SFFyZ3V6QWU5LXk2RFk5QmY3WTY5SXZIWXBZeE9mNmRBeTNaOFpKNm9UWWtjTENoaVgwSEtXNmZxT0JsSHAtYno5eEg5a3B3V0dHMDdnblVjcGdVdE1fcTJqeUY5M2ZHVEQ0ZA?oc=5"
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWk4WDdIX1N3c19BR0hfN0NfUW1iX3NGZmM5OFU3SkhlQ1p6VUMyRHYzNWw3dERsREZGT2Rfd3phS2VZdUhBRXJEMm5jdVlNZTdCQ3VIYWY3eFhkcHFZVXk4Tkg3Y0MyOS1kd3MzWm8ydVpEWk5vV1dyVjJFZjVEQko2OGhDWXEzQl9pdQ?oc=5"
     ],
     [
       "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
@@ -8537,6 +8563,24 @@
       "https://news.google.com/rss/articles/CBMidkFVX3lxTE14MThCdE5Pd2ZrXy1ZLVVPdXJ1UHJVdXM5SzdIaFdvRHYtZC1lLU5ycmw0ZFN3eW1mcjdpdmRNNUtOV2RCUGxHbFZpenZpUXZFTWtYTFRpS3RVYjVONWc3MWlua2hVNnUzQWpxNEVSYjVkYXFlZEE?oc=5"
     ],
     [
+      "Should you get dental insurance? A dentist explains why coverage may not save you from a hefty bill",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWmhQT000bVM5WWFuaDVRNjU0T2U3SFFyZ3V6QWU5LXk2RFk5QmY3WTY5SXZIWXBZeE9mNmRBeTNaOFpKNm9UWWtjTENoaVgwSEtXNmZxT0JsSHAtYno5eEg5a3B3V0dHMDdnblVjcGdVdE1fcTJqeUY5M2ZHVEQ0ZA?oc=5"
+    ],
+    [
+      "Sanders says Trump’s action is ‘dangerous’ and gives ‘green light’ to others",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVdhOENvM1hqOFBmRGlremlaVS1WZHhNc1NyVjhpekJRMmg1eXhMUkV2SGpYb0lRb0M0WldZeTJ3ZHQ1SnFJVFM3R1JsWHlhdGhPR21za2Z6RnYzbWVCMkp5M0pxZm5qUzFKeWtDMWJEdkhWSGlVMnVHQ0FsX1FzdV9hcHA0aHNwalgtNzZOT1VKN3JXdEN1UzR1TjBIVlo0alR4ZzJjZFY1cF96R1p5dlctcENrSkU?oc=5"
+    ],
+    [
+      "Cuban government orders US diplomats to leave embassy in Havana",
+      0,
+      "CNN",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5"
+    ],
+    [
       "Cubans react to ongoing tension between US and Cuba",
       0,
       "CNN",
@@ -8549,10 +8593,10 @@
       "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkhHYXN3eFdPQVI3Z2h3VDk4UlVURTJpYloxZmdHRWVsNGxHLWRMYVhoVFVjS2JlMThzOU5QSnZxOURKTUxEMTRTdFFCeDZoQmh4dXlaWmZmU0tSNHlVOEptMGk2NVNNTHQxSXJURnd5blhJYkpJX05PUHpYUTl6bFlwNjVVTEhhRU13ZzA5eWtBLW1HeXlSQV9FSU1xajFXZEpmSEdmRG9iRmNyX3M2YVpqOEVSOXV3dFZDQ3B6eUY?oc=5"
     ],
     [
-      "Trump says he will ‘never apologize’ for using force to defend the US",
+      "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy'",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFlJb0VfcFdvaGg3TGJ2SksyT1U1TjZrdDdjNTBqenFEUzhjN1Z0RjR2d2RicTNSNUwtSjF6Y3psM1ZnMmVBWkg1dkRXbEVoQ0dzUDM3XzM4WVZVcXlHZ1g2eExIRm1MTk11YUxQQldEVWxZRjZGdWJneHhRajFELThpMndfOUhrQV9vVVVyWQ?oc=5"
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxON05MeXNYX29ocDd0VklUZUlqYkdQaFZwY0FoSTJQV25WV01ROXZVVDlHbGlOMXhEc0hHT2lkaW54S1RUaU9HcWszeTlQUExuS19JQUU2cmZFcGtsemo2ZUQwYWhDd2V6N2dIR2hEZ28zd3Q4aGprN1BieEktcUd3TDhhZDd2UEZvNk82SlNGd09UZjFlTWpr?oc=5"
     ],
     [
       "‘What the actual heck?’: US superstores surprise international visitors",
@@ -8561,16 +8605,10 @@
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pxdkEzLURUTjVhLUtqWmhTRFpiNDRWQ1dvamRrQVhvc0YtT0k5OXNTUUlFWDY5UUViUEdNclFpVng4dy1hQUFtMjVNcU5QN19aRWxBVUVzbWxrcUZDTXdmRHppdnRXSWphbW5mZDBxMHZBdzg1eHlqTnBsLVJvWA?oc=5"
     ],
     [
-      "Panetta: White House 'wrong' on power; 'bombs alone' won't shift Cuba amid 'failure of policy'",
+      "Trump says he will ‘never apologize’ for using force to defend the US",
       0,
       "CNN",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxON05MeXNYX29ocDd0VklUZUlqYkdQaFZwY0FoSTJQV25WV01ROXZVVDlHbGlOMXhEc0hHT2lkaW54S1RUaU9HcWszeTlQUExuS19JQUU2cmZFcGtsemo2ZUQwYWhDd2V6N2dIR2hEZ28zd3Q4aGprN1BieEktcUd3TDhhZDd2UEZvNk82SlNGd09UZjFlTWpr?oc=5"
-    ],
-    [
-      "The most deliciously dramatic dinner scenes of the year",
-      0,
-      "CNN",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTnZFaUN1NVZCTmVZWHRuV0RnR1N1Vk9ybUR2cDdrN2J4YUlEeGZURktjLUlKUC1DVW16WW1FdF84N1V6OU9fZ3lvSEt2VW9aLUxaNE9CSUVoM01sa2ZReUhsRnNrSVZudDUzamU2MUo3U0RJSHdSem9xWTdwT2tyanlTeHg?oc=5"
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFlJb0VfcFdvaGg3TGJ2SksyT1U1TjZrdDdjNTBqenFEUzhjN1Z0RjR2d2RicTNSNUwtSjF6Y3psM1ZnMmVBWkg1dkRXbEVoQ0dzUDM3XzM4WVZVcXlHZ1g2eExIRm1MTk11YUxQQldEVWxZRjZGdWJneHhRajFELThpMndfOUhrQV9vVVVyWQ?oc=5"
     ]
   ],
   "kev_history": [
@@ -10714,10 +10752,6 @@
     }
   ],
   "vix_history": [
-    {
-      "date": "2025-12-30",
-      "close": 14.33
-    },
     {
       "date": "2025-12-31",
       "close": 14.95
@@ -13741,6 +13775,12 @@
       "count": 1,
       "max_mag": 7.1,
       "place": "East of Hokkaido, Japan"
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1,
+      "max_mag": 6,
+      "place": "50 km WNW of San Antonio de los Cobres, Argentina"
     }
   ],
   "gdacs_history": [
@@ -14199,6 +14239,12 @@
       "count": 0,
       "closest_ld": 20.6,
       "closest_name": "5693 (1993 EA)"
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0,
+      "closest_ld": 93.1,
+      "closest_name": "(2016 AO9)"
     }
   ],
   "fire_history": [
@@ -14294,15 +14340,11 @@
     },
     {
       "date": "2026-12-30",
-      "fires": 476,
-      "acres": 338997
+      "fires": 474,
+      "acres": 338996
     }
   ],
   "oil_history": [
-    {
-      "date": "2025-12-30",
-      "close": 61.92
-    },
     {
       "date": "2025-12-31",
       "close": 60.85
@@ -15304,8 +15346,8 @@
       "close": 89.37
     },
     {
-      "date": "2026-12-30",
-      "close": 85.46
+      "date": "2026-12-31",
+      "close": 85.3
     }
   ],
   "outage_history": [
@@ -16752,11 +16794,6 @@
   ],
   "curve_history": [
     {
-      "date": "2025-11-25",
-      "value": 0.58,
-      "inv": -0.58
-    },
-    {
       "date": "2025-11-26",
       "value": 0.55,
       "inv": -0.55
@@ -18181,7 +18218,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 124
+      "count": 122
     }
   ],
   "volcano_history": [
@@ -18267,30 +18304,30 @@
     "seconds": 85,
     "year": 2026
   },
-  "headline_score": 9.3,
-  "world_score": 32.3,
+  "headline_score": 9.8,
+  "world_score": 33.3,
   "blend": {
-    "headline": 9.3,
-    "world": 32.3,
+    "headline": 9.8,
+    "world": 33.3,
     "world_weight": 0.3,
     "indicators": 18,
     "parts": {
       "VIX": 17.2,
       "KEV": 80.0,
       "GDELT": 32.9,
-      "quakes": 0.0,
+      "quakes": 20.0,
       "GDACS": 0.0,
       "odds": 5.7,
       "Kp": 48.1,
       "asteroids": 0.0,
-      "wildfires": 15.7,
-      "oil": 50.7,
+      "wildfires": 15.6,
+      "oil": 50.4,
       "flu": 64.3,
       "drought": 32.0,
       "food": 50.0,
       "claims": 0.3,
       "yield_curve": 18.0,
-      "floods": 62.0,
+      "floods": 61.0,
       "volcanoes": 20.0,
       "temperature": 84.0
     }
