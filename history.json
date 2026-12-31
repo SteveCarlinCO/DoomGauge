@@ -3140,47 +3140,47 @@
   },
   {
     "date": "2026-12-31",
-    "score": 15.5,
+    "score": 15.4,
     "verdict": "Getting spicy.",
     "sources": {
       "NPR": 10.0,
-      "BBC": 7.0,
-      "Al Jazeera": 16.0,
+      "BBC": 7.3,
+      "Al Jazeera": 24.0,
       "CBS": 6.7,
-      "PBS": 5.0,
-      "ABC": 16.0,
-      "NBC": 0.0,
+      "PBS": 0.0,
+      "ABC": 12.0,
+      "NBC": 4.0,
       "Sky": 30.0,
-      "DW": 10.1,
+      "DW": 10.9,
       "France24": 8.3,
-      "Guardian": 15.6,
-      "The Hill": 9.0,
+      "Guardian": 13.3,
+      "The Hill": 8.0,
       "ZeroHedge": 16.0,
       "ReliefWeb": 5.0,
-      "TOI": 6.4,
+      "TOI": 8.5,
       "ABC-AU": 8.0,
       "Slate": 4.0,
       "Vox": 0.0,
-      "Euronews": 18.0,
+      "Euronews": 16.0,
       "CNBC": 0.0,
       "ProPublica": 5.0,
       "Dawn": 8.0,
-      "Japan Times": 20.0,
-      "The Diplomat": 8.3,
-      "Reason": 10.4,
-      "The Hindu": 6.7,
-      "Jerusalem Post": 15.4,
+      "Japan Times": 16.7,
+      "The Diplomat": 9.4,
+      "Reason": 12.5,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 23.1,
       "FOX News": 8.0,
       "CNN": 12.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 39.4,
-      "Economy": 13.8,
-      "Disaster": 9.2,
-      "Crime": 6.4,
-      "Politics": 3.7,
-      "Health": 2.8
+      "War": 42.7,
+      "Economy": 13.6,
+      "Disaster": 8.2,
+      "Crime": 5.5,
+      "Politics": 2.7,
+      "Health": 2.7
     },
     "top_keywords": [
       "war",
@@ -3194,14 +3194,14 @@
         "source": "Dawn"
       },
       {
-        "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-        "score": 53,
-        "source": "The Hindu"
-      },
-      {
         "title": "Tehran Vows To Unleash 'Painful' Wider War Across Middle East If Trump Orders New Bombing",
         "score": 47,
         "source": "ZeroHedge"
+      },
+      {
+        "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+        "score": 46,
+        "source": "CNN"
       },
       {
         "title": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
@@ -3214,7 +3214,7 @@
         "source": "The Diplomat"
       }
     ],
-    "headline_score": 9.9,
-    "world_score": 28.5
+    "headline_score": 10.1,
+    "world_score": 27.9
   }
 ]
