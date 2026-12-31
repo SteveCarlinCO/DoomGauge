@@ -3137,5 +3137,83 @@
     ],
     "headline_score": 9.8,
     "world_score": 33.3
+  },
+  {
+    "date": "2026-12-31",
+    "score": 15.4,
+    "verdict": "Getting spicy.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 5.0,
+      "Al Jazeera": 28.0,
+      "CBS": 16.7,
+      "PBS": 5.0,
+      "ABC": 16.0,
+      "NBC": 20.0,
+      "Sky": 30.0,
+      "DW": 9.4,
+      "France24": 16.7,
+      "Guardian": 15.6,
+      "The Hill": 10.0,
+      "ZeroHedge": 8.0,
+      "ReliefWeb": 5.0,
+      "TOI": 4.3,
+      "ABC-AU": 4.0,
+      "Slate": 4.0,
+      "Vox": 0.0,
+      "Euronews": 22.0,
+      "CNBC": 0.0,
+      "ProPublica": 0.0,
+      "Dawn": 7.4,
+      "Japan Times": 20.0,
+      "The Diplomat": 8.3,
+      "Reason": 6.2,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 12.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 42.2,
+      "Disaster": 10.8,
+      "Economy": 9.8,
+      "Crime": 3.9,
+      "Politics": 2.0,
+      "Health": 1.0
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report",
+        "score": 57,
+        "source": "Jerusalem Post"
+      },
+      {
+        "title": "22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR",
+        "score": 53,
+        "source": "Dawn"
+      },
+      {
+        "title": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
+        "score": 42,
+        "source": "Dawn"
+      },
+      {
+        "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+        "score": 42,
+        "source": "The Diplomat"
+      },
+      {
+        "title": "Leverkusen building collapse: crews clear debris after eight killed",
+        "score": 41,
+        "source": "Euronews"
+      }
+    ],
+    "headline_score": 10.2,
+    "world_score": 27.5
   }
 ]
