@@ -3216,5 +3216,80 @@
     ],
     "headline_score": 10.6,
     "world_score": 28.4
+  },
+  {
+    "date": "2027-01-01",
+    "score": 15.1,
+    "verdict": "Getting spicy.",
+    "sources": {
+      "NPR": 10.0,
+      "BBC": 5.6,
+      "Al Jazeera": 16.0,
+      "CBS": 6.7,
+      "PBS": 20.0,
+      "ABC": 4.0,
+      "NBC": 8.0,
+      "Sky": 40.0,
+      "DW": 10.4,
+      "France24": 25.0,
+      "Guardian": 13.3,
+      "The Hill": 9.0,
+      "ZeroHedge": 16.0,
+      "TOI": 17.4,
+      "ABC-AU": 20.0,
+      "Euronews": 12.0,
+      "CNBC": 3.3,
+      "ProPublica": 10.0,
+      "Japan Times": 10.0,
+      "The Diplomat": 9.4,
+      "Reason": 14.6,
+      "The Hindu": 5.0,
+      "Jerusalem Post": 15.4,
+      "FOX News": 8.0,
+      "CNN": 10.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 39.6,
+      "Disaster": 11.7,
+      "Economy": 10.8,
+      "Crime": 5.4,
+      "Politics": 2.7,
+      "Health": 1.8
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "death"
+    ],
+    "top": [
+      {
+        "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+        "score": 50,
+        "source": "NBC"
+      },
+      {
+        "title": "New Year shooting in Maryland: 1 killed, several injured at US shopping plaza",
+        "score": 49,
+        "source": "TOI"
+      },
+      {
+        "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+        "score": 46,
+        "source": "CNN"
+      },
+      {
+        "title": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
+        "score": 44,
+        "source": "CNN"
+      },
+      {
+        "title": "Russian Government's Argument Against Liability in U.S. Courts for Ukrainian's Death in the Russo-Ukrainian War",
+        "score": 42,
+        "source": "Reason"
+      }
+    ],
+    "headline_score": 11.0,
+    "world_score": 24.6
   }
 ]
