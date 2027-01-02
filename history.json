@@ -3293,5 +3293,78 @@
     ],
     "headline_score": 13.0,
     "world_score": 24.4
+  },
+  {
+    "date": "2027-01-02",
+    "score": 15.5,
+    "verdict": "Getting spicy.",
+    "sources": {
+      "NPR": 0.0,
+      "BBC": 12.1,
+      "Al Jazeera": 12.0,
+      "CBS": 3.3,
+      "PBS": 10.0,
+      "ABC": 0.0,
+      "NBC": 20.0,
+      "Sky": 30.0,
+      "DW": 8.3,
+      "Guardian": 11.1,
+      "The Hill": 11.0,
+      "ZeroHedge": 4.0,
+      "TOI": 12.5,
+      "ABC-AU": 8.0,
+      "Euronews": 14.0,
+      "CNBC": 6.7,
+      "ProPublica": 10.0,
+      "Japan Times": 13.3,
+      "The Diplomat": 9.4,
+      "Reason": 14.6,
+      "The Hindu": 10.0,
+      "Jerusalem Post": 38.5,
+      "FOX News": 28.0,
+      "CNN": 14.0,
+      "WARN Layoffs": 0.0
+    },
+    "topics": {
+      "War": 46.2,
+      "Economy": 6.8,
+      "Disaster": 6.0,
+      "Crime": 3.4,
+      "Health": 2.6
+    },
+    "top_keywords": [
+      "war",
+      "killed",
+      "strike"
+    ],
+    "top": [
+      {
+        "title": "U.S.-Israel strikes on Iran: 12 killed in Saudi Arabia by falling missile debris",
+        "score": 55,
+        "source": "The Hindu"
+      },
+      {
+        "title": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58",
+        "score": 52,
+        "source": "Euronews"
+      },
+      {
+        "title": "Community in shock, arrest video released after woman killed in random attack",
+        "score": 47,
+        "source": "ABC-AU"
+      },
+      {
+        "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+        "score": 46,
+        "source": "CNN"
+      },
+      {
+        "title": "Israel strikes Iran's Natanz nuclear facility, IAEA confirms attacks on Isfahan and Fordow",
+        "score": 44,
+        "source": "Jerusalem Post"
+      }
+    ],
+    "headline_score": 12.1,
+    "world_score": 23.5
   }
 ]
