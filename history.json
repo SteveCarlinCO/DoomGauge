@@ -3219,45 +3219,45 @@
   },
   {
     "date": "2027-01-01",
-    "score": 15.5,
+    "score": 16.4,
     "verdict": "Getting spicy.",
     "sources": {
-      "NPR": 10.0,
-      "BBC": 11.8,
-      "Al Jazeera": 12.0,
+      "NPR": 0.0,
+      "BBC": 13.9,
+      "Al Jazeera": 16.0,
       "CBS": 6.7,
-      "PBS": 10.0,
-      "ABC": 8.0,
-      "NBC": 28.0,
+      "PBS": 5.0,
+      "ABC": 4.0,
+      "NBC": 24.0,
       "Sky": 40.0,
-      "DW": 9.4,
-      "France24": 16.7,
-      "Guardian": 17.8,
-      "The Hill": 9.0,
-      "ZeroHedge": 4.0,
+      "DW": 9.3,
+      "France24": 20.8,
+      "Guardian": 15.6,
+      "The Hill": 10.0,
+      "ZeroHedge": 0.0,
       "ReliefWeb": 5.0,
-      "TOI": 15.2,
-      "ABC-AU": 4.0,
+      "TOI": 6.7,
+      "ABC-AU": 12.0,
       "Euronews": 14.0,
       "CNBC": 3.3,
       "ProPublica": 10.0,
-      "Dawn": 19.2,
-      "Japan Times": 13.3,
+      "Dawn": 17.2,
+      "Japan Times": 3.3,
       "The Diplomat": 9.4,
       "Reason": 14.6,
-      "The Hindu": 11.7,
-      "Jerusalem Post": 19.2,
-      "FOX News": 8.0,
-      "CNN": 10.0,
+      "The Hindu": 21.7,
+      "Jerusalem Post": 38.5,
+      "FOX News": 28.0,
+      "CNN": 16.0,
       "WARN Layoffs": 0.0
     },
     "topics": {
-      "War": 36.2,
-      "Disaster": 9.5,
-      "Economy": 8.6,
-      "Health": 3.4,
-      "Crime": 2.6,
-      "Politics": 0.9
+      "War": 46.6,
+      "Economy": 6.0,
+      "Disaster": 4.5,
+      "Crime": 3.0,
+      "Health": 3.0,
+      "Politics": 0.8
     },
     "top_keywords": [
       "war",
@@ -3266,19 +3266,19 @@
     ],
     "top": [
       {
-        "title": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
-        "score": 47,
-        "source": "CBS"
+        "title": "U.S.-Israel strikes on Iran LIVE updates: Key Khamenei representatives killed; at least 13 others killed as war escalates",
+        "score": 57,
+        "source": "The Hindu"
+      },
+      {
+        "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+        "score": 55,
+        "source": "The Hindu"
       },
       {
         "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
         "score": 46,
         "source": "CNN"
-      },
-      {
-        "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack",
-        "score": 44,
-        "source": "The Hindu"
       },
       {
         "title": "Iran threatens ‘painful’ Middle East war as Trump mulls new strikes",
@@ -3291,7 +3291,7 @@
         "source": "NBC"
       }
     ],
-    "headline_score": 11.3,
-    "world_score": 25.4
+    "headline_score": 13.0,
+    "world_score": 24.4
   }
 ]
